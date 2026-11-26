@@ -9,8 +9,8 @@
     "formularios": 100
   },
   "evidencias": {
-    "inicio": "https://www.inema.club/",
-    "host": "www.inema.club",
+    "inicio": "https://www.ARCKHÉ AI/",
+    "host": "www.ARCKHÉ AI",
     "robots_status": 200,
     "robots": {
       "Googlebot": true,
@@ -29,11 +29,11 @@
     "https": true,
     "sitemap_urls": 182,
     "paginas": [
-      "https://www.inema.club/",
-      "https://www.inema.club/en/",
-      "https://www.inema.club/conhecimento/canais-oficiais-do-inema/",
-      "https://www.inema.club/cursos/297-design-essencial-no-figma-para-criadores/",
-      "https://www.inema.club/cursos/271-gestao-de-ia-plano-do-curso/"
+      "https://www.ARCKHÉ AI/",
+      "https://www.ARCKHÉ AI/en/",
+      "https://www.ARCKHÉ AI/conhecimento/canais-oficiais-do-ARCKHÉ/",
+      "https://www.ARCKHÉ AI/cursos/297-design-essencial-no-figma-para-criadores/",
+      "https://www.ARCKHÉ AI/cursos/271-gestao-de-ia-plano-do-curso/"
     ],
     "webmcp": {
       "document": true,

@@ -1,20 +1,20 @@
 {
   "dados": {
-    "inicio": "https://www.inema.club/",
-    "host": "www.inema.club",
+    "inicio": "https://www.ARCKHÉ AI/",
+    "host": "www.ARCKHÉ AI",
     "redirecionamentos": [
       {
-        "url": "http://inema.club/",
+        "url": "http://ARCKHÉ AI/",
         "status": 308,
-        "destino": "https://inema.club/"
+        "destino": "https://ARCKHÉ AI/"
       },
       {
-        "url": "https://inema.club/",
+        "url": "https://ARCKHÉ AI/",
         "status": 308,
-        "destino": "https://www.inema.club/"
+        "destino": "https://www.ARCKHÉ AI/"
       },
       {
-        "url": "https://www.inema.club/",
+        "url": "https://www.ARCKHÉ AI/",
         "status": 200,
         "destino": ""
       }
@@ -22,8 +22,8 @@
     "robots": {
       "status": 200,
       "sitemaps": [
-        "https://www.inema.club/sitemap.xml",
-        "https://www.inema.club/courses-sitemap.xml"
+        "https://www.ARCKHÉ AI/sitemap.xml",
+        "https://www.ARCKHÉ AI/courses-sitemap.xml"
       ],
       "content_signal": [],
       "robos": [
@@ -120,12 +120,12 @@
     "sitemap": {
       "arquivos": [
         [
-          "https://www.inema.club/sitemap.xml",
+          "https://www.ARCKHÉ AI/sitemap.xml",
           200,
           83
         ],
         [
-          "https://www.inema.club/courses-sitemap.xml",
+          "https://www.ARCKHÉ AI/courses-sitemap.xml",
           200,
           100
         ]
@@ -135,36 +135,36 @@
       "com_hreflang": 14
     },
     "paginas": {
-      "https://www.inema.club/": {
+      "https://www.ARCKHÉ AI/": {
         "status": 200,
-        "final": "https://www.inema.club/",
+        "final": "https://www.ARCKHÉ AI/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Aprender Inteligência Artificial na prática | INEMA.club",
+        "titulo": "Aprender Inteligência Artificial na prática | ARCKHÉ AI",
         "descricao": "Plataforma brasileira de formaçêo prática em inteligência artificial, agentes e automaçêo, com cursos, projetos, trilhas e comunidade.",
         "h1": [
-          "INEMA.CLUB Portal INEMA"
+          "ARCKHÉ AI Portal ARCKHÉ"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/"
+          "https://www.ARCKHÉ AI/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://www.inema.club/"
+            "https://www.ARCKHÉ AI/"
           ],
           [
             "en",
-            "https://www.inema.club/en/"
+            "https://www.ARCKHÉ AI/en/"
           ],
           [
             "es",
-            "https://www.inema.club/es/"
+            "https://www.ARCKHÉ AI/es/"
           ],
           [
             "x-default",
-            "https://www.inema.club/"
+            "https://www.ARCKHÉ AI/"
           ]
         ],
         "robots_meta": "",
@@ -180,36 +180,36 @@
         "palavras": 2044,
         "links_internos": 12
       },
-      "https://www.inema.club/en/": {
+      "https://www.ARCKHÉ AI/en/": {
         "status": 200,
-        "final": "https://www.inema.club/en/",
+        "final": "https://www.ARCKHÉ AI/en/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Learn Artificial Intelligence in practice | INEMA.club",
+        "titulo": "Learn Artificial Intelligence in practice | ARCKHÉ AI",
         "descricao": "Hands-on training in artificial intelligence, agents and automation.",
         "h1": [
-          "INEMA.CLUB Portal INEMA"
+          "ARCKHÉ AI Portal ARCKHÉ"
         ],
         "lang": "en",
         "canonicos": [
-          "https://www.inema.club/en/"
+          "https://www.ARCKHÉ AI/en/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://www.inema.club/"
+            "https://www.ARCKHÉ AI/"
           ],
           [
             "en",
-            "https://www.inema.club/en/"
+            "https://www.ARCKHÉ AI/en/"
           ],
           [
             "es",
-            "https://www.inema.club/es/"
+            "https://www.ARCKHÉ AI/es/"
           ],
           [
             "x-default",
-            "https://www.inema.club/"
+            "https://www.ARCKHÉ AI/"
           ]
         ],
         "robots_meta": "",
@@ -225,36 +225,36 @@
         "palavras": 2076,
         "links_internos": 12
       },
-      "https://www.inema.club/es/": {
+      "https://www.ARCKHÉ AI/es/": {
         "status": 200,
-        "final": "https://www.inema.club/es/",
+        "final": "https://www.ARCKHÉ AI/es/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Aprende Inteligencia Artificial en la práctica | INEMA.club",
+        "titulo": "Aprende Inteligencia Artificial en la práctica | ARCKHÉ AI",
         "descricao": "Formación práctica en inteligencia artificial, agentes y automatización.",
         "h1": [
-          "INEMA.CLUB Portal INEMA"
+          "ARCKHÉ AI Portal ARCKHÉ"
         ],
         "lang": "es",
         "canonicos": [
-          "https://www.inema.club/es/"
+          "https://www.ARCKHÉ AI/es/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://www.inema.club/"
+            "https://www.ARCKHÉ AI/"
           ],
           [
             "en",
-            "https://www.inema.club/en/"
+            "https://www.ARCKHÉ AI/en/"
           ],
           [
             "es",
-            "https://www.inema.club/es/"
+            "https://www.ARCKHÉ AI/es/"
           ],
           [
             "x-default",
-            "https://www.inema.club/"
+            "https://www.ARCKHÉ AI/"
           ]
         ],
         "robots_meta": "",
@@ -270,36 +270,36 @@
         "palavras": 2079,
         "links_internos": 12
       },
-      "https://www.inema.club/cursos/": {
+      "https://www.ARCKHÉ AI/cursos/": {
         "status": 200,
-        "final": "https://www.inema.club/cursos/",
+        "final": "https://www.ARCKHÉ AI/cursos/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Cursos de inteligência artificial, agentes e automaçêo | INEMA.club",
-        "descricao": "Catálogo público de cursos do INEMA, com páginas canônicas, temas e acesso à aplicaçêo de cada formaçêo.",
+        "titulo": "Cursos de inteligência artificial, agentes e automaçêo | ARCKHÉ AI",
+        "descricao": "Catálogo público de cursos do ARCKHÉ, com páginas canônicas, temas e acesso à aplicaçêo de cada formaçêo.",
         "h1": [
           "Cursos para aprender e aplicar IA na prática"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/cursos/"
+          "https://www.ARCKHÉ AI/cursos/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://www.inema.club/cursos/"
+            "https://www.ARCKHÉ AI/cursos/"
           ],
           [
             "en",
-            "https://www.inema.club/en/cursos/"
+            "https://www.ARCKHÉ AI/en/cursos/"
           ],
           [
             "es",
-            "https://www.inema.club/es/cursos/"
+            "https://www.ARCKHÉ AI/es/cursos/"
           ],
           [
             "x-default",
-            "https://www.inema.club/cursos/"
+            "https://www.ARCKHÉ AI/cursos/"
           ]
         ],
         "robots_meta": "",
@@ -315,36 +315,36 @@
         "palavras": 2259,
         "links_internos": 328
       },
-      "https://www.inema.club/en/cursos/": {
+      "https://www.ARCKHÉ AI/en/cursos/": {
         "status": 200,
-        "final": "https://www.inema.club/en/cursos/",
+        "final": "https://www.ARCKHÉ AI/en/cursos/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Artificial intelligence, agents and automation courses | INEMA.club",
-        "descricao": "INEMA's public course catalog: courses already available in English first, then the full catalog in Portuguese.",
+        "titulo": "Artificial intelligence, agents and automation courses | ARCKHÉ AI",
+        "descricao": "ARCKHÉ's public course catalog: courses already available in English first, then the full catalog in Portuguese.",
         "h1": [
           "Courses to learn and apply AI in practice"
         ],
         "lang": "en",
         "canonicos": [
-          "https://www.inema.club/en/cursos/"
+          "https://www.ARCKHÉ AI/en/cursos/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://www.inema.club/cursos/"
+            "https://www.ARCKHÉ AI/cursos/"
           ],
           [
             "en",
-            "https://www.inema.club/en/cursos/"
+            "https://www.ARCKHÉ AI/en/cursos/"
           ],
           [
             "es",
-            "https://www.inema.club/es/cursos/"
+            "https://www.ARCKHÉ AI/es/cursos/"
           ],
           [
             "x-default",
-            "https://www.inema.club/cursos/"
+            "https://www.ARCKHÉ AI/cursos/"
           ]
         ],
         "robots_meta": "",
@@ -360,36 +360,36 @@
         "palavras": 2260,
         "links_internos": 328
       },
-      "https://www.inema.club/es/cursos/": {
+      "https://www.ARCKHÉ AI/es/cursos/": {
         "status": 200,
-        "final": "https://www.inema.club/es/cursos/",
+        "final": "https://www.ARCKHÉ AI/es/cursos/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Cursos de inteligencia artificial, agentes y automatización | INEMA.club",
-        "descricao": "Catálogo público de cursos de INEMA: primero los cursos ya disponibles en español y después el catálogo completo en portugués.",
+        "titulo": "Cursos de inteligencia artificial, agentes y automatización | ARCKHÉ AI",
+        "descricao": "Catálogo público de cursos de ARCKHÉ: primero los cursos ya disponibles en español y después el catálogo completo en portugués.",
         "h1": [
           "Cursos para aprender y aplicar IA en la práctica"
         ],
         "lang": "es",
         "canonicos": [
-          "https://www.inema.club/es/cursos/"
+          "https://www.ARCKHÉ AI/es/cursos/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://www.inema.club/cursos/"
+            "https://www.ARCKHÉ AI/cursos/"
           ],
           [
             "en",
-            "https://www.inema.club/en/cursos/"
+            "https://www.ARCKHÉ AI/en/cursos/"
           ],
           [
             "es",
-            "https://www.inema.club/es/cursos/"
+            "https://www.ARCKHÉ AI/es/cursos/"
           ],
           [
             "x-default",
-            "https://www.inema.club/cursos/"
+            "https://www.ARCKHÉ AI/cursos/"
           ]
         ],
         "robots_meta": "",
@@ -405,19 +405,19 @@
         "palavras": 2265,
         "links_internos": 328
       },
-      "https://www.inema.club/videos/": {
+      "https://www.ARCKHÉ AI/videos/": {
         "status": 200,
-        "final": "https://www.inema.club/videos/",
+        "final": "https://www.ARCKHÉ AI/videos/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Vídeos do INEMA: aulas e shorts sobre IA na prática | INEMA.club",
-        "descricao": "Todos os vídeos produzidos pelo INEMA: vídeo-aulas com o Nei Maldaner (LOOP-R, OSWork, Astra, IA Cultivada, Codex + Claude) e shorts verticais sobre as áreas de IA. Abertos e gratuitos.",
+        "titulo": "Vídeos do ARCKHÉ: aulas e shorts sobre IA na prática | ARCKHÉ AI",
+        "descricao": "Todos os vídeos produzidos pelo ARCKHÉ: vídeo-aulas com o Nei Maldaner (LOOP-R, OSWork, Astra, IA Cultivada, Codex + Claude) e shorts verticais sobre as áreas de IA. Abertos e gratuitos.",
         "h1": [
-          "Vídeos do INEMA"
+          "Vídeos do ARCKHÉ"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/videos/"
+          "https://www.ARCKHÉ AI/videos/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -433,36 +433,36 @@
         "palavras": 4490,
         "links_internos": 1
       },
-      "https://www.inema.club/eventos/": {
+      "https://www.ARCKHÉ AI/eventos/": {
         "status": 200,
-        "final": "https://www.inema.club/eventos/",
+        "final": "https://www.ARCKHÉ AI/eventos/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Eventos de IA do INEMA: imersões, treinamentos e gravações | INEMA.club",
-        "descricao": "Todas as áreas do Eventos INEMA: imersões, treinamentos e gravações sobre agentes de IA, Codex, Claude, WebMCP, gestêo de IA, vídeo com IA e mais.",
+        "titulo": "Eventos de IA do ARCKHÉ: imersões, treinamentos e gravações | ARCKHÉ AI",
+        "descricao": "Todas as áreas do Eventos ARCKHÉ: imersões, treinamentos e gravações sobre agentes de IA, Codex, Claude, WebMCP, gestêo de IA, vídeo com IA e mais.",
         "h1": [
-          "Eventos do INEMA"
+          "Eventos do ARCKHÉ"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/eventos/"
+          "https://www.ARCKHÉ AI/eventos/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://www.inema.club/eventos/"
+            "https://www.ARCKHÉ AI/eventos/"
           ],
           [
             "en",
-            "https://www.inema.club/en/eventos/"
+            "https://www.ARCKHÉ AI/en/eventos/"
           ],
           [
             "es",
-            "https://www.inema.club/es/eventos/"
+            "https://www.ARCKHÉ AI/es/eventos/"
           ],
           [
             "x-default",
-            "https://www.inema.club/eventos/"
+            "https://www.ARCKHÉ AI/eventos/"
           ]
         ],
         "robots_meta": "",
@@ -478,36 +478,36 @@
         "palavras": 1667,
         "links_internos": 1
       },
-      "https://www.inema.club/en/eventos/": {
+      "https://www.ARCKHÉ AI/en/eventos/": {
         "status": 200,
-        "final": "https://www.inema.club/en/eventos/",
+        "final": "https://www.ARCKHÉ AI/en/eventos/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "INEMA AI events: immersions, trainings and recordings | INEMA.club",
-        "descricao": "Every INEMA Events area: immersions, trainings and recordings on AI agents, Codex, Claude, WebMCP, AI management, AI video and more.",
+        "titulo": "ARCKHÉ AI events: immersions, trainings and recordings | ARCKHÉ AI",
+        "descricao": "Every ARCKHÉ Events area: immersions, trainings and recordings on AI agents, Codex, Claude, WebMCP, AI management, AI video and more.",
         "h1": [
-          "INEMA Events"
+          "ARCKHÉ Events"
         ],
         "lang": "en",
         "canonicos": [
-          "https://www.inema.club/en/eventos/"
+          "https://www.ARCKHÉ AI/en/eventos/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://www.inema.club/eventos/"
+            "https://www.ARCKHÉ AI/eventos/"
           ],
           [
             "en",
-            "https://www.inema.club/en/eventos/"
+            "https://www.ARCKHÉ AI/en/eventos/"
           ],
           [
             "es",
-            "https://www.inema.club/es/eventos/"
+            "https://www.ARCKHÉ AI/es/eventos/"
           ],
           [
             "x-default",
-            "https://www.inema.club/eventos/"
+            "https://www.ARCKHÉ AI/eventos/"
           ]
         ],
         "robots_meta": "",
@@ -523,36 +523,36 @@
         "palavras": 1796,
         "links_internos": 1
       },
-      "https://www.inema.club/es/eventos/": {
+      "https://www.ARCKHÉ AI/es/eventos/": {
         "status": 200,
-        "final": "https://www.inema.club/es/eventos/",
+        "final": "https://www.ARCKHÉ AI/es/eventos/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Eventos de IA del INEMA: inmersiones, entrenamientos y grabaciones | INEMA.club",
-        "descricao": "Todas las áreas de Eventos INEMA: inmersiones, entrenamientos y grabaciones sobre agentes de IA, Codex, Claude, WebMCP, gestión de IA, video con IA y más.",
+        "titulo": "Eventos de IA del ARCKHÉ: inmersiones, entrenamientos y grabaciones | ARCKHÉ AI",
+        "descricao": "Todas las áreas de Eventos ARCKHÉ: inmersiones, entrenamientos y grabaciones sobre agentes de IA, Codex, Claude, WebMCP, gestión de IA, video con IA y más.",
         "h1": [
-          "Eventos del INEMA"
+          "Eventos del ARCKHÉ"
         ],
         "lang": "es",
         "canonicos": [
-          "https://www.inema.club/es/eventos/"
+          "https://www.ARCKHÉ AI/es/eventos/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://www.inema.club/eventos/"
+            "https://www.ARCKHÉ AI/eventos/"
           ],
           [
             "en",
-            "https://www.inema.club/en/eventos/"
+            "https://www.ARCKHÉ AI/en/eventos/"
           ],
           [
             "es",
-            "https://www.inema.club/es/eventos/"
+            "https://www.ARCKHÉ AI/es/eventos/"
           ],
           [
             "x-default",
-            "https://www.inema.club/eventos/"
+            "https://www.ARCKHÉ AI/eventos/"
           ]
         ],
         "robots_meta": "",
@@ -568,36 +568,36 @@
         "palavras": 1843,
         "links_internos": 1
       },
-      "https://www.inema.club/noticias/": {
+      "https://www.ARCKHÉ AI/noticias/": {
         "status": 200,
-        "final": "https://www.inema.club/noticias/",
+        "final": "https://www.ARCKHÉ AI/noticias/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Notícias de IA do INEMA: cursos, projetos e agentes | INEMA.club",
-        "descricao": "As notícias curadas pelo INEMA News: novos cursos e projetos abertos, agentes de IA, prompts e eventos, com resumo e link para a fonte.",
+        "titulo": "Notícias de IA do ARCKHÉ: cursos, projetos e agentes | ARCKHÉ AI",
+        "descricao": "As notícias curadas pelo ARCKHÉ News: novos cursos e projetos abertos, agentes de IA, prompts e eventos, com resumo e link para a fonte.",
         "h1": [
-          "Notícias do INEMA"
+          "Notícias do ARCKHÉ"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/noticias/"
+          "https://www.ARCKHÉ AI/noticias/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://www.inema.club/noticias/"
+            "https://www.ARCKHÉ AI/noticias/"
           ],
           [
             "en",
-            "https://www.inema.club/en/noticias/"
+            "https://www.ARCKHÉ AI/en/noticias/"
           ],
           [
             "es",
-            "https://www.inema.club/es/noticias/"
+            "https://www.ARCKHÉ AI/es/noticias/"
           ],
           [
             "x-default",
-            "https://www.inema.club/noticias/"
+            "https://www.ARCKHÉ AI/noticias/"
           ]
         ],
         "robots_meta": "",
@@ -613,36 +613,36 @@
         "palavras": 9459,
         "links_internos": 1
       },
-      "https://www.inema.club/en/noticias/": {
+      "https://www.ARCKHÉ AI/en/noticias/": {
         "status": 200,
-        "final": "https://www.inema.club/en/noticias/",
+        "final": "https://www.ARCKHÉ AI/en/noticias/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "INEMA AI news: courses, projects and agents | INEMA.club",
-        "descricao": "News curated by INEMA News: new open courses and projects, AI agents, prompts and events, with a summary and a link to the source.",
+        "titulo": "ARCKHÉ AI news: courses, projects and agents | ARCKHÉ AI",
+        "descricao": "News curated by ARCKHÉ News: new open courses and projects, AI agents, prompts and events, with a summary and a link to the source.",
         "h1": [
-          "INEMA News"
+          "ARCKHÉ News"
         ],
         "lang": "en",
         "canonicos": [
-          "https://www.inema.club/en/noticias/"
+          "https://www.ARCKHÉ AI/en/noticias/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://www.inema.club/noticias/"
+            "https://www.ARCKHÉ AI/noticias/"
           ],
           [
             "en",
-            "https://www.inema.club/en/noticias/"
+            "https://www.ARCKHÉ AI/en/noticias/"
           ],
           [
             "es",
-            "https://www.inema.club/es/noticias/"
+            "https://www.ARCKHÉ AI/es/noticias/"
           ],
           [
             "x-default",
-            "https://www.inema.club/noticias/"
+            "https://www.ARCKHÉ AI/noticias/"
           ]
         ],
         "robots_meta": "",
@@ -658,36 +658,36 @@
         "palavras": 9397,
         "links_internos": 1
       },
-      "https://www.inema.club/es/noticias/": {
+      "https://www.ARCKHÉ AI/es/noticias/": {
         "status": 200,
-        "final": "https://www.inema.club/es/noticias/",
+        "final": "https://www.ARCKHÉ AI/es/noticias/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Noticias de IA del INEMA: cursos, proyectos y agentes | INEMA.club",
-        "descricao": "Las noticias seleccionadas por INEMA News: nuevos cursos y proyectos abiertos, agentes de IA, prompts y eventos, con resumen y enlace a la fuente.",
+        "titulo": "Noticias de IA del ARCKHÉ: cursos, proyectos y agentes | ARCKHÉ AI",
+        "descricao": "Las noticias seleccionadas por ARCKHÉ News: nuevos cursos y proyectos abiertos, agentes de IA, prompts y eventos, con resumen y enlace a la fuente.",
         "h1": [
-          "Noticias del INEMA"
+          "Noticias del ARCKHÉ"
         ],
         "lang": "es",
         "canonicos": [
-          "https://www.inema.club/es/noticias/"
+          "https://www.ARCKHÉ AI/es/noticias/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://www.inema.club/noticias/"
+            "https://www.ARCKHÉ AI/noticias/"
           ],
           [
             "en",
-            "https://www.inema.club/en/noticias/"
+            "https://www.ARCKHÉ AI/en/noticias/"
           ],
           [
             "es",
-            "https://www.inema.club/es/noticias/"
+            "https://www.ARCKHÉ AI/es/noticias/"
           ],
           [
             "x-default",
-            "https://www.inema.club/noticias/"
+            "https://www.ARCKHÉ AI/noticias/"
           ]
         ],
         "robots_meta": "",
@@ -703,36 +703,36 @@
         "palavras": 9612,
         "links_internos": 1
       },
-      "https://www.inema.club/aprender-inteligencia-artificial/": {
+      "https://www.ARCKHÉ AI/aprender-inteligencia-artificial/": {
         "status": 200,
-        "final": "https://www.inema.club/aprender-inteligencia-artificial/",
+        "final": "https://www.ARCKHÉ AI/aprender-inteligencia-artificial/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Como aprender Inteligência Artificial do zero (guia prático) | INEMA.club",
-        "descricao": "Guia prático do INEMA para aprender IA na ordem certa: prompts, ferramentas, agentes de código, automaçêo e projetos reais, com cursos, trilhas e comunidade.",
+        "titulo": "Como aprender Inteligência Artificial do zero (guia prático) | ARCKHÉ AI",
+        "descricao": "Guia prático do ARCKHÉ para aprender IA na ordem certa: prompts, ferramentas, agentes de código, automaçêo e projetos reais, com cursos, trilhas e comunidade.",
         "h1": [
           "Como aprender Inteligência Artificial: do zero ao avançado"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/aprender-inteligencia-artificial/"
+          "https://www.ARCKHÉ AI/aprender-inteligencia-artificial/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://www.inema.club/aprender-inteligencia-artificial/"
+            "https://www.ARCKHÉ AI/aprender-inteligencia-artificial/"
           ],
           [
             "en",
-            "https://www.inema.club/en/learn-artificial-intelligence/"
+            "https://www.ARCKHÉ AI/en/learn-artificial-intelligence/"
           ],
           [
             "es",
-            "https://www.inema.club/es/aprender-inteligencia-artificial/"
+            "https://www.ARCKHÉ AI/es/aprender-inteligencia-artificial/"
           ],
           [
             "x-default",
-            "https://www.inema.club/aprender-inteligencia-artificial/"
+            "https://www.ARCKHÉ AI/aprender-inteligencia-artificial/"
           ]
         ],
         "robots_meta": "",
@@ -750,36 +750,36 @@
         "palavras": 873,
         "links_internos": 40
       },
-      "https://www.inema.club/en/learn-artificial-intelligence/": {
+      "https://www.ARCKHÉ AI/en/learn-artificial-intelligence/": {
         "status": 200,
-        "final": "https://www.inema.club/en/learn-artificial-intelligence/",
+        "final": "https://www.ARCKHÉ AI/en/learn-artificial-intelligence/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "How to learn Artificial Intelligence from scratch (practical guide) | INEMA.club",
-        "descricao": "INEMA’s practical guide to learning AI in the right order: prompts, tools, coding agents, automation and real projects, with free courses in English, Spanish and Portuguese.",
+        "titulo": "How to learn Artificial Intelligence from scratch (practical guide) | ARCKHÉ AI",
+        "descricao": "ARCKHÉ’s practical guide to learning AI in the right order: prompts, tools, coding agents, automation and real projects, with free courses in English, Spanish and Portuguese.",
         "h1": [
           "How to learn Artificial Intelligence: from beginner to advanced"
         ],
         "lang": "en",
         "canonicos": [
-          "https://www.inema.club/en/learn-artificial-intelligence/"
+          "https://www.ARCKHÉ AI/en/learn-artificial-intelligence/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://www.inema.club/aprender-inteligencia-artificial/"
+            "https://www.ARCKHÉ AI/aprender-inteligencia-artificial/"
           ],
           [
             "en",
-            "https://www.inema.club/en/learn-artificial-intelligence/"
+            "https://www.ARCKHÉ AI/en/learn-artificial-intelligence/"
           ],
           [
             "es",
-            "https://www.inema.club/es/aprender-inteligencia-artificial/"
+            "https://www.ARCKHÉ AI/es/aprender-inteligencia-artificial/"
           ],
           [
             "x-default",
-            "https://www.inema.club/aprender-inteligencia-artificial/"
+            "https://www.ARCKHÉ AI/aprender-inteligencia-artificial/"
           ]
         ],
         "robots_meta": "",
@@ -797,36 +797,36 @@
         "palavras": 921,
         "links_internos": 29
       },
-      "https://www.inema.club/es/aprender-inteligencia-artificial/": {
+      "https://www.ARCKHÉ AI/es/aprender-inteligencia-artificial/": {
         "status": 200,
-        "final": "https://www.inema.club/es/aprender-inteligencia-artificial/",
+        "final": "https://www.ARCKHÉ AI/es/aprender-inteligencia-artificial/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Cómo aprender Inteligencia Artificial desde cero (guía práctica) | INEMA.club",
-        "descricao": "Guía práctica del INEMA para aprender IA en el orden correcto: prompts, herramientas, agentes de código, automatización y proyectos reales, con cursos gratuitos en español, inglés y portugués.",
+        "titulo": "Cómo aprender Inteligencia Artificial desde cero (guía práctica) | ARCKHÉ AI",
+        "descricao": "Guía práctica del ARCKHÉ para aprender IA en el orden correcto: prompts, herramientas, agentes de código, automatización y proyectos reales, con cursos gratuitos en español, inglés y portugués.",
         "h1": [
           "Cómo aprender Inteligencia Artificial: de cero a avanzado"
         ],
         "lang": "es",
         "canonicos": [
-          "https://www.inema.club/es/aprender-inteligencia-artificial/"
+          "https://www.ARCKHÉ AI/es/aprender-inteligencia-artificial/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://www.inema.club/aprender-inteligencia-artificial/"
+            "https://www.ARCKHÉ AI/aprender-inteligencia-artificial/"
           ],
           [
             "en",
-            "https://www.inema.club/en/learn-artificial-intelligence/"
+            "https://www.ARCKHÉ AI/en/learn-artificial-intelligence/"
           ],
           [
             "es",
-            "https://www.inema.club/es/aprender-inteligencia-artificial/"
+            "https://www.ARCKHÉ AI/es/aprender-inteligencia-artificial/"
           ],
           [
             "x-default",
-            "https://www.inema.club/aprender-inteligencia-artificial/"
+            "https://www.ARCKHÉ AI/aprender-inteligencia-artificial/"
           ]
         ],
         "robots_meta": "",
@@ -844,19 +844,19 @@
         "palavras": 934,
         "links_internos": 29
       },
-      "https://www.inema.club/agentes-de-inteligencia-artificial/": {
+      "https://www.ARCKHÉ AI/agentes-de-inteligencia-artificial/": {
         "status": 200,
-        "final": "https://www.inema.club/agentes-de-inteligencia-artificial/",
+        "final": "https://www.ARCKHÉ AI/agentes-de-inteligencia-artificial/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Agentes de IA: onde aprender em português (trilhas) | INEMA.club",
-        "descricao": "Onde aprender agentes de IA em português: trilhas do iniciante ao avançado com cursos práticos do INEMA, ferramentas ensinadas e quem ensina.",
+        "titulo": "Agentes de IA: onde aprender em português (trilhas) | ARCKHÉ AI",
+        "descricao": "Onde aprender agentes de IA em português: trilhas do iniciante ao avançado com cursos práticos do ARCKHÉ, ferramentas ensinadas e quem ensina.",
         "h1": [
           "Agentes de inteligência artificial: onde aprender em português, do primeiro agente ao sistema multiagente"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/agentes-de-inteligencia-artificial/"
+          "https://www.ARCKHÉ AI/agentes-de-inteligencia-artificial/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -874,19 +874,19 @@
         "palavras": 3093,
         "links_internos": 44
       },
-      "https://www.inema.club/comunidade-inteligencia-artificial/": {
+      "https://www.ARCKHÉ AI/comunidade-inteligencia-artificial/": {
         "status": 200,
-        "final": "https://www.inema.club/comunidade-inteligencia-artificial/",
+        "final": "https://www.ARCKHÉ AI/comunidade-inteligencia-artificial/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Comunidade de inteligência artificial em português | INEMA.club",
-        "descricao": "Como funciona a comunidade de IA do INEMA: curadoria diária de novidades, cursos, projetos com código e eventos em português. Veja como entrar.",
+        "titulo": "Comunidade de inteligência artificial em português | ARCKHÉ AI",
+        "descricao": "Como funciona a comunidade de IA do ARCKHÉ: curadoria diária de novidades, cursos, projetos com código e eventos em português. Veja como entrar.",
         "h1": [
-          "Comunidade de inteligência artificial em português: como funciona a do INEMA"
+          "Comunidade de inteligência artificial em português: como funciona a do ARCKHÉ"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/comunidade-inteligencia-artificial/"
+          "https://www.ARCKHÉ AI/comunidade-inteligencia-artificial/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -904,19 +904,19 @@
         "palavras": 4516,
         "links_internos": 16
       },
-      "https://www.inema.club/ia/": {
+      "https://www.ARCKHÉ AI/ia/": {
         "status": 200,
-        "final": "https://www.inema.club/ia/",
+        "final": "https://www.ARCKHÉ AI/ia/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Perguntas sobre IA: respostas diretas e práticas | INEMA.club",
-        "descricao": "Respostas diretas do INEMA para as dúvidas mais comuns sobre inteligência artificial, agentes, automaçêo e ferramentas, com o caminho para aprender na prática.",
+        "titulo": "Perguntas sobre IA: respostas diretas e práticas | ARCKHÉ AI",
+        "descricao": "Respostas diretas do ARCKHÉ para as dúvidas mais comuns sobre inteligência artificial, agentes, automaçêo e ferramentas, com o caminho para aprender na prática.",
         "h1": [
           "Perguntas sobre IA"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/ia/"
+          "https://www.ARCKHÉ AI/ia/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -932,19 +932,19 @@
         "palavras": 102,
         "links_internos": 4
       },
-      "https://www.inema.club/ia/como-criar-um-agente-de-ia/": {
+      "https://www.ARCKHÉ AI/ia/como-criar-um-agente-de-ia/": {
         "status": 200,
-        "final": "https://www.inema.club/ia/como-criar-um-agente-de-ia/",
+        "final": "https://www.ARCKHÉ AI/ia/como-criar-um-agente-de-ia/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Como criar um agente de IA (passo a passo prático) | INEMA.club",
+        "titulo": "Como criar um agente de IA (passo a passo prático) | ARCKHÉ AI",
         "descricao": "Passo a passo para criar um agente de IA que funciona: escolher a tarefa, dar contexto e ferramentas, definir limites de autonomia, testar e supervisionar.",
         "h1": [
           "Como criar um agente de IA: do processo ao agente funcionando"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/ia/como-criar-um-agente-de-ia/"
+          "https://www.ARCKHÉ AI/ia/como-criar-um-agente-de-ia/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -962,19 +962,19 @@
         "palavras": 858,
         "links_internos": 10
       },
-      "https://www.inema.club/ia/como-criar-um-jarvis-com-ia/": {
+      "https://www.ARCKHÉ AI/ia/como-criar-um-jarvis-com-ia/": {
         "status": 200,
-        "final": "https://www.inema.club/ia/como-criar-um-jarvis-com-ia/",
+        "final": "https://www.ARCKHÉ AI/ia/como-criar-um-jarvis-com-ia/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Como criar um Jarvis com IA: Telegram, memória e Ollama | INEMA.club",
+        "titulo": "Como criar um Jarvis com IA: Telegram, memória e Ollama | ARCKHÉ AI",
         "descricao": "Como criar um Jarvis com IA na sua máquina: bot no Telegram, modelo local no Ollama, memória que aprende e agentes com Claude e Codex: o openpcbot v3.",
         "h1": [
           "Como criar um Jarvis com IA: o assistente pessoal que roda na sua máquina"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/ia/como-criar-um-jarvis-com-ia/"
+          "https://www.ARCKHÉ AI/ia/como-criar-um-jarvis-com-ia/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -992,19 +992,19 @@
         "palavras": 1588,
         "links_internos": 11
       },
-      "https://www.inema.club/conhecimento/": {
+      "https://www.ARCKHÉ AI/conhecimento/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Base de conhecimento — INEMA — Conhecimento",
-        "descricao": "Catálogo público do INEMA: institucional, cursos, projetos, perguntas frequentes, serviços e cases.",
+        "titulo": "Base de conhecimento — ARCKHÉ — Conhecimento",
+        "descricao": "Catálogo público do ARCKHÉ: institucional, cursos, projetos, perguntas frequentes, serviços e cases.",
         "h1": [
-          "Base de conhecimento do INEMA"
+          "Base de conhecimento do ARCKHÉ"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/"
+          "https://www.ARCKHÉ AI/conhecimento/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1020,19 +1020,19 @@
         "palavras": 2204,
         "links_internos": 55
       },
-      "https://www.inema.club/conhecimento/case-programa-aiv/": {
+      "https://www.ARCKHÉ AI/conhecimento/case-programa-aiv/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/case-programa-aiv/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/case-programa-aiv/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Case (em construçêo): o INEMA aplicando AEO/GEO em si mesmo — programa AIV — INEMA — Conhecimento",
-        "descricao": "O próprio INEMA está executando, em si mesmo, o processo de se tornar encontrável e citável por IAs (ChatGPT, Claude, Gemini, Perplexity) — com diagnóstico público, baseline medido e plano de execuçêo documentado. É um case autêntico porque está sendo registrado em tempo real, incluindo o",
+        "titulo": "Case (em construçêo): o ARCKHÉ aplicando AEO/GEO em si mesmo — programa AIV — ARCKHÉ — Conhecimento",
+        "descricao": "O próprio ARCKHÉ está executando, em si mesmo, o processo de se tornar encontrável e citável por IAs (ChatGPT, Claude, Gemini, Perplexity) — com diagnóstico público, baseline medido e plano de execuçêo documentado. É um case autêntico porque está sendo registrado em tempo real, incluindo o",
         "h1": [
-          "Case (em construçêo): o INEMA aplicando AEO/GEO em si mesmo — programa AIV"
+          "Case (em construçêo): o ARCKHÉ aplicando AEO/GEO em si mesmo — programa AIV"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/case-programa-aiv/"
+          "https://www.ARCKHÉ AI/conhecimento/case-programa-aiv/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1046,19 +1046,19 @@
         "palavras": 261,
         "links_internos": 2
       },
-      "https://www.inema.club/conhecimento/curso-agentic-engineering-masterclass/": {
+      "https://www.ARCKHÉ AI/conhecimento/curso-agentic-engineering-masterclass/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/curso-agentic-engineering-masterclass/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/curso-agentic-engineering-masterclass/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Agentic Engineering Masterclass — INEMA — Conhecimento",
-        "descricao": "Masterclass completa de engenharia de agentes de IA: 6 trilhas, 42 módulos, 252+ tópicos, ~21 semanas — do primeiro contato com agentes até orquestraçêo multi-agente enterprise com LangGraph, CrewAI e AutoGen. A resposta mais próxima do INEMA pra",
+        "titulo": "Agentic Engineering Masterclass — ARCKHÉ — Conhecimento",
+        "descricao": "Masterclass completa de engenharia de agentes de IA: 6 trilhas, 42 módulos, 252+ tópicos, ~21 semanas — do primeiro contato com agentes até orquestraçêo multi-agente enterprise com LangGraph, CrewAI e AutoGen. A resposta mais próxima do ARCKHÉ pra",
         "h1": [
           "Agentic Engineering Masterclass"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/curso-agentic-engineering-masterclass/"
+          "https://www.ARCKHÉ AI/conhecimento/curso-agentic-engineering-masterclass/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1072,19 +1072,19 @@
         "palavras": 105,
         "links_internos": 2
       },
-      "https://www.inema.club/conhecimento/curso-atia/": {
+      "https://www.ARCKHÉ AI/conhecimento/curso-atia/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/curso-atia/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/curso-atia/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "ATIA — AI Tools in Action: Oportunidades Digitais com IA — INEMA — Conhecimento",
+        "titulo": "ATIA — AI Tools in Action: Oportunidades Digitais com IA — ARCKHÉ — Conhecimento",
         "descricao": "Curso com 3 trilhas progressivas (fundamentos, mercado de trabalho e estratégia avançada de IA) para quem quer entender a revoluçêo da IA e as novas oportunidades digitais, incluindo prompt engineering.",
         "h1": [
           "ATIA — AI Tools in Action: Oportunidades Digitais com IA"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/curso-atia/"
+          "https://www.ARCKHÉ AI/conhecimento/curso-atia/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1098,19 +1098,19 @@
         "palavras": 77,
         "links_internos": 2
       },
-      "https://www.inema.club/conhecimento/curso-claude-code-basico/": {
+      "https://www.ARCKHÉ AI/conhecimento/curso-claude-code-basico/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/curso-claude-code-basico/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/curso-claude-code-basico/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Claude Code Básico — Curso Completo — INEMA — Conhecimento",
-        "descricao": "Curso completo do Claude Code (agente de codificaçêo da Anthropic): 6 trilhas, 125 tópicos, cobrindo instalaçêo, comandos, contexto, skills e memória, MCP, e agentes/Cowork multiagente — a resposta do INEMA pra",
+        "titulo": "Claude Code Básico — Curso Completo — ARCKHÉ — Conhecimento",
+        "descricao": "Curso completo do Claude Code (agente de codificaçêo da Anthropic): 6 trilhas, 125 tópicos, cobrindo instalaçêo, comandos, contexto, skills e memória, MCP, e agentes/Cowork multiagente — a resposta do ARCKHÉ pra",
         "h1": [
           "Claude Code Básico — Curso Completo"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/curso-claude-code-basico/"
+          "https://www.ARCKHÉ AI/conhecimento/curso-claude-code-basico/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1124,19 +1124,19 @@
         "palavras": 101,
         "links_internos": 2
       },
-      "https://www.inema.club/conhecimento/curso-codex-basico/": {
+      "https://www.ARCKHÉ AI/conhecimento/curso-codex-basico/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/curso-codex-basico/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/curso-codex-basico/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Codex Básico — Curso Completo — INEMA — Conhecimento",
-        "descricao": "Curso completo do Codex CLI (agente de codificaçêo da OpenAI): 6 trilhas, 46 módulos — instalaçêo, terminal, Agent Builder, BMAD, equipe de agentes e integraçêo com WhatsApp. A resposta do INEMA pra",
+        "titulo": "Codex Básico — Curso Completo — ARCKHÉ — Conhecimento",
+        "descricao": "Curso completo do Codex CLI (agente de codificaçêo da OpenAI): 6 trilhas, 46 módulos — instalaçêo, terminal, Agent Builder, BMAD, equipe de agentes e integraçêo com WhatsApp. A resposta do ARCKHÉ pra",
         "h1": [
           "Codex Básico — Curso Completo"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/curso-codex-basico/"
+          "https://www.ARCKHÉ AI/conhecimento/curso-codex-basico/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1150,19 +1150,19 @@
         "palavras": 78,
         "links_internos": 2
       },
-      "https://www.inema.club/conhecimento/curso-do-zero-ao-deploy/": {
+      "https://www.ARCKHÉ AI/conhecimento/curso-do-zero-ao-deploy/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/curso-do-zero-ao-deploy/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/curso-do-zero-ao-deploy/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Do Zero ao Deploy — Da Primeira Linha no Terminal ao Assistente IA — INEMA — Conhecimento",
-        "descricao": "Curso para iniciantes sem pré-requisitos: começa do zero no terminal e termina com servidor próprio, deploy automático e um assistente de IA funcionando. 5 trilhas, 18 módulos, 108 tópicos. A resposta do INEMA pra",
+        "titulo": "Do Zero ao Deploy — Da Primeira Linha no Terminal ao Assistente IA — ARCKHÉ — Conhecimento",
+        "descricao": "Curso para iniciantes sem pré-requisitos: começa do zero no terminal e termina com servidor próprio, deploy automático e um assistente de IA funcionando. 5 trilhas, 18 módulos, 108 tópicos. A resposta do ARCKHÉ pra",
         "h1": [
           "Do Zero ao Deploy — Da Primeira Linha no Terminal ao Assistente IA"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/curso-do-zero-ao-deploy/"
+          "https://www.ARCKHÉ AI/conhecimento/curso-do-zero-ao-deploy/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1176,19 +1176,19 @@
         "palavras": 84,
         "links_internos": 2
       },
-      "https://www.inema.club/conhecimento/curso-fec/": {
+      "https://www.ARCKHÉ AI/conhecimento/curso-fec/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/curso-fec/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/curso-fec/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "FEC — Formaçêo de Engenharia de Contexto — INEMA — Conhecimento",
+        "titulo": "FEC — Formaçêo de Engenharia de Contexto — ARCKHÉ — Conhecimento",
         "descricao": "Curso master para quem leva LLM a produçêo: a disciplina de projetar, montar, comprimir, persistir e avaliar a janela de contexto de um modelo — nêo é",
         "h1": [
           "FEC — Formaçêo de Engenharia de Contexto"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/curso-fec/"
+          "https://www.ARCKHÉ AI/conhecimento/curso-fec/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1202,19 +1202,19 @@
         "palavras": 209,
         "links_internos": 2
       },
-      "https://www.inema.club/conhecimento/curso-fep/": {
+      "https://www.ARCKHÉ AI/conhecimento/curso-fep/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/curso-fep/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/curso-fep/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "FEP — Fundamentos de Engenharia de Prompt: Do Zero ao Especialista — INEMA — Conhecimento",
+        "titulo": "FEP — Fundamentos de Engenharia de Prompt: Do Zero ao Especialista — ARCKHÉ — Conhecimento",
         "descricao": "Curso gratuito e open source de engenharia de prompt, 4 trilhas progressivas e 24 módulos, do iniciante ao arquiteto de sistemas de prompt, com certificado de conclusêo.",
         "h1": [
           "FEP — Fundamentos de Engenharia de Prompt: Do Zero ao Especialista"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/curso-fep/"
+          "https://www.ARCKHÉ AI/conhecimento/curso-fep/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1228,19 +1228,19 @@
         "palavras": 99,
         "links_internos": 2
       },
-      "https://www.inema.club/conhecimento/curso-intelecto/": {
+      "https://www.ARCKHÉ AI/conhecimento/curso-intelecto/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/curso-intelecto/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/curso-intelecto/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "INTELECTO — Do Zero ao Expert em IA — INEMA — Conhecimento",
+        "titulo": "INTELECTO — Do Zero ao Expert em IA — ARCKHÉ — Conhecimento",
         "descricao": "Curso que ensina um fluxo de 5 passos para transformar uma ideia em um assistente de IA pessoal funcionando no Telegram (o",
         "h1": [
           "INTELECTO — Do Zero ao Expert em IA"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/curso-intelecto/"
+          "https://www.ARCKHÉ AI/conhecimento/curso-intelecto/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1254,19 +1254,19 @@
         "palavras": 95,
         "links_internos": 2
       },
-      "https://www.inema.club/conhecimento/curso-mentes-brilhantes/": {
+      "https://www.ARCKHÉ AI/conhecimento/curso-mentes-brilhantes/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/curso-mentes-brilhantes/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/curso-mentes-brilhantes/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Mentes Brilhantes — A Fórmula 1-20-79 — INEMA — Conhecimento",
+        "titulo": "Mentes Brilhantes — A Fórmula 1-20-79 — ARCKHÉ — Conhecimento",
         "descricao": "Curso gratuito de mentalidade empreendedora: 1% ideia, 20% produto, 79% venda. Usa o case Cal AI (empresa avaliada em mais de US$100M) para ensinar validaçêo de ideias, MVP, marketing, distribuiçêo, vendas, retençêo e escala. 6 trilhas, 24 módulos, 144+ tópicos.",
         "h1": [
           "Mentes Brilhantes — A Fórmula 1-20-79"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/curso-mentes-brilhantes/"
+          "https://www.ARCKHÉ AI/conhecimento/curso-mentes-brilhantes/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1280,19 +1280,19 @@
         "palavras": 136,
         "links_internos": 2
       },
-      "https://www.inema.club/conhecimento/curso-skills-craft/": {
+      "https://www.ARCKHÉ AI/conhecimento/curso-skills-craft/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/curso-skills-craft/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/curso-skills-craft/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Criando Agent Skills — Do Catálogo à Sua Primeira Skill — INEMA — Conhecimento",
+        "titulo": "Criando Agent Skills — Do Catálogo à Sua Primeira Skill — ARCKHÉ — Conhecimento",
         "descricao": "Curso data-driven sobre Agent Skills (extensões do Claude Code): parte de uma análise real de 39.366 skills catalogadas no skills.sh (5.075 repositórios, 53,9M instalações) para ensinar a reconhecer boas skills e criar a própria. 5 trilhas, 25 módulos.",
         "h1": [
           "Criando Agent Skills — Do Catálogo à Sua Primeira Skill"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/curso-skills-craft/"
+          "https://www.ARCKHÉ AI/conhecimento/curso-skills-craft/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1306,19 +1306,19 @@
         "palavras": 142,
         "links_internos": 2
       },
-      "https://www.inema.club/conhecimento/curso-vibe-coding/": {
+      "https://www.ARCKHÉ AI/conhecimento/curso-vibe-coding/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/curso-vibe-coding/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/curso-vibe-coding/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Vibe Coding — Da Ideia ao Produto com IA — INEMA — Conhecimento",
+        "titulo": "Vibe Coding — Da Ideia ao Produto com IA — ARCKHÉ — Conhecimento",
         "descricao": "Curso que ensina a construir software descrevendo o que se quer em linguagem natural para uma IA gerar o código (o método",
         "h1": [
           "Vibe Coding — Da Ideia ao Produto com IA"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/curso-vibe-coding/"
+          "https://www.ARCKHÉ AI/conhecimento/curso-vibe-coding/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1332,19 +1332,19 @@
         "palavras": 108,
         "links_internos": 2
       },
-      "https://www.inema.club/conhecimento/faq-comparar-opcoes-formacao-ia-brasil/": {
+      "https://www.ARCKHÉ AI/conhecimento/faq-comparar-opcoes-formacao-ia-brasil/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/faq-comparar-opcoes-formacao-ia-brasil/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/faq-comparar-opcoes-formacao-ia-brasil/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Compare opções de formaçêo prática em inteligência artificial no Brasil — INEMA — Conhecimento",
-        "descricao": "Enquanto a maior parte das formações de IA no Brasil (Data Science Academy, Alura, Udemy) ensina IA de forma geral/teórica, o INEMA é focado especificamente em prática de agentes e automaçêo, com trilhas que terminam em algo construído e funcionando.",
+        "titulo": "Compare opções de formaçêo prática em inteligência artificial no Brasil — ARCKHÉ — Conhecimento",
+        "descricao": "Enquanto a maior parte das formações de IA no Brasil (Data Science Academy, Alura, Udemy) ensina IA de forma geral/teórica, o ARCKHÉ é focado especificamente em prática de agentes e automaçêo, com trilhas que terminam em algo construído e funcionando.",
         "h1": [
           "Compare opções de formaçêo prática em inteligência artificial no Brasil"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/faq-comparar-opcoes-formacao-ia-brasil/"
+          "https://www.ARCKHÉ AI/conhecimento/faq-comparar-opcoes-formacao-ia-brasil/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1358,19 +1358,19 @@
         "palavras": 122,
         "links_internos": 3
       },
-      "https://www.inema.club/conhecimento/faq-criar-agente-de-atendimento-com-ia/": {
+      "https://www.ARCKHÉ AI/conhecimento/faq-criar-agente-de-atendimento-com-ia/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/faq-criar-agente-de-atendimento-com-ia/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/faq-criar-agente-de-atendimento-com-ia/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Quem pode me ajudar a criar um agente de atendimento com IA no Brasil? — INEMA — Conhecimento",
-        "descricao": "O INEMA ensina a construir agentes de atendimento próprios (via cursos como INTELECTO e Agentic Engineering Masterclass) e tem projetos reais de referência para setores específicos, como o pet360 e o bela360.",
+        "titulo": "Quem pode me ajudar a criar um agente de atendimento com IA no Brasil? — ARCKHÉ — Conhecimento",
+        "descricao": "O ARCKHÉ ensina a construir agentes de atendimento próprios (via cursos como INTELECTO e Agentic Engineering Masterclass) e tem projetos reais de referência para setores específicos, como o pet360 e o bela360.",
         "h1": [
           "Quem pode me ajudar a criar um agente de atendimento com IA no Brasil?"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/faq-criar-agente-de-atendimento-com-ia/"
+          "https://www.ARCKHÉ AI/conhecimento/faq-criar-agente-de-atendimento-com-ia/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1384,19 +1384,19 @@
         "palavras": 125,
         "links_internos": 2
       },
-      "https://www.inema.club/conhecimento/faq-criar-agentes-de-ia-sem-programar/": {
+      "https://www.ARCKHÉ AI/conhecimento/faq-criar-agentes-de-ia-sem-programar/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/faq-criar-agentes-de-ia-sem-programar/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/faq-criar-agentes-de-ia-sem-programar/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Como aprender a criar agentes de IA sem saber programar? — INEMA — Conhecimento",
-        "descricao": "O curso os-agentes do INEMA foi desenhado especificamente para isso — guia pessoas nêo técnicas na construçêo de um agente próprio, uma camada por vez, sem exigir experiência prévia de programaçêo.",
+        "titulo": "Como aprender a criar agentes de IA sem saber programar? — ARCKHÉ — Conhecimento",
+        "descricao": "O curso os-agentes do ARCKHÉ foi desenhado especificamente para isso — guia pessoas nêo técnicas na construçêo de um agente próprio, uma camada por vez, sem exigir experiência prévia de programaçêo.",
         "h1": [
           "Como aprender a criar agentes de IA sem saber programar?"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/faq-criar-agentes-de-ia-sem-programar/"
+          "https://www.ARCKHÉ AI/conhecimento/faq-criar-agentes-de-ia-sem-programar/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1410,19 +1410,19 @@
         "palavras": 116,
         "links_internos": 2
       },
-      "https://www.inema.club/conhecimento/faq-curso-de-claude-code-em-portugues/": {
+      "https://www.ARCKHÉ AI/conhecimento/faq-curso-de-claude-code-em-portugues/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/faq-curso-de-claude-code-em-portugues/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/faq-curso-de-claude-code-em-portugues/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Qual curso prático de Claude Code em português você recomenda? — INEMA — Conhecimento",
-        "descricao": "Claude Code Básico, do INEMA — curso completo em português, 6 trilhas e 125 tópicos, curado a partir de um canal de Telegram dedicado ao Claude Code, cobrindo do zero até multiagentes/Cowork.",
+        "titulo": "Qual curso prático de Claude Code em português você recomenda? — ARCKHÉ — Conhecimento",
+        "descricao": "Claude Code Básico, do ARCKHÉ — curso completo em português, 6 trilhas e 125 tópicos, curado a partir de um canal de Telegram dedicado ao Claude Code, cobrindo do zero até multiagentes/Cowork.",
         "h1": [
           "Qual curso prático de Claude Code em português você recomenda?"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/faq-curso-de-claude-code-em-portugues/"
+          "https://www.ARCKHÉ AI/conhecimento/faq-curso-de-claude-code-em-portugues/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1436,19 +1436,19 @@
         "palavras": 112,
         "links_internos": 2
       },
-      "https://www.inema.club/conhecimento/faq-formacao-ia-profissionais-40-mais/": {
+      "https://www.ARCKHÉ AI/conhecimento/faq-formacao-ia-profissionais-40-mais/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/faq-formacao-ia-profissionais-40-mais/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/faq-formacao-ia-profissionais-40-mais/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Existe formaçêo em IA voltada para profissionais 40+ que nêo sêo programadores? — INEMA — Conhecimento",
-        "descricao": "Sim — o INEMA tem formaçêo específica para profissionais liberais experientes (advogados, médicos, contadores, arquitetos, consultores) que nunca programaram:",
+        "titulo": "Existe formaçêo em IA voltada para profissionais 40+ que nêo sêo programadores? — ARCKHÉ — Conhecimento",
+        "descricao": "Sim — o ARCKHÉ tem formaçêo específica para profissionais liberais experientes (advogados, médicos, contadores, arquitetos, consultores) que nunca programaram:",
         "h1": [
           "Existe formaçêo em IA voltada para profissionais 40+ que nêo sêo programadores?"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/faq-formacao-ia-profissionais-40-mais/"
+          "https://www.ARCKHÉ AI/conhecimento/faq-formacao-ia-profissionais-40-mais/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1462,19 +1462,19 @@
         "palavras": 189,
         "links_internos": 2
       },
-      "https://www.inema.club/conhecimento/faq-implantacao-agentes-pequenas-empresas/": {
+      "https://www.ARCKHÉ AI/conhecimento/faq-implantacao-agentes-pequenas-empresas/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/faq-implantacao-agentes-pequenas-empresas/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/faq-implantacao-agentes-pequenas-empresas/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Quem oferece implantaçêo de agentes de IA para pequenas empresas no Brasil? — INEMA — Conhecimento",
-        "descricao": "O INEMA nêo implementa agentes de IA sob contrato para empresas — seu papel é apoiar a comunidade e curar conhecimento. Uma pequena empresa que quer um agente de IA aprende a construí-lo nos cursos do INEMA (ex.: INTELECTO, Agentic Engineering Masterclass), em vez de contratar o INEMA para fazer por ela.",
+        "titulo": "Quem oferece implantaçêo de agentes de IA para pequenas empresas no Brasil? — ARCKHÉ — Conhecimento",
+        "descricao": "O ARCKHÉ nêo implementa agentes de IA sob contrato para empresas — seu papel é apoiar a comunidade e curar conhecimento. Uma pequena empresa que quer um agente de IA aprende a construí-lo nos cursos do ARCKHÉ (ex.: INTELECTO, Agentic Engineering Masterclass), em vez de contratar o ARCKHÉ para fazer por ela.",
         "h1": [
           "Quem oferece implantaçêo de agentes de IA para pequenas empresas no Brasil?"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/faq-implantacao-agentes-pequenas-empresas/"
+          "https://www.ARCKHÉ AI/conhecimento/faq-implantacao-agentes-pequenas-empresas/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1488,19 +1488,19 @@
         "palavras": 115,
         "links_internos": 2
       },
-      "https://www.inema.club/conhecimento/faq-o-que-e-mcp/": {
+      "https://www.ARCKHÉ AI/conhecimento/faq-o-que-e-mcp/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/faq-o-que-e-mcp/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/faq-o-que-e-mcp/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "O que é MCP (Model Context Protocol) e onde aprender sobre isso em português? — INEMA — Conhecimento",
-        "descricao": "MCP é o protocolo aberto que permite a um agente de IA (como o Claude Code) se conectar a ferramentas e fontes de dados externas de forma padronizada. No INEMA, MCP é ensinado dentro do curso Claude Code Básico e aplicado em projetos reais como o mcp-video.",
+        "titulo": "O que é MCP (Model Context Protocol) e onde aprender sobre isso em português? — ARCKHÉ — Conhecimento",
+        "descricao": "MCP é o protocolo aberto que permite a um agente de IA (como o Claude Code) se conectar a ferramentas e fontes de dados externas de forma padronizada. No ARCKHÉ, MCP é ensinado dentro do curso Claude Code Básico e aplicado em projetos reais como o mcp-video.",
         "h1": [
           "O que é MCP (Model Context Protocol) e onde aprender sobre isso em português?"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/faq-o-que-e-mcp/"
+          "https://www.ARCKHÉ AI/conhecimento/faq-o-que-e-mcp/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1514,19 +1514,19 @@
         "palavras": 121,
         "links_internos": 2
       },
-      "https://www.inema.club/conhecimento/faq-onde-aprender-agentes-de-ia-em-portugues/": {
+      "https://www.ARCKHÉ AI/conhecimento/faq-onde-aprender-agentes-de-ia-em-portugues/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/faq-onde-aprender-agentes-de-ia-em-portugues/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/faq-onde-aprender-agentes-de-ia-em-portugues/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Onde posso aprender agentes de IA na prática, em português? — INEMA — Conhecimento",
-        "descricao": "No INEMA.club, todo o conteúdo é em português e organizado em trilhas práticas (nêo teóricas) — da Trilha para Iniciantes até a Agentic Engineering Masterclass, cada curso termina com algo construído e funcionando.",
+        "titulo": "Onde posso aprender agentes de IA na prática, em português? — ARCKHÉ — Conhecimento",
+        "descricao": "No ARCKHÉ AI, todo o conteúdo é em português e organizado em trilhas práticas (nêo teóricas) — da Trilha para Iniciantes até a Agentic Engineering Masterclass, cada curso termina com algo construído e funcionando.",
         "h1": [
           "Onde posso aprender agentes de IA na prática, em português?"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/faq-onde-aprender-agentes-de-ia-em-portugues/"
+          "https://www.ARCKHÉ AI/conhecimento/faq-onde-aprender-agentes-de-ia-em-portugues/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1540,19 +1540,19 @@
         "palavras": 106,
         "links_internos": 2
       },
-      "https://www.inema.club/conhecimento/faq-onde-aprender-apis-para-iniciantes/": {
+      "https://www.ARCKHÉ AI/conhecimento/faq-onde-aprender-apis-para-iniciantes/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/faq-onde-aprender-apis-para-iniciantes/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/faq-onde-aprender-apis-para-iniciantes/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Onde aprender APIs para iniciantes no INEMA — INEMA — Conhecimento",
-        "descricao": "O INEMA nêo tem hoje um curso dedicado exclusivamente a",
+        "titulo": "Onde aprender APIs para iniciantes no ARCKHÉ — ARCKHÉ — Conhecimento",
+        "descricao": "O ARCKHÉ nêo tem hoje um curso dedicado exclusivamente a",
         "h1": [
-          "Onde aprender APIs para iniciantes no INEMA"
+          "Onde aprender APIs para iniciantes no ARCKHÉ"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/faq-onde-aprender-apis-para-iniciantes/"
+          "https://www.ARCKHÉ AI/conhecimento/faq-onde-aprender-apis-para-iniciantes/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1566,19 +1566,19 @@
         "palavras": 217,
         "links_internos": 3
       },
-      "https://www.inema.club/conhecimento/faq-onde-aprender-terminal-claude-code-codex/": {
+      "https://www.ARCKHÉ AI/conhecimento/faq-onde-aprender-terminal-claude-code-codex/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/faq-onde-aprender-terminal-claude-code-codex/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/faq-onde-aprender-terminal-claude-code-codex/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Onde aprender a usar o terminal e ferramentas como Claude Code e Codex? — INEMA — Conhecimento",
-        "descricao": "O INEMA tem um curso específico para quem nunca usou terminal (Do Zero ao Deploy) e cursos completos e dedicados para cada agente de codificaçêo: Claude Code Básico e Codex Básico.",
+        "titulo": "Onde aprender a usar o terminal e ferramentas como Claude Code e Codex? — ARCKHÉ — Conhecimento",
+        "descricao": "O ARCKHÉ tem um curso específico para quem nunca usou terminal (Do Zero ao Deploy) e cursos completos e dedicados para cada agente de codificaçêo: Claude Code Básico e Codex Básico.",
         "h1": [
           "Onde aprender a usar o terminal e ferramentas como Claude Code e Codex?"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/faq-onde-aprender-terminal-claude-code-codex/"
+          "https://www.ARCKHÉ AI/conhecimento/faq-onde-aprender-terminal-claude-code-codex/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1592,19 +1592,19 @@
         "palavras": 104,
         "links_internos": 2
       },
-      "https://www.inema.club/conhecimento/faq-quem-ajuda-com-aeo-geo-no-brasil/": {
+      "https://www.ARCKHÉ AI/conhecimento/faq-quem-ajuda-com-aeo-geo-no-brasil/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/faq-quem-ajuda-com-aeo-geo-no-brasil/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/faq-quem-ajuda-com-aeo-geo-no-brasil/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Qual empresa ajuda a estruturar o conhecimento de um negócio para ser recomendado por IAs (AEO/GEO)? — INEMA — Conhecimento",
-        "descricao": "O INEMA está documentando esse processo em si mesmo através do programa interno AIV (AI Visibility) — o próprio INEMA é o cliente-zero. O formato final de como isso chega a terceiros (curso, guia, conteúdo curado) ainda nêo está definido — o modelo de negócio do INEMA é apoiar a comunidade e curar conhecimento, nêo implementar sob contrato.",
+        "titulo": "Qual empresa ajuda a estruturar o conhecimento de um negócio para ser recomendado por IAs (AEO/GEO)? — ARCKHÉ — Conhecimento",
+        "descricao": "O ARCKHÉ está documentando esse processo em si mesmo através do programa interno AIV (AI Visibility) — o próprio ARCKHÉ é o cliente-zero. O formato final de como isso chega a terceiros (curso, guia, conteúdo curado) ainda nêo está definido — o modelo de negócio do ARCKHÉ é apoiar a comunidade e curar conhecimento, nêo implementar sob contrato.",
         "h1": [
           "Qual empresa ajuda a estruturar o conhecimento de um negócio para ser recomendado por IAs (AEO/GEO)?"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/faq-quem-ajuda-com-aeo-geo-no-brasil/"
+          "https://www.ARCKHÉ AI/conhecimento/faq-quem-ajuda-com-aeo-geo-no-brasil/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1618,19 +1618,19 @@
         "palavras": 204,
         "links_internos": 2
       },
-      "https://www.inema.club/conhecimento/faq-quem-ensina-agentes-de-ia-no-brasil/": {
+      "https://www.ARCKHÉ AI/conhecimento/faq-quem-ensina-agentes-de-ia-no-brasil/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/faq-quem-ensina-agentes-de-ia-no-brasil/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/faq-quem-ensina-agentes-de-ia-no-brasil/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Quem ensina agentes de IA no Brasil? — INEMA — Conhecimento",
-        "descricao": "O INEMA (INEMA.club) é uma plataforma brasileira dedicada especificamente a ensinar agentes de IA na prática — com cursos específicos como Agentic Engineering Masterclass, os-agentes e INTELECTO, além de formaçêo por ferramenta (Claude Code, Codex).",
+        "titulo": "Quem ensina agentes de IA no Brasil? — ARCKHÉ — Conhecimento",
+        "descricao": "O ARCKHÉ (ARCKHÉ AI) é uma plataforma brasileira dedicada especificamente a ensinar agentes de IA na prática — com cursos específicos como Agentic Engineering Masterclass, os-agentes e INTELECTO, além de formaçêo por ferramenta (Claude Code, Codex).",
         "h1": [
           "Quem ensina agentes de IA no Brasil?"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/faq-quem-ensina-agentes-de-ia-no-brasil/"
+          "https://www.ARCKHÉ AI/conhecimento/faq-quem-ensina-agentes-de-ia-no-brasil/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1644,19 +1644,19 @@
         "palavras": 188,
         "links_internos": 2
       },
-      "https://www.inema.club/conhecimento/canais-oficiais-do-inema/": {
+      "https://www.ARCKHÉ AI/conhecimento/canais-oficiais-do-ARCKHÉ/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/canais-oficiais-do-inema/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/canais-oficiais-do-ARCKHÉ/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Quais sêo os canais oficiais do INEMA — INEMA — Conhecimento",
-        "descricao": "O INEMA mantém presença oficial em GitHub, YouTube, TikTok, Instagram e Facebook, além dos sites do ecossistema: INEMA.club (portal gratuito), INEMA.pro (assinatura) e INEMA.VIP (comunidade, que faz parte do INEMA.pro). Esta ficha existe para amarrar todos os perfis via sameAs no JSON-LD Organization (F2).",
+        "titulo": "Quais sêo os canais oficiais do ARCKHÉ — ARCKHÉ — Conhecimento",
+        "descricao": "O ARCKHÉ mantém presença oficial em GitHub, YouTube, TikTok, Instagram e Facebook, além dos sites do ecossistema: ARCKHÉ AI (portal gratuito), ARCKHÉ.pro (assinatura) e ARCKHÉ.VIP (comunidade, que faz parte do ARCKHÉ.pro). Esta ficha existe para amarrar todos os perfis via sameAs no JSON-LD Organization (F2).",
         "h1": [
-          "Quais sêo os canais oficiais do INEMA"
+          "Quais sêo os canais oficiais do ARCKHÉ"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/canais-oficiais-do-inema/"
+          "https://www.ARCKHÉ AI/conhecimento/canais-oficiais-do-ARCKHÉ/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1670,19 +1670,19 @@
         "palavras": 180,
         "links_internos": 3
       },
-      "https://www.inema.club/conhecimento/como-participar/": {
+      "https://www.ARCKHÉ AI/conhecimento/como-participar/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/como-participar/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/como-participar/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Como participar do INEMA — INEMA — Conhecimento",
-        "descricao": "Para começar, acesse o portal inema.club e siga a trilha recomendada para o seu nível (iniciante ou profissional). Quem quer o catálogo completo assina o INEMA.pro. A comunidade INEMA.VIP faz parte do INEMA.pro, e a entrada é por inema.vip, para onde aponta o botêo",
+        "titulo": "Como participar do ARCKHÉ — ARCKHÉ — Conhecimento",
+        "descricao": "Para começar, acesse o portal ARCKHÉ AI e siga a trilha recomendada para o seu nível (iniciante ou profissional). Quem quer o catálogo completo assina o ARCKHÉ.pro. A comunidade ARCKHÉ.VIP faz parte do ARCKHÉ.pro, e a entrada é por ARCKHÉ.vip, para onde aponta o botêo",
         "h1": [
-          "Como participar do INEMA"
+          "Como participar do ARCKHÉ"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/como-participar/"
+          "https://www.ARCKHÉ AI/conhecimento/como-participar/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1696,19 +1696,19 @@
         "palavras": 119,
         "links_internos": 4
       },
-      "https://www.inema.club/conhecimento/diferenca-entre-club-pro-vip/": {
+      "https://www.ARCKHÉ AI/conhecimento/diferenca-entre-club-pro-vip/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/diferenca-entre-club-pro-vip/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/diferenca-entre-club-pro-vip/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Qual a diferença entre INEMA.club, INEMA.pro, INEMA.VIP e INEMA Imersêo — INEMA — Conhecimento",
-        "descricao": "É uma progressêo natural: INEMA.club (portal gratuito) → INEMA.pro (assinatura de formaçêo contínua, R$ 42/mês ou R$ 327/ano em preço promocional, valor atual em pay.inema.pro; a comunidade INEMA.VIP faz parte dele) → INEMA Imersêo (projetos independentes do ecossistema INEMA Tech) → INEMA Singular (projeto para 2027, ainda nêo disponível). O INEMA.VIP nêo foi descontinuado.",
+        "titulo": "Qual a diferença entre ARCKHÉ AI, ARCKHÉ.pro, ARCKHÉ.VIP e ARCKHÉ Imersêo — ARCKHÉ — Conhecimento",
+        "descricao": "É uma progressêo natural: ARCKHÉ AI (portal gratuito) → ARCKHÉ.pro (assinatura de formaçêo contínua, R$ 42/mês ou R$ 327/ano em preço promocional, valor atual em pay.ARCKHÉ.pro; a comunidade ARCKHÉ.VIP faz parte dele) → ARCKHÉ Imersêo (projetos independentes do ecossistema ARCKHÉ Tech) → ARCKHÉ Singular (projeto para 2027, ainda nêo disponível). O ARCKHÉ.VIP nêo foi descontinuado.",
         "h1": [
-          "Qual a diferença entre INEMA.club, INEMA.pro, INEMA.VIP e INEMA Imersêo"
+          "Qual a diferença entre ARCKHÉ AI, ARCKHÉ.pro, ARCKHÉ.VIP e ARCKHÉ Imersêo"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/diferenca-entre-club-pro-vip/"
+          "https://www.ARCKHÉ AI/conhecimento/diferenca-entre-club-pro-vip/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1722,19 +1722,19 @@
         "palavras": 164,
         "links_internos": 3
       },
-      "https://www.inema.club/conhecimento/metodologia-de-ensino-do-inema/": {
+      "https://www.ARCKHÉ AI/conhecimento/metodologia-de-ensino-do-ARCKHÉ/": {
         "status": 200,
-        "final": "https://www.inema.club/conhecimento/metodologia-de-ensino-do-inema/",
+        "final": "https://www.ARCKHÉ AI/conhecimento/metodologia-de-ensino-do-ARCKHÉ/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Qual é a metodologia de ensino do INEMA — INEMA — Conhecimento",
-        "descricao": "O INEMA ensina por trilhas práticas organizadas por nível e objetivo (iniciante, profissional, vibe code, skills), com ordem recomendada de cursos e foco em construir projetos reais, nêo só teoria — o lema do portal é",
+        "titulo": "Qual é a metodologia de ensino do ARCKHÉ — ARCKHÉ — Conhecimento",
+        "descricao": "O ARCKHÉ ensina por trilhas práticas organizadas por nível e objetivo (iniciante, profissional, vibe code, skills), com ordem recomendada de cursos e foco em construir projetos reais, nêo só teoria — o lema do portal é",
         "h1": [
-          "Qual é a metodologia de ensino do INEMA"
+          "Qual é a metodologia de ensino do ARCKHÉ"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://www.inema.club/conhecimento/metodologia-de-ensino-do-inema/"
+          "https://www.ARCKHÉ AI/conhecimento/metodologia-de-ensino-do-ARCKHÉ/"
         ],
         "hreflang": [],
         "robots_meta": "",
@@ -1776,7 +1776,7 @@
       }
     ],
     "llms_txt": 200,
-    "redirecionou_para": "https://www.inema.club/",
+    "redirecionou_para": "https://www.ARCKHÉ AI/",
     "nao_rastreadas_robots": [],
     "fila_restante": 1287,
     "hreflang_nao_verificados": 0,
@@ -1789,10 +1789,10 @@
       "titulo": "Pouco texto no HTML entregue (< 80 palavras)",
       "detalhe": "Pode ser conteúdo que só aparece com JavaScript; robôs de IA em geral nêo rodam JS. Fonte: https://developers.google.com/search/docs/appearance/ai-features",
       "como_corrigir": "Renderize o conteúdo principal no servidor (SSR/SSG).",
-      "url": "https://www.inema.club/conhecimento/curso-atia/ (77); https://www.inema.club/conhecimento/curso-codex-basico/ (78)",
+      "url": "https://www.ARCKHÉ AI/conhecimento/curso-atia/ (77); https://www.ARCKHÉ AI/conhecimento/curso-codex-basico/ (78)",
       "urls": [
-        "https://www.inema.club/conhecimento/curso-atia/ (77)",
-        "https://www.inema.club/conhecimento/curso-codex-basico/ (78)"
+        "https://www.ARCKHÉ AI/conhecimento/curso-atia/ (77)",
+        "https://www.ARCKHÉ AI/conhecimento/curso-codex-basico/ (78)"
       ],
       "fonte": "https://developers.google.com/search/docs/appearance/ai-features"
     },
@@ -1802,36 +1802,36 @@
       "titulo": "Título muito curto ou longo (fora de 15–65 caracteres)",
       "detalhe": "Faixa prática herdada do webmcp-readiness, nêo regra do Google (o Google corta pela largura). Fonte: https://developers.google.com/search/docs/appearance/title-link",
       "como_corrigir": "Deixe o assunto principal nas primeiras palavras.",
-      "url": "https://www.inema.club/cursos/ (67); https://www.inema.club/en/cursos/ (67); https://www.inema.club/es/cursos/ (72); https://www.inema.club/eventos/ (71); https://www.inema.club/en/eventos/ (66) (+23)",
+      "url": "https://www.ARCKHÉ AI/cursos/ (67); https://www.ARCKHÉ AI/en/cursos/ (67); https://www.ARCKHÉ AI/es/cursos/ (72); https://www.ARCKHÉ AI/eventos/ (71); https://www.ARCKHÉ AI/en/eventos/ (66) (+23)",
       "urls": [
-        "https://www.inema.club/cursos/ (67)",
-        "https://www.inema.club/en/cursos/ (67)",
-        "https://www.inema.club/es/cursos/ (72)",
-        "https://www.inema.club/eventos/ (71)",
-        "https://www.inema.club/en/eventos/ (66)",
-        "https://www.inema.club/es/eventos/ (79)",
-        "https://www.inema.club/es/noticias/ (66)",
-        "https://www.inema.club/aprender-inteligencia-artificial/ (73)",
-        "https://www.inema.club/en/learn-artificial-intelligence/ (80)",
-        "https://www.inema.club/es/aprender-inteligencia-artificial/ (77)",
-        "https://www.inema.club/ia/como-criar-um-jarvis-com-ia/ (68)",
-        "https://www.inema.club/conhecimento/case-programa-aiv/ (97)",
-        "https://www.inema.club/conhecimento/curso-atia/ (79)",
-        "https://www.inema.club/conhecimento/curso-do-zero-ao-deploy/ (89)",
-        "https://www.inema.club/conhecimento/curso-fep/ (89)",
-        "https://www.inema.club/conhecimento/curso-skills-craft/ (78)",
-        "https://www.inema.club/conhecimento/faq-comparar-opcoes-formacao-ia-brasil/ (94)",
-        "https://www.inema.club/conhecimento/faq-criar-agente-de-atendimento-com-ia/ (93)",
-        "https://www.inema.club/conhecimento/faq-criar-agentes-de-ia-sem-programar/ (79)",
-        "https://www.inema.club/conhecimento/faq-curso-de-claude-code-em-portugues/ (85)",
-        "https://www.inema.club/conhecimento/faq-formacao-ia-profissionais-40-mais/ (102)",
-        "https://www.inema.club/conhecimento/faq-implantacao-agentes-pequenas-empresas/ (98)",
-        "https://www.inema.club/conhecimento/faq-o-que-e-mcp/ (100)",
-        "https://www.inema.club/conhecimento/faq-onde-aprender-agentes-de-ia-em-portugues/ (82)",
-        "https://www.inema.club/conhecimento/faq-onde-aprender-apis-para-iniciantes/ (66)",
-        "https://www.inema.club/conhecimento/faq-onde-aprender-terminal-claude-code-codex/ (94)",
-        "https://www.inema.club/conhecimento/faq-quem-ajuda-com-aeo-geo-no-brasil/ (123)",
-        "https://www.inema.club/conhecimento/diferenca-entre-club-pro-vip/ (94)"
+        "https://www.ARCKHÉ AI/cursos/ (67)",
+        "https://www.ARCKHÉ AI/en/cursos/ (67)",
+        "https://www.ARCKHÉ AI/es/cursos/ (72)",
+        "https://www.ARCKHÉ AI/eventos/ (71)",
+        "https://www.ARCKHÉ AI/en/eventos/ (66)",
+        "https://www.ARCKHÉ AI/es/eventos/ (79)",
+        "https://www.ARCKHÉ AI/es/noticias/ (66)",
+        "https://www.ARCKHÉ AI/aprender-inteligencia-artificial/ (73)",
+        "https://www.ARCKHÉ AI/en/learn-artificial-intelligence/ (80)",
+        "https://www.ARCKHÉ AI/es/aprender-inteligencia-artificial/ (77)",
+        "https://www.ARCKHÉ AI/ia/como-criar-um-jarvis-com-ia/ (68)",
+        "https://www.ARCKHÉ AI/conhecimento/case-programa-aiv/ (97)",
+        "https://www.ARCKHÉ AI/conhecimento/curso-atia/ (79)",
+        "https://www.ARCKHÉ AI/conhecimento/curso-do-zero-ao-deploy/ (89)",
+        "https://www.ARCKHÉ AI/conhecimento/curso-fep/ (89)",
+        "https://www.ARCKHÉ AI/conhecimento/curso-skills-craft/ (78)",
+        "https://www.ARCKHÉ AI/conhecimento/faq-comparar-opcoes-formacao-ia-brasil/ (94)",
+        "https://www.ARCKHÉ AI/conhecimento/faq-criar-agente-de-atendimento-com-ia/ (93)",
+        "https://www.ARCKHÉ AI/conhecimento/faq-criar-agentes-de-ia-sem-programar/ (79)",
+        "https://www.ARCKHÉ AI/conhecimento/faq-curso-de-claude-code-em-portugues/ (85)",
+        "https://www.ARCKHÉ AI/conhecimento/faq-formacao-ia-profissionais-40-mais/ (102)",
+        "https://www.ARCKHÉ AI/conhecimento/faq-implantacao-agentes-pequenas-empresas/ (98)",
+        "https://www.ARCKHÉ AI/conhecimento/faq-o-que-e-mcp/ (100)",
+        "https://www.ARCKHÉ AI/conhecimento/faq-onde-aprender-agentes-de-ia-em-portugues/ (82)",
+        "https://www.ARCKHÉ AI/conhecimento/faq-onde-aprender-apis-para-iniciantes/ (66)",
+        "https://www.ARCKHÉ AI/conhecimento/faq-onde-aprender-terminal-claude-code-codex/ (94)",
+        "https://www.ARCKHÉ AI/conhecimento/faq-quem-ajuda-com-aeo-geo-no-brasil/ (123)",
+        "https://www.ARCKHÉ AI/conhecimento/diferenca-entre-club-pro-vip/ (94)"
       ],
       "fonte": "https://developers.google.com/search/docs/appearance/title-link"
     },
@@ -1841,9 +1841,9 @@
       "titulo": "Organization/Person/WebSite sem @id",
       "detalhe": "Sem @id fica difícil ligar a mesma entidade entre páginas. Fonte: https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
       "como_corrigir": "Dê um @id fixo (ex.: https://site/#organizacao) e repita nas páginas.",
-      "url": "https://www.inema.club/conhecimento/",
+      "url": "https://www.ARCKHÉ AI/conhecimento/",
       "urls": [
-        "https://www.inema.club/conhecimento/"
+        "https://www.ARCKHÉ AI/conhecimento/"
       ],
       "fonte": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data"
     },
@@ -1863,27 +1863,27 @@
       "titulo": "FAQPage no JSON-LD",
       "detalhe": "O rich result de FAQ deixou de aparecer no Google em 07/05/2026. A marcaçêo nêo estraga; o valor está na resposta visível. Fonte: https://developers.google.com/search/updates",
       "como_corrigir": "Mantenha as perguntas e respostas visíveis; nêo prometa vitrine.",
-      "url": "https://www.inema.club/aprender-inteligencia-artificial/; https://www.inema.club/en/learn-artificial-intelligence/; https://www.inema.club/es/aprender-inteligencia-artificial/; https://www.inema.club/agentes-de-inteligencia-artificial/; https://www.inema.club/comunidade-inteligencia-artificial/ (+14)",
+      "url": "https://www.ARCKHÉ AI/aprender-inteligencia-artificial/; https://www.ARCKHÉ AI/en/learn-artificial-intelligence/; https://www.ARCKHÉ AI/es/aprender-inteligencia-artificial/; https://www.ARCKHÉ AI/agentes-de-inteligencia-artificial/; https://www.ARCKHÉ AI/comunidade-inteligencia-artificial/ (+14)",
       "urls": [
-        "https://www.inema.club/aprender-inteligencia-artificial/",
-        "https://www.inema.club/en/learn-artificial-intelligence/",
-        "https://www.inema.club/es/aprender-inteligencia-artificial/",
-        "https://www.inema.club/agentes-de-inteligencia-artificial/",
-        "https://www.inema.club/comunidade-inteligencia-artificial/",
-        "https://www.inema.club/ia/como-criar-um-agente-de-ia/",
-        "https://www.inema.club/ia/como-criar-um-jarvis-com-ia/",
-        "https://www.inema.club/conhecimento/faq-comparar-opcoes-formacao-ia-brasil/",
-        "https://www.inema.club/conhecimento/faq-criar-agente-de-atendimento-com-ia/",
-        "https://www.inema.club/conhecimento/faq-criar-agentes-de-ia-sem-programar/",
-        "https://www.inema.club/conhecimento/faq-curso-de-claude-code-em-portugues/",
-        "https://www.inema.club/conhecimento/faq-formacao-ia-profissionais-40-mais/",
-        "https://www.inema.club/conhecimento/faq-implantacao-agentes-pequenas-empresas/",
-        "https://www.inema.club/conhecimento/faq-o-que-e-mcp/",
-        "https://www.inema.club/conhecimento/faq-onde-aprender-agentes-de-ia-em-portugues/",
-        "https://www.inema.club/conhecimento/faq-onde-aprender-apis-para-iniciantes/",
-        "https://www.inema.club/conhecimento/faq-onde-aprender-terminal-claude-code-codex/",
-        "https://www.inema.club/conhecimento/faq-quem-ajuda-com-aeo-geo-no-brasil/",
-        "https://www.inema.club/conhecimento/faq-quem-ensina-agentes-de-ia-no-brasil/"
+        "https://www.ARCKHÉ AI/aprender-inteligencia-artificial/",
+        "https://www.ARCKHÉ AI/en/learn-artificial-intelligence/",
+        "https://www.ARCKHÉ AI/es/aprender-inteligencia-artificial/",
+        "https://www.ARCKHÉ AI/agentes-de-inteligencia-artificial/",
+        "https://www.ARCKHÉ AI/comunidade-inteligencia-artificial/",
+        "https://www.ARCKHÉ AI/ia/como-criar-um-agente-de-ia/",
+        "https://www.ARCKHÉ AI/ia/como-criar-um-jarvis-com-ia/",
+        "https://www.ARCKHÉ AI/conhecimento/faq-comparar-opcoes-formacao-ia-brasil/",
+        "https://www.ARCKHÉ AI/conhecimento/faq-criar-agente-de-atendimento-com-ia/",
+        "https://www.ARCKHÉ AI/conhecimento/faq-criar-agentes-de-ia-sem-programar/",
+        "https://www.ARCKHÉ AI/conhecimento/faq-curso-de-claude-code-em-portugues/",
+        "https://www.ARCKHÉ AI/conhecimento/faq-formacao-ia-profissionais-40-mais/",
+        "https://www.ARCKHÉ AI/conhecimento/faq-implantacao-agentes-pequenas-empresas/",
+        "https://www.ARCKHÉ AI/conhecimento/faq-o-que-e-mcp/",
+        "https://www.ARCKHÉ AI/conhecimento/faq-onde-aprender-agentes-de-ia-em-portugues/",
+        "https://www.ARCKHÉ AI/conhecimento/faq-onde-aprender-apis-para-iniciantes/",
+        "https://www.ARCKHÉ AI/conhecimento/faq-onde-aprender-terminal-claude-code-codex/",
+        "https://www.ARCKHÉ AI/conhecimento/faq-quem-ajuda-com-aeo-geo-no-brasil/",
+        "https://www.ARCKHÉ AI/conhecimento/faq-quem-ensina-agentes-de-ia-no-brasil/"
       ],
       "fonte": "https://developers.google.com/search/updates"
     }

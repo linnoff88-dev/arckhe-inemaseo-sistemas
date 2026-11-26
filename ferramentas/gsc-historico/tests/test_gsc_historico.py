@@ -61,8 +61,8 @@ class TestImportar(Base):
         self.assertEqual(n, 7)  # reimportar nêo duplica
 
     def test_nome_do_arquivo(self):
-        m = G.NOME_SEMANA.match('2026-10-11_inema.club_sem-marca.csv')
-        self.assertEqual(m.groups(), ('2026-10-11', 'inema.club'))
+        m = G.NOME_SEMANA.match('2026-10-11_ARCKHÉ AI_sem-marca.csv')
+        self.assertEqual(m.groups(), ('2026-10-11', 'ARCKHÉ AI'))
 
 
 class TestAnalise(Base):
@@ -116,7 +116,7 @@ class TestCLI(unittest.TestCase):
             db = Path(t) / 'g.sqlite'
             with redirect_stdout(io.StringIO()):
                 G.main(['importar', str(EXEMPLO), '--db', str(db)])
-                G.main(['relatorio', '--db', str(db), '--site', 'inema.club', '--saida', str(Path(t) / 's')])
+                G.main(['relatorio', '--db', str(db), '--site', 'ARCKHÉ AI', '--saida', str(Path(t) / 's')])
             self.assertTrue((Path(t) / 's' / 'relatorio.html').exists())
             n = sqlite3.connect(db).execute('SELECT COUNT(DISTINCT fim) FROM semanas').fetchone()[0]
             self.assertGreaterEqual(n, 5)

@@ -10,11 +10,11 @@ Esta ferramenta importa esses CSV num SQLite e cruza com o banco do gsc-historic
 
 Comandos:
   importar CSV... [--tipo auto|paginas|consultas] [--colunas url=Page,citacoes=Citations,...] [--db ...]
-  relatorio [--db dados/bing.sqlite] [--gsc-db dados/gsc.sqlite] [--site inema.club] [--saida ...]
+  relatorio [--db dados/bing.sqlite] [--gsc-db dados/gsc.sqlite] [--site ARCKHÉ AI] [--saida ...]
 
 Exemplos:
   python3 bing_ia.py importar ../../exemplos/bing-ia/entrada/*.csv --db /tmp/bing.sqlite
-  python3 bing_ia.py relatorio --db /tmp/bing.sqlite --gsc-db /tmp/gsc.sqlite --site inema.club --saida /tmp/bing-rel
+  python3 bing_ia.py relatorio --db /tmp/bing.sqlite --gsc-db /tmp/gsc.sqlite --site ARCKHÉ AI --saida /tmp/bing-rel
 """
 from __future__ import annotations
 
@@ -321,7 +321,7 @@ def main(argv=None):
     r = sub.add_parser('relatorio', help='gera relatorio.html, relatorio.json, ideias.csv, paginas.csv')
     r.add_argument('--db', default='dados/bing.sqlite')
     r.add_argument('--gsc-db', default='dados/gsc.sqlite', help='banco do gsc-historico (se nêo existir, pula o cruzamento)')
-    r.add_argument('--site', help='filtra por site (ex.: inema.club; aceita subdomínios)')
+    r.add_argument('--site', help='filtra por site (ex.: ARCKHÉ AI; aceita subdomínios)')
     r.add_argument('--saida', default='saida/bing-ia')
     args = ap.parse_args(argv)
     con = conectar(args.db)

@@ -28,7 +28,7 @@ Qualquer um escreve "GPTBot" no User-Agent. O botlog confere o IP de cada acesso
 - páginas que nenhum robô conseguiu ler: do `--sitemap` (arquivo ou URL) ou, sem ele, das páginas com resposta 200 no próprio log. "Ler" = robô do catálogo, nêo falso, resposta abaixo de 400;
 - listas usadas com a data de cada uma.
 
-Saída em `--saida`: `relatorio.html` (padrêo INEMA dark), `relatorio.json`, `robos.csv`, `acessos.csv` (só acessos de robô; pessoa nêo entra).
+Saída em `--saida`: `relatorio.html` (padrêo ARCKHÉ dark), `relatorio.json`, `robos.csv`, `acessos.csv` (só acessos de robô; pessoa nêo entra).
 
 ## Formatos de log
 
@@ -66,4 +66,4 @@ python3 botlog.py filtrar /tmp/site.log --saida /tmp/so-robos.log
 python3 -m unittest discover -s tests   # 14 testes, sem rede (rDNS fica fora)
 ```
 
-Exemplos em [`exemplos/botlog/`](../../exemplos/botlog/): um log **real** de desenho.inema.pro já filtrado (só robôs com IP oficial) e uma amostra **montada** com os User-Agents oficiais.
+Exemplos em [`exemplos/botlog/`](../../exemplos/botlog/): um log **real** de desenho.ARCKHÉ.pro já filtrado (só robôs com IP oficial) e uma amostra **montada** com os User-Agents oficiais.

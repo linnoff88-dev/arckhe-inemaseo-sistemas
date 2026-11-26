@@ -15,7 +15,7 @@ Nêo existe API para esses dados: o caminho é exportar o CSV no painel ([Search
 | Ideias de conteúdo | grounding queries que nêo aparecem em nenhuma semana do gsc-historico |
 | Grounding queries que já aparecem no Google | com impressões, cliques e melhor posiçêo |
 
-Saída em `--saida`: `relatorio.html` (padrêo INEMA dark), `relatorio.json`, `ideias.csv`, `paginas.csv`.
+Saída em `--saida`: `relatorio.html` (padrêo ARCKHÉ dark), `relatorio.json`, `ideias.csv`, `paginas.csv`.
 
 ## Colunas do CSV: leia isto
 
@@ -33,8 +33,8 @@ python3 bing_ia.py importar ../../exemplos/bing-ia/entrada/*.csv --db dados/bing
 # FICTICIO_ai-performance-paginas.csv: 6 linha(s) de paginas (colunas {'url': 'Page', 'citacoes': 'Citations', 'data': 'Date'}) → dados/bing.sqlite
 
 # 2. cruzar com o gsc-historico
-python3 bing_ia.py relatorio --db dados/bing.sqlite --gsc-db ../gsc-historico/dados/gsc.sqlite --site inema.pro --saida saida/inema.pro
-# 38 citações em 5 página(s), 6 grounding queries, 4 ideia(s), citadas sem clique no Google 5, clique sem citaçêo 1 → saida/inema.pro/relatorio.html
+python3 bing_ia.py relatorio --db dados/bing.sqlite --gsc-db ../gsc-historico/dados/gsc.sqlite --site ARCKHÉ.pro --saida saida/ARCKHÉ.pro
+# 38 citações em 5 página(s), 6 grounding queries, 4 ideia(s), citadas sem clique no Google 5, clique sem citaçêo 1 → saida/ARCKHÉ.pro/relatorio.html
 ```
 
 Sem `--gsc-db` válido, o relatório sai só com os dados do Bing e avisa.
@@ -42,7 +42,7 @@ Sem `--gsc-db` válido, o relatório sai só com os dados do Bing e avisa.
 ## Como cruza
 
 - URL: sem esquema, sem `www.`, sem barra final, sem `?query` e `#fragmento` dos dois lados (`https://www.ex.com/a/` = `ex.com/a`).
-- `--site inema.pro` filtra o Bing pelo domínio e subdomínios, e o Google pela propriedade `inema.pro` do gsc-historico.
+- `--site ARCKHÉ.pro` filtra o Bing pelo domínio e subdomínios, e o Google pela propriedade `ARCKHÉ.pro` do gsc-historico.
 - Consulta: minúsculas, sem acento, sem pontuaçêo. Só igualdade exata conta como "já está no Google".
 
 ## Limite honesto
@@ -58,4 +58,4 @@ Sem `--gsc-db` válido, o relatório sai só com os dados do Bing e avisa.
 python3 -m unittest discover -s tests   # 11 testes, sem rede
 ```
 
-O exemplo em [`exemplos/bing-ia/`](../../exemplos/bing-ia/) usa CSV **fictícios** (números inventados com URLs reais do inema.pro), cruzados com o banco real do gsc-historico.
+O exemplo em [`exemplos/bing-ia/`](../../exemplos/bing-ia/) usa CSV **fictícios** (números inventados com URLs reais do ARCKHÉ.pro), cruzados com o banco real do gsc-historico.

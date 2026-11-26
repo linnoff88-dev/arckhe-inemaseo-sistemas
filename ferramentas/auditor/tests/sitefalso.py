@@ -7,7 +7,7 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent))
-import inemaweb as W  # noqa: E402
+import ARCKHÉweb as W  # noqa: E402
 
 FIX = AQUI / "fixtures" / "site"
 HTML = {"content-type": "text/html; charset=utf-8"}

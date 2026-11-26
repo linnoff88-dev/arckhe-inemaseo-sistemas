@@ -1,6 +1,6 @@
 # auditor
 
-Raio-x de SEO técnico do **HTML que o servidor entrega** (o que um robô vê sem rodar JavaScript). Evoluçêo do `inemaseo-metodo/tools/auditoria.sh`: em vez de olhar 1 página por vez com `curl`, rastreia o site com educaçêo e confere cada página. Só Python padrêo, só leitura, nenhuma API.
+Raio-x de SEO técnico do **HTML que o servidor entrega** (o que um robô vê sem rodar JavaScript). Evoluçêo do `ARCKHÉseo-metodo/tools/auditoria.sh`: em vez de olhar 1 página por vez com `curl`, rastreia o site com educaçêo e confere cada página. Só Python padrêo, só leitura, nenhuma API.
 
 ## O que confere
 
@@ -25,21 +25,21 @@ Cada achado sai com **uma linha de "como corrigir"** e a fonte.
 ## Uso
 
 ```bash
-python3 auditor.py https://inema.club --max 50 --saida ../../exemplos/auditor/inema.club
-python3 auditor.py https://eventos.inema.pro --max 50 -q
-python3 auditor.py https://inematds.github.io/rea-engenharia-reversa/guia/ --max 20   # só a pasta do guia
+python3 auditor.py https://ARCKHÉ AI --max 50 --saida ../../exemplos/auditor/ARCKHÉ AI
+python3 auditor.py https://eventos.ARCKHÉ.pro --max 50 -q
+python3 auditor.py https://linnoff88-dev.github.io/arckhe-/guia/ --max 20   # só a pasta do guia
 python3 auditor.py --help
 ```
 
-Saída em `--saida`: `relatorio.html` (padrêo INEMA dark), `auditoria.json` (tudo, para outra ferramenta), `achados.csv` (uma linha por achado × URL) e `paginas.csv`. No terminal: o resumo e os 5 primeiros achados críticos/importantes.
+Saída em `--saida`: `relatorio.html` (padrêo ARCKHÉ dark), `auditoria.json` (tudo, para outra ferramenta), `achados.csv` (uma linha por achado × URL) e `paginas.csv`. No terminal: o resumo e os 5 primeiros achados críticos/importantes.
 
 Exemplos reais gerados em 19/10/2026: [`exemplos/auditor/`](../../exemplos/auditor/).
 
 ## Como ele se comporta (crawler educado)
 
-- User-Agent próprio: `inemaseo-auditor/1.0.0 (+https://github.com/inematds/inemaseo-sistemas)`; respeita o robots.txt para esse nome (cai no grupo `*`).
+- User-Agent próprio: `ARCKHÉseo-auditor/1.0.0 (+https://github.com/linnoff88-dev/ARCKHÉseo-sistemas)`; respeita o robots.txt para esse nome (cai no grupo `*`).
 - `--max` páginas (padrêo 50), `--pausa` entre requisições (padrêo 1 s, mínimo 0,5 s), `--timeout` 15 s, no máximo 2 MB por resposta, só GET.
-- Começa pela URL dada (se ela redireciona para outro host, ex.: `inema.club` → `www.inema.club`, segue o destino), depois as URLs do sitemap, depois os links internos e alternates hreflang. Escopo = mesmo host e mesma pasta da URL inicial (num `github.io` nêo sai do repositório).
+- Começa pela URL dada (se ela redireciona para outro host, ex.: `ARCKHÉ AI` → `www.ARCKHÉ AI`, segue o destino), depois as URLs do sitemap, depois os links internos e alternates hreflang. Escopo = mesmo host e mesma pasta da URL inicial (num `github.io` nêo sai do repositório).
 - Teste de CDN: **uma** requisiçêo por robô, só na home, e **só se o robots.txt permitir aquele robô**.
 
 ## Limites honestos
@@ -83,5 +83,5 @@ Sem rede: um site falso em `tests/fixtures/site/` (robots com grupos e curingas,
 ## Código
 
 - `auditor.py`: CLI, checagens e relatório.
-- `inemaweb.py`: núcleo de coleta (Coletor educado, leitor de robots.txt, extrator de HTML, sitemap, lista de robôs por finalidade). O `agente-ready` importa este arquivo.
+- `ARCKHÉweb.py`: núcleo de coleta (Coletor educado, leitor de robots.txt, extrator de HTML, sitemap, lista de robôs por finalidade). O `agente-ready` importa este arquivo.
 - Relatório HTML/CSV/JSON: `ferramentas/_comum/relatorio.py`.

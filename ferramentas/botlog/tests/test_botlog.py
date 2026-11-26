@@ -60,7 +60,7 @@ class TestListas(unittest.TestCase):
         self.assertEqual(versoes, {4, 6})
 
     def test_ip_real_do_log_e_oficial(self):
-        # IPs vistos no log real de desenho.inema.pro (VPS6, 06–19/10/2026)
+        # IPs vistos no log real de desenho.ARCKHÉ.pro (VPS6, 06–19/10/2026)
         self.assertTrue(B.ip_na_lista('74.7.227.62', ['openai.com_gptbot.json']))
         self.assertTrue(B.ip_na_lista('216.73.217.101', ['claude.com_bots.json']))
         self.assertFalse(B.ip_na_lista('192.0.2.10', ['openai.com_gptbot.json']))
@@ -150,7 +150,7 @@ class TestCLI(unittest.TestCase):
         r = B.analisar([EX / 'MONTADO_access.log', EX / 'MONTADO_cloudflare.jsonl'], EX / 'MONTADO_sitemap.xml')
         self.assertEqual(len(r['falsos']), 3)
         self.assertEqual(r['nunca_visitadas'], ['/blog/post-b/'])
-        real = B.analisar([EX / 'REAL_desenho-inema-pro_robos.log'])
+        real = B.analisar([EX / 'REAL_desenho-ARCKHÉ-pro_robos.log'])
         self.assertTrue(all(x['falsos'] == 0 for x in real['robos']))
 
 

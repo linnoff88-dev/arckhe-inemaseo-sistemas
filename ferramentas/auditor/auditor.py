@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""auditor — raio-x de SEO técnico do HTML que o servidor entrega (evoluçêo do auditoria.sh do inemaSEO).
+"""auditor — raio-x de SEO técnico do HTML que o servidor entrega (evoluçêo do auditoria.sh do ARCKHÉSEO).
 
 Crawler local educado: respeita robots.txt, limite de páginas (--max) e pausa entre requisições,
 User-Agent próprio. Só GET em páginas públicas. Nenhuma API.
@@ -15,7 +15,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 sys.path.insert(0, str(AQUI.parent))
-import inemaweb as W  # noqa: E402
+import ARCKHÉweb as W  # noqa: E402
 from _comum import relatorio as R  # noqa: E402
 
 F_CANONICO = "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls"
@@ -434,7 +434,7 @@ def main(argv=None):
         description="Audita o SEO técnico do HTML que o servidor entrega: status, canônico, hreflang, noindex, "
                     "título/descriçêo, H1, JSON-LD, links internos e quebrados, imagens sem alt, sitemap, "
                     "robots.txt por finalidade de robô de IA e bloqueio de CDN/WAF. Só leitura, sem API.",
-        epilog="Exemplo: python3 auditor.py https://inema.club --max 50 --saida ../../exemplos/auditor/inema.club")
+        epilog="Exemplo: python3 auditor.py https://ARCKHÉ AI --max 50 --saida ../../exemplos/auditor/ARCKHÉ AI")
     ap.add_argument("url", help="URL inicial (home do site ou pasta de um guia no github.io)")
     ap.add_argument("--max", type=int, default=50, help="máximo de páginas a rastrear (padrêo 50)")
     ap.add_argument("--pausa", type=float, default=1.0, help="segundos entre requisições (padrêo 1.0; mínimo 0.5)")

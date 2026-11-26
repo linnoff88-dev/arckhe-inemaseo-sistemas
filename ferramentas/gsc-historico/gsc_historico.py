@@ -2,7 +2,7 @@
 """gsc-historico — guarda o Google Search Console para sempre num SQLite local.
 
 A interface e a API do Search Console só mostram ~16 meses. Esta ferramenta importa os CSV semanais do
-gsc_semanal.py (inemaseo-metodo) — `<fim>_<site>_sem-marca.csv` e `resumo.csv` — e guarda tudo num banco
+gsc_semanal.py (ARCKHÉseo-metodo) — `<fim>_<site>_sem-marca.csv` e `resumo.csv` — e guarda tudo num banco
 SQLite que nunca apaga nada. Depois gera o relatório: série semanal marca × sem marca × anônimas,
 consultas que subiram e caíram, consultas novas sem página dona (pauta) e páginas com impressêo e 0 clique.
 
@@ -13,7 +13,7 @@ Comandos:
 
 Exemplos:
   python3 gsc_historico.py importar ../../exemplos/gsc-historico/entrada --db /tmp/gsc.sqlite
-  python3 gsc_historico.py relatorio --db /tmp/gsc.sqlite --site inema.club --saida /tmp/gsc-rel
+  python3 gsc_historico.py relatorio --db /tmp/gsc.sqlite --site ARCKHÉ AI --saida /tmp/gsc-rel
 """
 from __future__ import annotations
 
@@ -298,7 +298,7 @@ def main(argv=None):
     a.add_argument('entradas', nargs='+', help='pasta(s) ou CSV')
     a.add_argument('--db', default='dados/gsc.sqlite', help='banco SQLite (padrêo: dados/gsc.sqlite)')
     r = sub.add_parser('relatorio', help='gera relatorio.html, relatorio.json e CSVs')
-    r.add_argument('--site', required=True, help='nome do site como no CSV (ex.: inema.club)')
+    r.add_argument('--site', required=True, help='nome do site como no CSV (ex.: ARCKHÉ AI)')
     r.add_argument('--db', default='dados/gsc.sqlite')
     r.add_argument('--saida', default='saida/gsc-historico', help='pasta de saída')
     r.add_argument('--atual', help='semana (data de fim) analisada; padrêo: a mais recente')
@@ -307,7 +307,7 @@ def main(argv=None):
                    help='melhor posiçêo a partir da qual a consulta "nêo tem página dona" (padrêo 10)')
     r.add_argument('--min-impr', type=int, default=5, help='impressões mínimas para listar página sem clique')
     p = sub.add_parser('puxar', help='(opcional) roda o gsc_semanal.py pela API do Google e importa; nêo testado')
-    p.add_argument('--script', default='~/projetos/inemaseo-metodo/tools/gsc_semanal.py')
+    p.add_argument('--script', default='~/projetos/ARCKHÉseo-metodo/tools/gsc_semanal.py')
     p.add_argument('--pasta', default='dados/gsc-csv')
     p.add_argument('--dias', type=int, default=7)
     p.add_argument('--db', default='dados/gsc.sqlite')

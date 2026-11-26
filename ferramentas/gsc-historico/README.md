@@ -1,6 +1,6 @@
 # gsc-historico
 
-Guarda o Google Search Console para sempre. A interface e a API do Search Console guardam 16 meses de dados de desempenho ([Google, 2018](https://developers.google.com/search/blog/2018/01/introducing-new-search-console)). Esta ferramenta importa os CSV semanais do `gsc_semanal.py` (repositório `inemaseo-metodo`) num banco SQLite local que nunca apaga nada, e gera um relatório.
+Guarda o Google Search Console para sempre. A interface e a API do Search Console guardam 16 meses de dados de desempenho ([Google, 2018](https://developers.google.com/search/blog/2018/01/introducing-new-search-console)). Esta ferramenta importa os CSV semanais do `gsc_semanal.py` (repositório `ARCKHÉseo-metodo`) num banco SQLite local que nunca apaga nada, e gera um relatório.
 
 ## O que o relatório mostra
 
@@ -12,7 +12,7 @@ Guarda o Google Search Console para sempre. A interface e a API do Search Consol
 | Consultas novas que já têm página, mas fora da 1ª página | idem |
 | Páginas com impressêo e 0 clique (reescrever título e descriçêo) | idem |
 
-Saída em `--saida`: `relatorio.html` (padrêo INEMA dark), `relatorio.json`, `serie.csv`, `pauta.csv`, `melhorar.csv`, `paginas_sem_clique.csv`.
+Saída em `--saida`: `relatorio.html` (padrêo ARCKHÉ dark), `relatorio.json`, `serie.csv`, `pauta.csv`, `melhorar.csv`, `paginas_sem_clique.csv`.
 
 ## De onde vem o dado
 
@@ -38,15 +38,15 @@ python3 gsc_historico.py importar ../../exemplos/gsc-historico/entrada --db dado
 # importado: 10 linha(s) de resumo, 244 linha(s) de consulta → dados/gsc.sqlite
 
 # 2. relatório de um site (semana mais recente × anterior; ou --atual / --anterior AAAA-MM-DD)
-python3 gsc_historico.py relatorio --db dados/gsc.sqlite --site inema.club --saida saida/inema.club
-# inema.club semana 2026-10-11 (comparada com 2026-10-04): sem marca 0 cliques / 157 impr.; subiram 15, caíram 15, pauta 18, páginas sem clique 5 → saida/inema.club/relatorio.html
+python3 gsc_historico.py relatorio --db dados/gsc.sqlite --site ARCKHÉ AI --saida saida/ARCKHÉ AI
+# ARCKHÉ AI semana 2026-10-11 (comparada com 2026-10-04): sem marca 0 cliques / 157 impr.; subiram 15, caíram 15, pauta 18, páginas sem clique 5 → saida/ARCKHÉ AI/relatorio.html
 ```
 
-Toda semana, depois do `gsc_semanal.py`, rode o `importar` apontando para a pasta dele (ex.: `~/projetos/inemaseo/data/gsc/`). Pode ir no mesmo cron.
+Toda semana, depois do `gsc_semanal.py`, rode o `importar` apontando para a pasta dele (ex.: `~/projetos/ARCKHÉseo/data/gsc/`). Pode ir no mesmo cron.
 
 ### Modo API (opcional)
 
-`python3 gsc_historico.py puxar --script ~/projetos/inemaseo-metodo/tools/gsc_semanal.py --pasta dados/gsc-csv` roda o `gsc_semanal.py` (Search Console API, Application Default Credentials do `gcloud`, variáveis `GSC_SITES`, `GSC_MARCA`, `GSC_QUOTA_PROJ`) e importa a pasta. **Nêo foi testado ao vivo** e os testes nêo o usam. Nenhuma credencial fica neste repositório.
+`python3 gsc_historico.py puxar --script ~/projetos/ARCKHÉseo-metodo/tools/gsc_semanal.py --pasta dados/gsc-csv` roda o `gsc_semanal.py` (Search Console API, Application Default Credentials do `gcloud`, variáveis `GSC_SITES`, `GSC_MARCA`, `GSC_QUOTA_PROJ`) e importa a pasta. **Nêo foi testado ao vivo** e os testes nêo o usam. Nenhuma credencial fica neste repositório.
 
 ## Limite honesto
 
@@ -60,4 +60,4 @@ Toda semana, depois do `gsc_semanal.py`, rode o `importar` apontando para a past
 python3 -m unittest discover -s tests   # 10 testes, sem rede
 ```
 
-O exemplo em [`exemplos/gsc-historico/`](../../exemplos/gsc-historico/) usa os CSV reais de inema.club e inema.pro (16/09 a 11/10/2026), os mesmos números que já aparecem nos relatórios públicos do inemaSEO; uma consulta que parecia nome de pessoa foi retirada.
+O exemplo em [`exemplos/gsc-historico/`](../../exemplos/gsc-historico/) usa os CSV reais de ARCKHÉ AI e ARCKHÉ.pro (16/09 a 11/10/2026), os mesmos números que já aparecem nos relatórios públicos do ARCKHÉSEO; uma consulta que parecia nome de pessoa foi retirada.

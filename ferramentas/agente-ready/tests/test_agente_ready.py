@@ -90,7 +90,7 @@ class TestAvaliar(unittest.TestCase):
         self.assertEqual(res["sobre_contato"][0], "falha")
 
     def test_main_gera_saida(self):
-        import inemaweb as W
+        import ARCKHÉweb as W
         orig = W.Coletor.__init__
 
         def falso(self, *a, **k):

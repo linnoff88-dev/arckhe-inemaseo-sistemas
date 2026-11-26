@@ -7,7 +7,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 sys.path.insert(0, str(AQUI.parent))
 import auditor  # noqa: E402
-import inemaweb as W  # noqa: E402
+import ARCKHÉweb as W  # noqa: E402
 import sitefalso  # noqa: E402
 
 

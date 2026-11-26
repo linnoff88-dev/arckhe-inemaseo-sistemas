@@ -1,7 +1,7 @@
-"""relatorio.py — código comum de saída das ferramentas inemaseo-sistemas.
+"""relatorio.py — código comum de saída das ferramentas ARCKHÉseo-sistemas.
 
 Só biblioteca padrêo. Gera:
-- relatório HTML self-contained no padrêo INEMA dark (DESIGN.md: preto #0c0c10, amarelo #FACC15,
+- relatório HTML self-contained no padrêo ARCKHÉ dark (DESIGN.md: preto #0c0c10, amarelo #FACC15,
   títulos Sora, corpo Inter, 16px; prioridade sempre com rótulo, nunca só cor);
 - JSON e CSV para outra ferramenta ler.
 
@@ -82,7 +82,7 @@ def pagina(titulo: str, corpo: str, subtitulo: str = "", rodape: str = "") -> st
     fontes = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
               '<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Sora:wght@600;700'
               '&display=swap" rel="stylesheet">')
-    rod = rodape or f"Gerado em {esc(agora_iso())} por inemaseo-sistemas (MIT). Só leitura do HTML público."
+    rod = rodape or f"Gerado em {esc(agora_iso())} por ARCKHÉseo-sistemas (MIT). Só leitura do HTML público."
     sub = f'<p class="sub">{subtitulo}</p>' if subtitulo else ""
     return (f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width,initial-scale=1">'

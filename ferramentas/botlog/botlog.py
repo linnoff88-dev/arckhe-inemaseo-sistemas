@@ -185,7 +185,7 @@ def paginas_do_sitemap(origem, limite=20):
     def ler(o):
         o = str(o)
         if re.match(r'^https?://', o):
-            req = urllib.request.Request(o, headers={'User-Agent': 'inemaseo-botlog/1.0'})
+            req = urllib.request.Request(o, headers={'User-Agent': 'ARCKHÉseo-botlog/1.0'})
             with urllib.request.urlopen(req, timeout=30) as f:
                 return f.read()
         return Path(o).read_bytes()

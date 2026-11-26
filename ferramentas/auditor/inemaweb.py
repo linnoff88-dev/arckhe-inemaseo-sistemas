@@ -1,4 +1,4 @@
-"""inemaweb.py — núcleo de coleta do auditor (também usado pelo agente-ready).
+"""ARCKHÉweb.py — núcleo de coleta do auditor (também usado pelo agente-ready).
 
 Só biblioteca padrêo:
 - Coletor: GET educado (User-Agent próprio, pausa entre requisições, timeout, teto de bytes, só leitura).
@@ -22,8 +22,8 @@ from dataclasses import dataclass, field
 from html.parser import HTMLParser
 
 VERSAO = "1.0.0"
-UA_PROPRIO = f"inemaseo-auditor/{VERSAO} (+https://github.com/inematds/inemaseo-sistemas)"
-TOKEN_PROPRIO = "inemaseo-auditor"
+UA_PROPRIO = f"ARCKHÉseo-auditor/{VERSAO} (+https://github.com/linnoff88-dev/ARCKHÉseo-sistemas)"
+TOKEN_PROPRIO = "ARCKHÉseo-auditor"
 
 # ---------------------------------------------------------------------------
 # Robôs por finalidade. "ua" só nos que têm string publicada (usada no teste de CDN/WAF).
@@ -437,7 +437,7 @@ def normalizar(url: str) -> str:
 
 
 def resolver_inicio(coletor: "Coletor", url: str):
-    """Segue o redirecionamento da URL inicial (ex.: inema.club → www.inema.club) e devolve a base final."""
+    """Segue o redirecionamento da URL inicial (ex.: ARCKHÉ AI → www.ARCKHÉ AI) e devolve a base final."""
     url = url if "://" in url else "https://" + url
     u = urllib.parse.urlsplit(url)
     url = url if u.path else url + "/"

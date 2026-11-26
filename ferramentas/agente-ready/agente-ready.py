@@ -3,7 +3,7 @@
 
 Evoluçêo do webmcp-readiness (sem alterar aquele repo). Lê a home e algumas páginas do sitemap,
 como um robô que nêo roda JavaScript. Só GET em páginas públicas; respeita robots.txt; nenhuma API.
-Reaproveita o núcleo de coleta do auditor (ferramentas/auditor/inemaweb.py).
+Reaproveita o núcleo de coleta do auditor (ferramentas/auditor/ARCKHÉweb.py).
 """
 from __future__ import annotations
 
@@ -17,11 +17,11 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "auditor"))
 sys.path.insert(0, str(AQUI.parent))
-import inemaweb as W  # noqa: E402
+import ARCKHÉweb as W  # noqa: E402
 from _comum import relatorio as R  # noqa: E402
 
 PESOS = AQUI / "pesos.json"
-UA = W.UA_PROPRIO.replace("inemaseo-auditor", "inemaseo-agente-ready")
+UA = W.UA_PROPRIO.replace("ARCKHÉseo-auditor", "ARCKHÉseo-agente-ready")
 
 # WebMCP — especificaçêo do W3C WebML CG, Draft Community Group Report de 16/10/2026:
 # document.modelContext.registerTool({name, description, inputSchema, execute, annotations}, {signal, exposedTo})
@@ -276,7 +276,7 @@ def main(argv=None):
         description="Nota de prontidêo do site para IA e agentes (0–100) com pesos públicos em pesos.json: acesso "
                     "dos robôs (robots por finalidade, CDN), entidade, conteúdo extraível, descoberta, WebMCP "
                     "(document.modelContext) e formulários. Só leitura, sem API.",
-        epilog="Exemplo: python3 agente-ready.py https://inema.club --saida ../../exemplos/agente-ready/inema.club")
+        epilog="Exemplo: python3 agente-ready.py https://ARCKHÉ AI --saida ../../exemplos/agente-ready/ARCKHÉ AI")
     ap.add_argument("url", help="URL inicial (home ou pasta de um guia no github.io)")
     ap.add_argument("--paginas", type=int, default=4, help="páginas do sitemap além da home (padrêo 4, teto 50)")
     ap.add_argument("--max-scripts", type=int, default=8, help="scripts de mesma origem lidos na busca por WebMCP (padrêo 8)")
