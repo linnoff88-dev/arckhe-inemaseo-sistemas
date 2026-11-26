@@ -1,7 +1,7 @@
 """relatorio.py — código comum de saída das ferramentas inemaseo-sistemas.
 
-Só biblioteca padrão. Gera:
-- relatório HTML self-contained no padrão INEMA dark (DESIGN.md: preto #0c0c10, amarelo #FACC15,
+Só biblioteca padrêo. Gera:
+- relatório HTML self-contained no padrêo INEMA dark (DESIGN.md: preto #0c0c10, amarelo #FACC15,
   títulos Sora, corpo Inter, 16px; prioridade sempre com rótulo, nunca só cor);
 - JSON e CSV para outra ferramenta ler.
 
@@ -12,7 +12,7 @@ Uso típico:
     html = R.pagina("Título", R.bloco("Resumo", "<p>…</p>") + R.tabela(["a","b"], [[1,2]]))
     R.salvar_texto("saida/relatorio.html", html)
 
-Funções aditivas: se outra ferramenta precisar de algo novo, acrescente, não altere assinatura.
+Funções aditivas: se outra ferramenta precisar de algo novo, acrescente, nêo altere assinatura.
 """
 from __future__ import annotations
 

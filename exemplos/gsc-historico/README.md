@@ -10,4 +10,4 @@ python3 gsc_historico.py relatorio --db /tmp/gsc.sqlite --site inema.club --said
 python3 gsc_historico.py relatorio --db /tmp/gsc.sqlite --site inema.pro  --saida ../../exemplos/gsc-historico/saida-inema.pro
 ```
 
-O banco SQLite não vai para o repositório (`.gitignore`); o comando acima recria.
+O banco SQLite nêo vai para o repositório (`.gitignore`); o comando acima recria.

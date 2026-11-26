@@ -58,7 +58,7 @@ class TestImportar(Base):
         self.assertEqual(c1['ignorados'], ['outro.csv'])
         self.assertEqual(c2['linhas'], 7)
         n = self.con.execute('SELECT COUNT(*) FROM linhas').fetchone()[0]
-        self.assertEqual(n, 7)  # reimportar não duplica
+        self.assertEqual(n, 7)  # reimportar nêo duplica
 
     def test_nome_do_arquivo(self):
         m = G.NOME_SEMANA.match('2026-10-11_inema.club_sem-marca.csv')

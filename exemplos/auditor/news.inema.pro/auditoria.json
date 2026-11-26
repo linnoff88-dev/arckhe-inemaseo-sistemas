@@ -134,10 +134,10 @@
         "final": "https://news.inema.pro/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "news.inema.pro — O que mudou em IA esta semana, explicado pra quem não é da área",
+        "titulo": "news.inema.pro — O que mudou em IA esta semana, explicado pra quem nêo é da área",
         "descricao": "Briefing diário de inteligência artificial em linguagem simples, eventos do ecossistema INEMA e trilhas gratuitas para aprender.",
         "h1": [
-          "O que mudou em IA esta semana, explicado pra quem não é da área."
+          "O que mudou em IA esta semana, explicado pra quem nêo é da área."
         ],
         "lang": "pt-BR",
         "canonicos": [
@@ -1554,7 +1554,7 @@
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "Robótica do Zero ao Expert: do ESP32 ao braço que aprende | news.inema.pro",
-        "descricao": "Curso refeito em 2026 com 31 módulos, que vai do ESP32 à criação de um braço robótico que aprende.",
+        "descricao": "Curso refeito em 2026 com 31 módulos, que vai do ESP32 à criaçêo de um braço robótico que aprende.",
         "h1": [
           "Robótica do Zero ao Expert: do ESP32 ao braço que aprende"
         ],
@@ -1683,7 +1683,7 @@
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "git-jardineiro: aprenda Git com a imagem de um jardim | news.inema.pro",
-        "descricao": "Projeto explica clone, commit, branch, merge e push usando a comparação com um jardim.",
+        "descricao": "Projeto explica clone, commit, branch, merge e push usando a comparaçêo com um jardim.",
         "h1": [
           "git-jardineiro: aprenda Git com a imagem de um jardim"
         ],
@@ -1940,10 +1940,10 @@
         "final": "https://news.inema.pro/noticias/ftd/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "FTD — Formação em Transformação Digital: 3 níveis e 27 módulos | news.inema.pro",
-        "descricao": "Curso reformulado em três níveis e 27 módulos, com exemplos para apoiar a Formação em Transformação Digital.",
+        "titulo": "FTD — Formaçêo em Transformaçêo Digital: 3 níveis e 27 módulos | news.inema.pro",
+        "descricao": "Curso reformulado em três níveis e 27 módulos, com exemplos para apoiar a Formaçêo em Transformaçêo Digital.",
         "h1": [
-          "FTD — Formação em Transformação Digital: 3 níveis e 27 módulos"
+          "FTD — Formaçêo em Transformaçêo Digital: 3 níveis e 27 módulos"
         ],
         "lang": "pt-BR",
         "canonicos": [
@@ -1983,10 +1983,10 @@
         "final": "https://news.inema.pro/en/noticias/ftd/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "FTD — Formação em Transformação Digital: 3 levels and 27 modules | news.inema.pro",
-        "descricao": "Redesigned course with three levels and 27 modules, with examples to support Formação em Transformação Digital.",
+        "titulo": "FTD — Formaçêo em Transformaçêo Digital: 3 levels and 27 modules | news.inema.pro",
+        "descricao": "Redesigned course with three levels and 27 modules, with examples to support Formaçêo em Transformaçêo Digital.",
         "h1": [
-          "FTD — Formação em Transformação Digital: 3 levels and 27 modules"
+          "FTD — Formaçêo em Transformaçêo Digital: 3 levels and 27 modules"
         ],
         "lang": "en",
         "canonicos": [
@@ -2026,10 +2026,10 @@
         "final": "https://news.inema.pro/es/noticias/ftd/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "FTD — Formação em Transformação Digital: 3 niveles y 27 módulos | news.inema.pro",
-        "descricao": "Curso renovado en tres niveles y 27 módulos, con ejemplos para apoyar la Formación em Transformação Digital.",
+        "titulo": "FTD — Formaçêo em Transformaçêo Digital: 3 niveles y 27 módulos | news.inema.pro",
+        "descricao": "Curso renovado en tres niveles y 27 módulos, con ejemplos para apoyar la Formación em Transformaçêo Digital.",
         "h1": [
-          "FTD — Formação em Transformação Digital: 3 niveles y 27 módulos"
+          "FTD — Formaçêo em Transformaçêo Digital: 3 niveles y 27 módulos"
         ],
         "lang": "es",
         "canonicos": [
@@ -2069,10 +2069,10 @@
         "final": "https://news.inema.pro/noticias/voicestudio/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "VoiceStudio: clone de voz, dublagem e transcrição no próprio computador | news.inema.pro",
-        "descricao": "O VoiceStudio oferece clonagem de voz, dublagem e transcrição local como alternativa ao ElevenLabs.",
+        "titulo": "VoiceStudio: clone de voz, dublagem e transcriçêo no próprio computador | news.inema.pro",
+        "descricao": "O VoiceStudio oferece clonagem de voz, dublagem e transcriçêo local como alternativa ao ElevenLabs.",
         "h1": [
-          "VoiceStudio: clone de voz, dublagem e transcrição no próprio computador"
+          "VoiceStudio: clone de voz, dublagem e transcriçêo no próprio computador"
         ],
         "lang": "pt-BR",
         "canonicos": [
@@ -2317,7 +2317,7 @@
       "id": "titulo-tamanho",
       "prioridade": "melhoria",
       "titulo": "Título muito curto ou longo (fora de 15–65 caracteres)",
-      "detalhe": "Faixa prática herdada do webmcp-readiness, não regra do Google (o Google corta pela largura). Fonte: https://developers.google.com/search/docs/appearance/title-link",
+      "detalhe": "Faixa prática herdada do webmcp-readiness, nêo regra do Google (o Google corta pela largura). Fonte: https://developers.google.com/search/docs/appearance/title-link",
       "como_corrigir": "Deixe o assunto principal nas primeiras palavras.",
       "url": "https://news.inema.pro/ (80); https://news.inema.pro/en/ (85); https://news.inema.pro/es/ (85); https://news.inema.pro/noticias/video-viral-9x16/ (99); https://news.inema.pro/en/noticias/video-viral-9x16/ (103) (+45)",
       "urls": [
@@ -2378,8 +2378,8 @@
       "id": "llms",
       "prioridade": "info",
       "titulo": "llms.txt: HTTP 200",
-      "detalhe": "Opcional. Estudo do Ahrefs (jun/2026, 137 mil domínios): 97% dos arquivos não receberam nenhuma requisição; o guia de IA do Google diz que pode ignorar. Fonte: https://ahrefs.com/blog/llmstxt-study/",
-      "como_corrigir": "Não é prioridade; não venda como alavanca.",
+      "detalhe": "Opcional. Estudo do Ahrefs (jun/2026, 137 mil domínios): 97% dos arquivos nêo receberam nenhuma requisiçêo; o guia de IA do Google diz que pode ignorar. Fonte: https://ahrefs.com/blog/llmstxt-study/",
+      "como_corrigir": "Nêo é prioridade; nêo venda como alavanca.",
       "url": "",
       "urls": [],
       "fonte": "https://ahrefs.com/blog/llmstxt-study/"

@@ -73,7 +73,7 @@ class TestPagina(unittest.TestCase):
 
     def test_head_sem_fechamento(self):
         p = W.Pagina("https://x/", "<html><head><title>T</title><body><h1>Oi</h1><p>um dois tres quatro</p></body></html>")
-        self.assertEqual(p.palavras, 5)  # Oi + 4 palavras; <title> não conta
+        self.assertEqual(p.palavras, 5)  # Oi + 4 palavras; <title> nêo conta
 
     def test_jsonld_graph_e_invalido(self):
         p = W.Pagina("https://ex.test/a", (sitefalso.FIX / "a.html").read_text(encoding="utf-8"))

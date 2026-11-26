@@ -45,7 +45,7 @@
       "id": "robots_busca",
       "categoria": "acesso",
       "peso": 12,
-      "titulo": "robots.txt libera os robôs de busca e citação",
+      "titulo": "robots.txt libera os robôs de busca e citaçêo",
       "por_que": "Googlebot, Bingbot, OAI-SearchBot, Claude-SearchBot e PerplexityBot montam as respostas com fonte. Bloqueado = some das respostas daquele assistente.",
       "fonte": [
         "https://platform.openai.com/docs/bots",
@@ -61,7 +61,7 @@
       "categoria": "acesso",
       "peso": 6,
       "titulo": "robots.txt libera os agentes a pedido do usuário",
-      "por_que": "ChatGPT-User, Claude-User e Perplexity-User leem a página quando alguém pede. Bloqueado = o agente não consegue abrir o seu site.",
+      "por_que": "ChatGPT-User, Claude-User e Perplexity-User leem a página quando alguém pede. Bloqueado = o agente nêo consegue abrir o seu site.",
       "fonte": [
         "https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how",
         "https://docs.perplexity.ai/guides/bots"
@@ -74,8 +74,8 @@
       "id": "cdn_robos",
       "categoria": "acesso",
       "peso": 12,
-      "titulo": "CDN/WAF não barra User-Agent de robô de IA",
-      "por_que": "robots.txt é pedido; quem bloqueia de verdade é a CDN. O Google pede o rastreamento liberado em robots.txt e em qualquer CDN. Limite: só detecta regra por User-Agent, não por IP verificado.",
+      "titulo": "CDN/WAF nêo barra User-Agent de robô de IA",
+      "por_que": "robots.txt é pedido; quem bloqueia de verdade é a CDN. O Google pede o rastreamento liberado em robots.txt e em qualquer CDN. Limite: só detecta regra por User-Agent, nêo por IP verificado.",
       "fonte": [
         "https://developers.google.com/search/docs/appearance/ai-features",
         "https://developers.cloudflare.com/ai-crawl-control/"
@@ -128,7 +128,7 @@
       "categoria": "conteudo",
       "peso": 10,
       "titulo": "Conteúdo principal no HTML entregue (sem depender de JavaScript)",
-      "por_que": "O que o servidor entrega é o que o robô lê sem renderizar. O Google renderiza JS em segunda fila; robôs de IA que não rodam JS: [a confirmar por robô].",
+      "por_que": "O que o servidor entrega é o que o robô lê sem renderizar. O Google renderiza JS em segunda fila; robôs de IA que nêo rodam JS: [a confirmar por robô].",
       "fonte": [
         "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics"
       ],
@@ -141,7 +141,7 @@
       "categoria": "conteudo",
       "peso": 6,
       "titulo": "Resposta visível em texto (H1 + parágrafo com 20+ palavras)",
-      "por_que": "A resposta precisa estar em texto na página, não só em vídeo, imagem ou interação.",
+      "por_que": "A resposta precisa estar em texto na página, nêo só em vídeo, imagem ou interaçêo.",
       "fonte": [
         "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
       ],
@@ -166,8 +166,8 @@
       "id": "datas",
       "categoria": "conteudo",
       "peso": 5,
-      "titulo": "Data de publicação ou atualização",
-      "por_que": "datePublished/dateModified ou <time> deixam claro se a informação é atual.",
+      "titulo": "Data de publicaçêo ou atualizaçêo",
+      "por_que": "datePublished/dateModified ou <time> deixam claro se a informaçêo é atual.",
       "fonte": [
         "https://developers.google.com/search/docs/appearance/structured-data/article"
       ],
@@ -193,7 +193,7 @@
       "categoria": "descoberta",
       "peso": 3,
       "titulo": "lastmod no sitemap",
-      "por_que": "Sem data, o robô não sabe o que mudou.",
+      "por_que": "Sem data, o robô nêo sabe o que mudou.",
       "fonte": [
         "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap"
       ],
@@ -232,13 +232,13 @@
       "categoria": "descoberta",
       "peso": 2,
       "titulo": "llms.txt (opcional, peso baixo)",
-      "por_que": "Barato, útil como índice para agentes de código. Sem evidência de ganho de citação: Ahrefs (jun/2026, 137 mil domínios) viu 97% dos arquivos sem nenhuma requisição; o guia de IA do Google diz que pode ignorar.",
+      "por_que": "Barato, útil como índice para agentes de código. Sem evidência de ganho de citaçêo: Ahrefs (jun/2026, 137 mil domínios) viu 97% dos arquivos sem nenhuma requisiçêo; o guia de IA do Google diz que pode ignorar.",
       "fonte": [
         "https://ahrefs.com/blog/llmstxt-study/",
         "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
       ],
       "status": "falha",
-      "detalhe": "HTTP 404 (é HTML, não conta)",
+      "detalhe": "HTTP 404 (é HTML, nêo conta)",
       "pontos": 0
     },
     {
@@ -246,7 +246,7 @@
       "categoria": "webmcp",
       "peso": 5,
       "titulo": "Ferramentas WebMCP registradas com document.modelContext.registerTool()",
-      "por_que": "WebMCP deixa o site oferecer ações a agentes no navegador. Rascunho do W3C Community Group (16/10/2026), fora da trilha de padrão, sem navegador estável: é preparação, não fator de ranking. navigator.modelContext é nome antigo (vale parcial).",
+      "por_que": "WebMCP deixa o site oferecer ações a agentes no navegador. Rascunho do W3C Community Group (16/10/2026), fora da trilha de padrêo, sem navegador estável: é preparaçêo, nêo fator de ranking. navigator.modelContext é nome antigo (vale parcial).",
       "fonte": [
         "https://webmachinelearning.github.io/webmcp/"
       ],
@@ -258,8 +258,8 @@
       "id": "webmcp_politica",
       "categoria": "webmcp",
       "peso": 1,
-      "titulo": "Permissions-Policy não desliga as ferramentas que o site registra",
-      "por_que": "Permissions-Policy: tools=() desliga a API no documento. Bom onde não há WebMCP; ruim se o site registra ferramentas.",
+      "titulo": "Permissions-Policy nêo desliga as ferramentas que o site registra",
+      "por_que": "Permissions-Policy: tools=() desliga a API no documento. Bom onde nêo há WebMCP; ruim se o site registra ferramentas.",
       "fonte": [
         "https://webmachinelearning.github.io/webmcp/#permissions-policy"
       ],
@@ -272,7 +272,7 @@
       "categoria": "webmcp",
       "peso": 2,
       "titulo": "HTTPS (contexto seguro)",
-      "por_que": "document.modelContext só existe em contexto seguro ([SecureContext] na especificação).",
+      "por_que": "document.modelContext só existe em contexto seguro ([SecureContext] na especificaçêo).",
       "fonte": [
         "https://webmachinelearning.github.io/webmcp/#document-extension"
       ],
@@ -311,7 +311,7 @@
       "categoria": "informativo",
       "peso": 0,
       "titulo": "Robôs de treino (GPTBot, ClaudeBot, Google-Extended)",
-      "por_que": "Bloquear treino é escolha do dono e em geral não tira da busca. Google-Extended não afeta a Busca do Google.",
+      "por_que": "Bloquear treino é escolha do dono e em geral nêo tira da busca. Google-Extended nêo afeta a Busca do Google.",
       "fonte": [
         "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers"
       ],
@@ -324,12 +324,12 @@
       "categoria": "informativo",
       "peso": 0,
       "titulo": "Content-Signal no robots.txt",
-      "por_que": "Proposta da Cloudflare para declarar uso permitido (busca, treino). Adoção baixa; não é padrão. [a confirmar: página oficial da política]",
+      "por_que": "Proposta da Cloudflare para declarar uso permitido (busca, treino). Adoçêo baixa; nêo é padrêo. [a confirmar: página oficial da política]",
       "fonte": [
         "https://blog.cloudflare.com/agent-readiness/"
       ],
       "status": "info",
-      "detalhe": "não declarado",
+      "detalhe": "nêo declarado",
       "pontos": null
     },
     {
@@ -337,7 +337,7 @@
       "categoria": "informativo",
       "peso": 0,
       "titulo": "Resposta em Markdown com Accept: text/markdown",
-      "por_que": "O scanner da Cloudflare checa essa negociação. Sem evidência pública de efeito em citação.",
+      "por_que": "O scanner da Cloudflare checa essa negociaçêo. Sem evidência pública de efeito em citaçêo.",
       "fonte": [
         "https://blog.cloudflare.com/agent-readiness/"
       ],

@@ -33,7 +33,7 @@ class TestNormaliza(unittest.TestCase):
         self.assertEqual(B.norm_url('ex.com/a'), 'ex.com/a')
 
     def test_texto(self):
-        self.assertEqual(B.norm_txt('  Ação, IA!  '), 'acao ia')
+        self.assertEqual(B.norm_txt('  Açêo, IA!  '), 'acao ia')
 
     def test_colunas_auto_e_manual(self):
         self.assertEqual(B.mapear_colunas(['Date', 'Page', 'Citations']),

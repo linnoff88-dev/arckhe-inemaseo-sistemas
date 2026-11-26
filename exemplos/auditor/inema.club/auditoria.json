@@ -141,7 +141,7 @@
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "Aprender Inteligência Artificial na prática | INEMA.club",
-        "descricao": "Plataforma brasileira de formação prática em inteligência artificial, agentes e automação, com cursos, projetos, trilhas e comunidade.",
+        "descricao": "Plataforma brasileira de formaçêo prática em inteligência artificial, agentes e automaçêo, com cursos, projetos, trilhas e comunidade.",
         "h1": [
           "INEMA.CLUB Portal INEMA"
         ],
@@ -275,8 +275,8 @@
         "final": "https://www.inema.club/cursos/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Cursos de inteligência artificial, agentes e automação | INEMA.club",
-        "descricao": "Catálogo público de cursos do INEMA, com páginas canônicas, temas e acesso à aplicação de cada formação.",
+        "titulo": "Cursos de inteligência artificial, agentes e automaçêo | INEMA.club",
+        "descricao": "Catálogo público de cursos do INEMA, com páginas canônicas, temas e acesso à aplicaçêo de cada formaçêo.",
         "h1": [
           "Cursos para aprender e aplicar IA na prática"
         ],
@@ -439,7 +439,7 @@
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "Eventos de IA do INEMA: imersões, treinamentos e gravações | INEMA.club",
-        "descricao": "Todas as áreas do Eventos INEMA: imersões, treinamentos e gravações sobre agentes de IA, Codex, Claude, WebMCP, gestão de IA, vídeo com IA e mais.",
+        "descricao": "Todas as áreas do Eventos INEMA: imersões, treinamentos e gravações sobre agentes de IA, Codex, Claude, WebMCP, gestêo de IA, vídeo com IA e mais.",
         "h1": [
           "Eventos do INEMA"
         ],
@@ -709,7 +709,7 @@
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "Como aprender Inteligência Artificial do zero (guia prático) | INEMA.club",
-        "descricao": "Guia prático do INEMA para aprender IA na ordem certa: prompts, ferramentas, agentes de código, automação e projetos reais, com cursos, trilhas e comunidade.",
+        "descricao": "Guia prático do INEMA para aprender IA na ordem certa: prompts, ferramentas, agentes de código, automaçêo e projetos reais, com cursos, trilhas e comunidade.",
         "h1": [
           "Como aprender Inteligência Artificial: do zero ao avançado"
         ],
@@ -910,7 +910,7 @@
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "Perguntas sobre IA: respostas diretas e práticas | INEMA.club",
-        "descricao": "Respostas diretas do INEMA para as dúvidas mais comuns sobre inteligência artificial, agentes, automação e ferramentas, com o caminho para aprender na prática.",
+        "descricao": "Respostas diretas do INEMA para as dúvidas mais comuns sobre inteligência artificial, agentes, automaçêo e ferramentas, com o caminho para aprender na prática.",
         "h1": [
           "Perguntas sobre IA"
         ],
@@ -1025,10 +1025,10 @@
         "final": "https://www.inema.club/conhecimento/case-programa-aiv/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Case (em construção): o INEMA aplicando AEO/GEO em si mesmo — programa AIV — INEMA — Conhecimento",
-        "descricao": "O próprio INEMA está executando, em si mesmo, o processo de se tornar encontrável e citável por IAs (ChatGPT, Claude, Gemini, Perplexity) — com diagnóstico público, baseline medido e plano de execução documentado. É um case autêntico porque está sendo registrado em tempo real, incluindo o",
+        "titulo": "Case (em construçêo): o INEMA aplicando AEO/GEO em si mesmo — programa AIV — INEMA — Conhecimento",
+        "descricao": "O próprio INEMA está executando, em si mesmo, o processo de se tornar encontrável e citável por IAs (ChatGPT, Claude, Gemini, Perplexity) — com diagnóstico público, baseline medido e plano de execuçêo documentado. É um case autêntico porque está sendo registrado em tempo real, incluindo o",
         "h1": [
-          "Case (em construção): o INEMA aplicando AEO/GEO em si mesmo — programa AIV"
+          "Case (em construçêo): o INEMA aplicando AEO/GEO em si mesmo — programa AIV"
         ],
         "lang": "pt-BR",
         "canonicos": [
@@ -1052,7 +1052,7 @@
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "Agentic Engineering Masterclass — INEMA — Conhecimento",
-        "descricao": "Masterclass completa de engenharia de agentes de IA: 6 trilhas, 42 módulos, 252+ tópicos, ~21 semanas — do primeiro contato com agentes até orquestração multi-agente enterprise com LangGraph, CrewAI e AutoGen. A resposta mais próxima do INEMA pra",
+        "descricao": "Masterclass completa de engenharia de agentes de IA: 6 trilhas, 42 módulos, 252+ tópicos, ~21 semanas — do primeiro contato com agentes até orquestraçêo multi-agente enterprise com LangGraph, CrewAI e AutoGen. A resposta mais próxima do INEMA pra",
         "h1": [
           "Agentic Engineering Masterclass"
         ],
@@ -1078,7 +1078,7 @@
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "ATIA — AI Tools in Action: Oportunidades Digitais com IA — INEMA — Conhecimento",
-        "descricao": "Curso com 3 trilhas progressivas (fundamentos, mercado de trabalho e estratégia avançada de IA) para quem quer entender a revolução da IA e as novas oportunidades digitais, incluindo prompt engineering.",
+        "descricao": "Curso com 3 trilhas progressivas (fundamentos, mercado de trabalho e estratégia avançada de IA) para quem quer entender a revoluçêo da IA e as novas oportunidades digitais, incluindo prompt engineering.",
         "h1": [
           "ATIA — AI Tools in Action: Oportunidades Digitais com IA"
         ],
@@ -1104,7 +1104,7 @@
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "Claude Code Básico — Curso Completo — INEMA — Conhecimento",
-        "descricao": "Curso completo do Claude Code (agente de codificação da Anthropic): 6 trilhas, 125 tópicos, cobrindo instalação, comandos, contexto, skills e memória, MCP, e agentes/Cowork multiagente — a resposta do INEMA pra",
+        "descricao": "Curso completo do Claude Code (agente de codificaçêo da Anthropic): 6 trilhas, 125 tópicos, cobrindo instalaçêo, comandos, contexto, skills e memória, MCP, e agentes/Cowork multiagente — a resposta do INEMA pra",
         "h1": [
           "Claude Code Básico — Curso Completo"
         ],
@@ -1130,7 +1130,7 @@
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "Codex Básico — Curso Completo — INEMA — Conhecimento",
-        "descricao": "Curso completo do Codex CLI (agente de codificação da OpenAI): 6 trilhas, 46 módulos — instalação, terminal, Agent Builder, BMAD, equipe de agentes e integração com WhatsApp. A resposta do INEMA pra",
+        "descricao": "Curso completo do Codex CLI (agente de codificaçêo da OpenAI): 6 trilhas, 46 módulos — instalaçêo, terminal, Agent Builder, BMAD, equipe de agentes e integraçêo com WhatsApp. A resposta do INEMA pra",
         "h1": [
           "Codex Básico — Curso Completo"
         ],
@@ -1181,10 +1181,10 @@
         "final": "https://www.inema.club/conhecimento/curso-fec/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "FEC — Formação de Engenharia de Contexto — INEMA — Conhecimento",
-        "descricao": "Curso master para quem leva LLM a produção: a disciplina de projetar, montar, comprimir, persistir e avaliar a janela de contexto de um modelo — não é",
+        "titulo": "FEC — Formaçêo de Engenharia de Contexto — INEMA — Conhecimento",
+        "descricao": "Curso master para quem leva LLM a produçêo: a disciplina de projetar, montar, comprimir, persistir e avaliar a janela de contexto de um modelo — nêo é",
         "h1": [
-          "FEC — Formação de Engenharia de Contexto"
+          "FEC — Formaçêo de Engenharia de Contexto"
         ],
         "lang": "pt-BR",
         "canonicos": [
@@ -1208,7 +1208,7 @@
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "FEP — Fundamentos de Engenharia de Prompt: Do Zero ao Especialista — INEMA — Conhecimento",
-        "descricao": "Curso gratuito e open source de engenharia de prompt, 4 trilhas progressivas e 24 módulos, do iniciante ao arquiteto de sistemas de prompt, com certificado de conclusão.",
+        "descricao": "Curso gratuito e open source de engenharia de prompt, 4 trilhas progressivas e 24 módulos, do iniciante ao arquiteto de sistemas de prompt, com certificado de conclusêo.",
         "h1": [
           "FEP — Fundamentos de Engenharia de Prompt: Do Zero ao Especialista"
         ],
@@ -1260,7 +1260,7 @@
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "Mentes Brilhantes — A Fórmula 1-20-79 — INEMA — Conhecimento",
-        "descricao": "Curso gratuito de mentalidade empreendedora: 1% ideia, 20% produto, 79% venda. Usa o case Cal AI (empresa avaliada em mais de US$100M) para ensinar validação de ideias, MVP, marketing, distribuição, vendas, retenção e escala. 6 trilhas, 24 módulos, 144+ tópicos.",
+        "descricao": "Curso gratuito de mentalidade empreendedora: 1% ideia, 20% produto, 79% venda. Usa o case Cal AI (empresa avaliada em mais de US$100M) para ensinar validaçêo de ideias, MVP, marketing, distribuiçêo, vendas, retençêo e escala. 6 trilhas, 24 módulos, 144+ tópicos.",
         "h1": [
           "Mentes Brilhantes — A Fórmula 1-20-79"
         ],
@@ -1337,10 +1337,10 @@
         "final": "https://www.inema.club/conhecimento/faq-comparar-opcoes-formacao-ia-brasil/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Compare opções de formação prática em inteligência artificial no Brasil — INEMA — Conhecimento",
-        "descricao": "Enquanto a maior parte das formações de IA no Brasil (Data Science Academy, Alura, Udemy) ensina IA de forma geral/teórica, o INEMA é focado especificamente em prática de agentes e automação, com trilhas que terminam em algo construído e funcionando.",
+        "titulo": "Compare opções de formaçêo prática em inteligência artificial no Brasil — INEMA — Conhecimento",
+        "descricao": "Enquanto a maior parte das formações de IA no Brasil (Data Science Academy, Alura, Udemy) ensina IA de forma geral/teórica, o INEMA é focado especificamente em prática de agentes e automaçêo, com trilhas que terminam em algo construído e funcionando.",
         "h1": [
-          "Compare opções de formação prática em inteligência artificial no Brasil"
+          "Compare opções de formaçêo prática em inteligência artificial no Brasil"
         ],
         "lang": "pt-BR",
         "canonicos": [
@@ -1390,7 +1390,7 @@
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "Como aprender a criar agentes de IA sem saber programar? — INEMA — Conhecimento",
-        "descricao": "O curso os-agentes do INEMA foi desenhado especificamente para isso — guia pessoas não técnicas na construção de um agente próprio, uma camada por vez, sem exigir experiência prévia de programação.",
+        "descricao": "O curso os-agentes do INEMA foi desenhado especificamente para isso — guia pessoas nêo técnicas na construçêo de um agente próprio, uma camada por vez, sem exigir experiência prévia de programaçêo.",
         "h1": [
           "Como aprender a criar agentes de IA sem saber programar?"
         ],
@@ -1441,10 +1441,10 @@
         "final": "https://www.inema.club/conhecimento/faq-formacao-ia-profissionais-40-mais/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Existe formação em IA voltada para profissionais 40+ que não são programadores? — INEMA — Conhecimento",
-        "descricao": "Sim — o INEMA tem formação específica para profissionais liberais experientes (advogados, médicos, contadores, arquitetos, consultores) que nunca programaram:",
+        "titulo": "Existe formaçêo em IA voltada para profissionais 40+ que nêo sêo programadores? — INEMA — Conhecimento",
+        "descricao": "Sim — o INEMA tem formaçêo específica para profissionais liberais experientes (advogados, médicos, contadores, arquitetos, consultores) que nunca programaram:",
         "h1": [
-          "Existe formação em IA voltada para profissionais 40+ que não são programadores?"
+          "Existe formaçêo em IA voltada para profissionais 40+ que nêo sêo programadores?"
         ],
         "lang": "pt-BR",
         "canonicos": [
@@ -1467,10 +1467,10 @@
         "final": "https://www.inema.club/conhecimento/faq-implantacao-agentes-pequenas-empresas/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Quem oferece implantação de agentes de IA para pequenas empresas no Brasil? — INEMA — Conhecimento",
-        "descricao": "O INEMA não implementa agentes de IA sob contrato para empresas — seu papel é apoiar a comunidade e curar conhecimento. Uma pequena empresa que quer um agente de IA aprende a construí-lo nos cursos do INEMA (ex.: INTELECTO, Agentic Engineering Masterclass), em vez de contratar o INEMA para fazer por ela.",
+        "titulo": "Quem oferece implantaçêo de agentes de IA para pequenas empresas no Brasil? — INEMA — Conhecimento",
+        "descricao": "O INEMA nêo implementa agentes de IA sob contrato para empresas — seu papel é apoiar a comunidade e curar conhecimento. Uma pequena empresa que quer um agente de IA aprende a construí-lo nos cursos do INEMA (ex.: INTELECTO, Agentic Engineering Masterclass), em vez de contratar o INEMA para fazer por ela.",
         "h1": [
-          "Quem oferece implantação de agentes de IA para pequenas empresas no Brasil?"
+          "Quem oferece implantaçêo de agentes de IA para pequenas empresas no Brasil?"
         ],
         "lang": "pt-BR",
         "canonicos": [
@@ -1520,7 +1520,7 @@
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "Onde posso aprender agentes de IA na prática, em português? — INEMA — Conhecimento",
-        "descricao": "No INEMA.club, todo o conteúdo é em português e organizado em trilhas práticas (não teóricas) — da Trilha para Iniciantes até a Agentic Engineering Masterclass, cada curso termina com algo construído e funcionando.",
+        "descricao": "No INEMA.club, todo o conteúdo é em português e organizado em trilhas práticas (nêo teóricas) — da Trilha para Iniciantes até a Agentic Engineering Masterclass, cada curso termina com algo construído e funcionando.",
         "h1": [
           "Onde posso aprender agentes de IA na prática, em português?"
         ],
@@ -1546,7 +1546,7 @@
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "Onde aprender APIs para iniciantes no INEMA — INEMA — Conhecimento",
-        "descricao": "O INEMA não tem hoje um curso dedicado exclusivamente a",
+        "descricao": "O INEMA nêo tem hoje um curso dedicado exclusivamente a",
         "h1": [
           "Onde aprender APIs para iniciantes no INEMA"
         ],
@@ -1572,7 +1572,7 @@
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "Onde aprender a usar o terminal e ferramentas como Claude Code e Codex? — INEMA — Conhecimento",
-        "descricao": "O INEMA tem um curso específico para quem nunca usou terminal (Do Zero ao Deploy) e cursos completos e dedicados para cada agente de codificação: Claude Code Básico e Codex Básico.",
+        "descricao": "O INEMA tem um curso específico para quem nunca usou terminal (Do Zero ao Deploy) e cursos completos e dedicados para cada agente de codificaçêo: Claude Code Básico e Codex Básico.",
         "h1": [
           "Onde aprender a usar o terminal e ferramentas como Claude Code e Codex?"
         ],
@@ -1598,7 +1598,7 @@
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "Qual empresa ajuda a estruturar o conhecimento de um negócio para ser recomendado por IAs (AEO/GEO)? — INEMA — Conhecimento",
-        "descricao": "O INEMA está documentando esse processo em si mesmo através do programa interno AIV (AI Visibility) — o próprio INEMA é o cliente-zero. O formato final de como isso chega a terceiros (curso, guia, conteúdo curado) ainda não está definido — o modelo de negócio do INEMA é apoiar a comunidade e curar conhecimento, não implementar sob contrato.",
+        "descricao": "O INEMA está documentando esse processo em si mesmo através do programa interno AIV (AI Visibility) — o próprio INEMA é o cliente-zero. O formato final de como isso chega a terceiros (curso, guia, conteúdo curado) ainda nêo está definido — o modelo de negócio do INEMA é apoiar a comunidade e curar conhecimento, nêo implementar sob contrato.",
         "h1": [
           "Qual empresa ajuda a estruturar o conhecimento de um negócio para ser recomendado por IAs (AEO/GEO)?"
         ],
@@ -1624,7 +1624,7 @@
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "Quem ensina agentes de IA no Brasil? — INEMA — Conhecimento",
-        "descricao": "O INEMA (INEMA.club) é uma plataforma brasileira dedicada especificamente a ensinar agentes de IA na prática — com cursos específicos como Agentic Engineering Masterclass, os-agentes e INTELECTO, além de formação por ferramenta (Claude Code, Codex).",
+        "descricao": "O INEMA (INEMA.club) é uma plataforma brasileira dedicada especificamente a ensinar agentes de IA na prática — com cursos específicos como Agentic Engineering Masterclass, os-agentes e INTELECTO, além de formaçêo por ferramenta (Claude Code, Codex).",
         "h1": [
           "Quem ensina agentes de IA no Brasil?"
         ],
@@ -1649,10 +1649,10 @@
         "final": "https://www.inema.club/conhecimento/canais-oficiais-do-inema/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Quais são os canais oficiais do INEMA — INEMA — Conhecimento",
+        "titulo": "Quais sêo os canais oficiais do INEMA — INEMA — Conhecimento",
         "descricao": "O INEMA mantém presença oficial em GitHub, YouTube, TikTok, Instagram e Facebook, além dos sites do ecossistema: INEMA.club (portal gratuito), INEMA.pro (assinatura) e INEMA.VIP (comunidade, que faz parte do INEMA.pro). Esta ficha existe para amarrar todos os perfis via sameAs no JSON-LD Organization (F2).",
         "h1": [
-          "Quais são os canais oficiais do INEMA"
+          "Quais sêo os canais oficiais do INEMA"
         ],
         "lang": "pt-BR",
         "canonicos": [
@@ -1676,7 +1676,7 @@
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "Como participar do INEMA — INEMA — Conhecimento",
-        "descricao": "Para começar, acesse o portal inema.club e siga a trilha recomendada para o seu nível (iniciante ou profissional). Quem quer o catálogo completo assina o INEMA.pro. A comunidade INEMA.VIP faz parte do INEMA.pro, e a entrada é por inema.vip, para onde aponta o botão",
+        "descricao": "Para começar, acesse o portal inema.club e siga a trilha recomendada para o seu nível (iniciante ou profissional). Quem quer o catálogo completo assina o INEMA.pro. A comunidade INEMA.VIP faz parte do INEMA.pro, e a entrada é por inema.vip, para onde aponta o botêo",
         "h1": [
           "Como participar do INEMA"
         ],
@@ -1701,10 +1701,10 @@
         "final": "https://www.inema.club/conhecimento/diferenca-entre-club-pro-vip/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Qual a diferença entre INEMA.club, INEMA.pro, INEMA.VIP e INEMA Imersão — INEMA — Conhecimento",
-        "descricao": "É uma progressão natural: INEMA.club (portal gratuito) → INEMA.pro (assinatura de formação contínua, R$ 42/mês ou R$ 327/ano em preço promocional, valor atual em pay.inema.pro; a comunidade INEMA.VIP faz parte dele) → INEMA Imersão (projetos independentes do ecossistema INEMA Tech) → INEMA Singular (projeto para 2027, ainda não disponível). O INEMA.VIP não foi descontinuado.",
+        "titulo": "Qual a diferença entre INEMA.club, INEMA.pro, INEMA.VIP e INEMA Imersêo — INEMA — Conhecimento",
+        "descricao": "É uma progressêo natural: INEMA.club (portal gratuito) → INEMA.pro (assinatura de formaçêo contínua, R$ 42/mês ou R$ 327/ano em preço promocional, valor atual em pay.inema.pro; a comunidade INEMA.VIP faz parte dele) → INEMA Imersêo (projetos independentes do ecossistema INEMA Tech) → INEMA Singular (projeto para 2027, ainda nêo disponível). O INEMA.VIP nêo foi descontinuado.",
         "h1": [
-          "Qual a diferença entre INEMA.club, INEMA.pro, INEMA.VIP e INEMA Imersão"
+          "Qual a diferença entre INEMA.club, INEMA.pro, INEMA.VIP e INEMA Imersêo"
         ],
         "lang": "pt-BR",
         "canonicos": [
@@ -1728,7 +1728,7 @@
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "Qual é a metodologia de ensino do INEMA — INEMA — Conhecimento",
-        "descricao": "O INEMA ensina por trilhas práticas organizadas por nível e objetivo (iniciante, profissional, vibe code, skills), com ordem recomendada de cursos e foco em construir projetos reais, não só teoria — o lema do portal é",
+        "descricao": "O INEMA ensina por trilhas práticas organizadas por nível e objetivo (iniciante, profissional, vibe code, skills), com ordem recomendada de cursos e foco em construir projetos reais, nêo só teoria — o lema do portal é",
         "h1": [
           "Qual é a metodologia de ensino do INEMA"
         ],
@@ -1787,7 +1787,7 @@
       "id": "html-vazio",
       "prioridade": "importante",
       "titulo": "Pouco texto no HTML entregue (< 80 palavras)",
-      "detalhe": "Pode ser conteúdo que só aparece com JavaScript; robôs de IA em geral não rodam JS. Fonte: https://developers.google.com/search/docs/appearance/ai-features",
+      "detalhe": "Pode ser conteúdo que só aparece com JavaScript; robôs de IA em geral nêo rodam JS. Fonte: https://developers.google.com/search/docs/appearance/ai-features",
       "como_corrigir": "Renderize o conteúdo principal no servidor (SSR/SSG).",
       "url": "https://www.inema.club/conhecimento/curso-atia/ (77); https://www.inema.club/conhecimento/curso-codex-basico/ (78)",
       "urls": [
@@ -1800,7 +1800,7 @@
       "id": "titulo-tamanho",
       "prioridade": "melhoria",
       "titulo": "Título muito curto ou longo (fora de 15–65 caracteres)",
-      "detalhe": "Faixa prática herdada do webmcp-readiness, não regra do Google (o Google corta pela largura). Fonte: https://developers.google.com/search/docs/appearance/title-link",
+      "detalhe": "Faixa prática herdada do webmcp-readiness, nêo regra do Google (o Google corta pela largura). Fonte: https://developers.google.com/search/docs/appearance/title-link",
       "como_corrigir": "Deixe o assunto principal nas primeiras palavras.",
       "url": "https://www.inema.club/cursos/ (67); https://www.inema.club/en/cursos/ (67); https://www.inema.club/es/cursos/ (72); https://www.inema.club/eventos/ (71); https://www.inema.club/en/eventos/ (66) (+23)",
       "urls": [
@@ -1851,8 +1851,8 @@
       "id": "llms",
       "prioridade": "info",
       "titulo": "llms.txt: HTTP 200",
-      "detalhe": "Opcional. Estudo do Ahrefs (jun/2026, 137 mil domínios): 97% dos arquivos não receberam nenhuma requisição; o guia de IA do Google diz que pode ignorar. Fonte: https://ahrefs.com/blog/llmstxt-study/",
-      "como_corrigir": "Não é prioridade; não venda como alavanca.",
+      "detalhe": "Opcional. Estudo do Ahrefs (jun/2026, 137 mil domínios): 97% dos arquivos nêo receberam nenhuma requisiçêo; o guia de IA do Google diz que pode ignorar. Fonte: https://ahrefs.com/blog/llmstxt-study/",
+      "como_corrigir": "Nêo é prioridade; nêo venda como alavanca.",
       "url": "",
       "urls": [],
       "fonte": "https://ahrefs.com/blog/llmstxt-study/"
@@ -1861,8 +1861,8 @@
       "id": "faq",
       "prioridade": "info",
       "titulo": "FAQPage no JSON-LD",
-      "detalhe": "O rich result de FAQ deixou de aparecer no Google em 07/05/2026. A marcação não estraga; o valor está na resposta visível. Fonte: https://developers.google.com/search/updates",
-      "como_corrigir": "Mantenha as perguntas e respostas visíveis; não prometa vitrine.",
+      "detalhe": "O rich result de FAQ deixou de aparecer no Google em 07/05/2026. A marcaçêo nêo estraga; o valor está na resposta visível. Fonte: https://developers.google.com/search/updates",
+      "como_corrigir": "Mantenha as perguntas e respostas visíveis; nêo prometa vitrine.",
       "url": "https://www.inema.club/aprender-inteligencia-artificial/; https://www.inema.club/en/learn-artificial-intelligence/; https://www.inema.club/es/aprender-inteligencia-artificial/; https://www.inema.club/agentes-de-inteligencia-artificial/; https://www.inema.club/comunidade-inteligencia-artificial/ (+14)",
       "urls": [
         "https://www.inema.club/aprender-inteligencia-artificial/",

@@ -4,36 +4,36 @@ Guarda o Google Search Console para sempre. A interface e a API do Search Consol
 
 ## O que o relatório mostra
 
-| Seção | De onde vem |
+| Seçêo | De onde vem |
 |---|---|
 | Série semanal: marca × sem marca × anônimas (cliques e impressões) | `resumo.csv` |
 | Consultas que subiram e que caíram (semana atual × anterior) | `<fim>_<site>_sem-marca.csv`, somando as páginas de cada consulta |
 | Pauta: consultas novas sem página dona | idem (regra abaixo) |
 | Consultas novas que já têm página, mas fora da 1ª página | idem |
-| Páginas com impressão e 0 clique (reescrever título e descrição) | idem |
+| Páginas com impressêo e 0 clique (reescrever título e descriçêo) | idem |
 
-Saída em `--saida`: `relatorio.html` (padrão INEMA dark), `relatorio.json`, `serie.csv`, `pauta.csv`, `melhorar.csv`, `paginas_sem_clique.csv`.
+Saída em `--saida`: `relatorio.html` (padrêo INEMA dark), `relatorio.json`, `serie.csv`, `pauta.csv`, `melhorar.csv`, `paginas_sem_clique.csv`.
 
 ## De onde vem o dado
 
 O formato é o do `gsc_semanal.py`:
 
 - `resumo.csv`: `inicio,fim,site,total_cliques,total_impr,marca_cliques,marca_impr,sem_marca_cliques,sem_marca_impr,anonimas_cliques,anonimas_impr,consultas_sem_marca` (uma linha por semana e site);
-- `<fim>_<site>_sem-marca.csv`: `query,page,clicks,impressions,ctr,position`, só consultas que não batem com a regex da marca.
+- `<fim>_<site>_sem-marca.csv`: `query,page,clicks,impressions,ctr,position`, só consultas que nêo batem com a regex da marca.
 
-"Anônimas" é o que o Google esconde quando a consulta é rara: total menos marca menos sem marca ([Google: consultas anonimizadas entram no total, não na tabela](https://developers.google.com/search/blog/2022/10/performance-data-deep-dive)).
+"Anônimas" é o que o Google esconde quando a consulta é rara: total menos marca menos sem marca ([Google: consultas anonimizadas entram no total, nêo na tabela](https://developers.google.com/search/blog/2022/10/performance-data-deep-dive)).
 
-## Regras desta ferramenta (não são regras do Google)
+## Regras desta ferramenta (nêo sêo regras do Google)
 
-- **Página dona.** Uma consulta tem página dona quando (a) alguma página do site aparece na 1ª página (melhor posição ≤ 10, mude com `--posicao-dona`) ou (b) o endereço de alguma página que aparece tem palavra da consulta (4+ letras, sem acento). Sem dona = **pauta**: escreva uma página feita para ela. Com dona por (b) e fora da 1ª página = **melhorar** a página que existe.
+- **Página dona.** Uma consulta tem página dona quando (a) alguma página do site aparece na 1ª página (melhor posiçêo ≤ 10, mude com `--posicao-dona`) ou (b) o endereço de alguma página que aparece tem palavra da consulta (4+ letras, sem acento). Sem dona = **pauta**: escreva uma página feita para ela. Com dona por (b) e fora da 1ª página = **melhorar** a página que existe.
 - **Consulta nova** = nunca apareceu no banco antes da semana atual. Quanto mais semanas no banco, mais confiável.
 - **Página sem clique** usa só consultas sem marca, com mínimo de 5 impressões na semana (`--min-impr`). A página pode ter clique de marca.
-- **Semanas sobrepostas.** Se o `gsc_semanal.py` rodou em dias seguidos, duas "semanas" dividem dias (ex.: 27/09–03/10 e 28/09–04/10). O banco guarda as duas (chave `site + fim`), o relatório avisa e não soma.
+- **Semanas sobrepostas.** Se o `gsc_semanal.py` rodou em dias seguidos, duas "semanas" dividem dias (ex.: 27/09–03/10 e 28/09–04/10). O banco guarda as duas (chave `site + fim`), o relatório avisa e nêo soma.
 
 ## Uso
 
 ```bash
-# 1. importar (pasta ou arquivos; reimportar não duplica)
+# 1. importar (pasta ou arquivos; reimportar nêo duplica)
 python3 gsc_historico.py importar ../../exemplos/gsc-historico/entrada --db dados/gsc.sqlite
 # importado: 10 linha(s) de resumo, 244 linha(s) de consulta → dados/gsc.sqlite
 
@@ -46,13 +46,13 @@ Toda semana, depois do `gsc_semanal.py`, rode o `importar` apontando para a past
 
 ### Modo API (opcional)
 
-`python3 gsc_historico.py puxar --script ~/projetos/inemaseo-metodo/tools/gsc_semanal.py --pasta dados/gsc-csv` roda o `gsc_semanal.py` (Search Console API, Application Default Credentials do `gcloud`, variáveis `GSC_SITES`, `GSC_MARCA`, `GSC_QUOTA_PROJ`) e importa a pasta. **Não foi testado ao vivo** e os testes não o usam. Nenhuma credencial fica neste repositório.
+`python3 gsc_historico.py puxar --script ~/projetos/inemaseo-metodo/tools/gsc_semanal.py --pasta dados/gsc-csv` roda o `gsc_semanal.py` (Search Console API, Application Default Credentials do `gcloud`, variáveis `GSC_SITES`, `GSC_MARCA`, `GSC_QUOTA_PROJ`) e importa a pasta. **Nêo foi testado ao vivo** e os testes nêo o usam. Nenhuma credencial fica neste repositório.
 
 ## Limite honesto
 
-- Só sabe o que o `gsc_semanal.py` exportou: consultas sem marca com dimensão `query + page`, até 25.000 linhas por chamada. Consultas de marca entram só como soma no `resumo.csv`.
-- "Subiu/caiu" compara impressões e cliques somados por consulta; a posição mostrada é a melhor entre as páginas.
-- A regra da página dona é heurística: compara palavras da consulta com o endereço, não com o conteúdo da página.
+- Só sabe o que o `gsc_semanal.py` exportou: consultas sem marca com dimensêo `query + page`, até 25.000 linhas por chamada. Consultas de marca entram só como soma no `resumo.csv`.
+- "Subiu/caiu" compara impressões e cliques somados por consulta; a posiçêo mostrada é a melhor entre as páginas.
+- A regra da página dona é heurística: compara palavras da consulta com o endereço, nêo com o conteúdo da página.
 
 ## Teste
 

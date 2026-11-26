@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""auditor — raio-x de SEO técnico do HTML que o servidor entrega (evolução do auditoria.sh do inemaSEO).
+"""auditor — raio-x de SEO técnico do HTML que o servidor entrega (evoluçêo do auditoria.sh do inemaSEO).
 
 Crawler local educado: respeita robots.txt, limite de páginas (--max) e pausa entre requisições,
 User-Agent próprio. Só GET em páginas públicas. Nenhuma API.
@@ -53,7 +53,7 @@ def auditar(inicio: str, coletor: W.Coletor, maximo: int = 50, testar_cdn: bool 
 
     # 1. Redirecionamentos (http→https e www↔sem www), sem seguir.
     sem_www = host[4:] if host.startswith("www.") else host
-    variantes = [f"http://{host}{u0.path or '/'}"]  # caminho da URL inicial (num github.io a raiz pode não existir)
+    variantes = [f"http://{host}{u0.path or '/'}"]  # caminho da URL inicial (num github.io a raiz pode nêo existir)
     if not host.endswith("github.io"):
         variantes += [f"https://{sem_www}/", f"https://www.{sem_www}/"]
     for v in variantes:
@@ -62,7 +62,7 @@ def auditar(inicio: str, coletor: W.Coletor, maximo: int = 50, testar_cdn: bool 
                                            "destino": r.headers.get("location", "")})
     http = dados["redirecionamentos"][0]
     if http["status"] not in (301, 308) or not str(http["destino"]).startswith("https://"):
-        _achado(achados, "http-https", "importante", "HTTP não redireciona permanente para HTTPS",
+        _achado(achados, "http-https", "importante", "HTTP nêo redireciona permanente para HTTPS",
                 f"http://{host}/ respondeu {http['status']} → {http['destino'] or '(sem destino)'}.",
                 "Configure redirecionamento 301/308 de http:// para https:// em todo o site.", [http["url"]])
     if len(variantes) == 3:
@@ -70,7 +70,7 @@ def auditar(inicio: str, coletor: W.Coletor, maximo: int = 50, testar_cdn: bool 
         if st[0] == 200 and st[1] == 200:
             _achado(achados, "www-duplicado", "importante", "Site responde com e sem www (conteúdo duplicado)",
                     "As duas versões do domínio respondem 200 sem redirecionar.",
-                    "Escolha uma versão e redirecione a outra com 301.", variantes[1:], F_CANONICO)
+                    "Escolha uma versêo e redirecione a outra com 301.", variantes[1:], F_CANONICO)
 
     # Base final: se a home redireciona para outro host (ex.: sem www → www), o crawl usa o destino.
     base_final, _ = W.resolver_inicio(coletor, base)
@@ -87,8 +87,8 @@ def auditar(inicio: str, coletor: W.Coletor, maximo: int = 50, testar_cdn: bool 
     dados["robots"] = {"status": rr.status or rr.erro, "sitemaps": robots.sitemaps, "content_signal": robots.sinais,
                        "robos": []}
     if rr.status == 404:
-        _achado(achados, "robots-ausente", "melhoria", "robots.txt não existe",
-                "Sem robots.txt tudo fica liberado, mas também não há onde declarar o sitemap.",
+        _achado(achados, "robots-ausente", "melhoria", "robots.txt nêo existe",
+                "Sem robots.txt tudo fica liberado, mas também nêo há onde declarar o sitemap.",
                 "Publique /robots.txt com as regras por robô e a linha Sitemap:.", [raiz + "/robots.txt"], F_ROBOTS)
     elif rr.status >= 500 or not rr.status:
         _achado(achados, "robots-erro", "critico", "robots.txt com erro de servidor",
@@ -114,21 +114,21 @@ def auditar(inicio: str, coletor: W.Coletor, maximo: int = 50, testar_cdn: bool 
                 [raiz + "/robots.txt"], W.F_OPENAI)
     if bloq["usuario"]:
         _achado(achados, "robots-usuario", "importante", "robots.txt bloqueia agente a pedido do usuário",
-                f"Bloqueados: {', '.join(bloq['usuario'])}. O assistente não consegue ler a página quando alguém pede.",
-                "Libere os tokens de ação do usuário, a menos que seja uma escolha consciente.",
+                f"Bloqueados: {', '.join(bloq['usuario'])}. O assistente nêo consegue ler a página quando alguém pede.",
+                "Libere os tokens de açêo do usuário, a menos que seja uma escolha consciente.",
                 [raiz + "/robots.txt"], W.F_ANTHROPIC)
     if bloq["treino"]:
         _achado(achados, "robots-treino", "info", "robots.txt bloqueia robô de treino (escolha do dono)",
-                f"Bloqueados: {', '.join(bloq['treino'])}. Isso tira do treino futuro; em geral não tira da busca. "
-                "Google-Extended não afeta a Busca do Google.", "Nada a corrigir se foi decisão sua.",
+                f"Bloqueados: {', '.join(bloq['treino'])}. Isso tira do treino futuro; em geral nêo tira da busca. "
+                "Google-Extended nêo afeta a Busca do Google.", "Nada a corrigir se foi decisêo sua.",
                 [raiz + "/robots.txt"], W.F_GOOGLE)
 
     # 3. llms.txt (informativo).
     rl = coletor.get(urllib.parse.urljoin(base, "llms.txt"))
     dados["llms_txt"] = rl.status or rl.erro
     _achado(achados, "llms", "info", f"llms.txt: HTTP {dados['llms_txt']}",
-            "Opcional. Estudo do Ahrefs (jun/2026, 137 mil domínios): 97% dos arquivos não receberam nenhuma "
-            "requisição; o guia de IA do Google diz que pode ignorar.", "Não é prioridade; não venda como alavanca.",
+            "Opcional. Estudo do Ahrefs (jun/2026, 137 mil domínios): 97% dos arquivos nêo receberam nenhuma "
+            "requisiçêo; o guia de IA do Google diz que pode ignorar.", "Nêo é prioridade; nêo venda como alavanca.",
             [], F_LLMS)
 
     # 4. Sitemap(s).
@@ -145,17 +145,17 @@ def auditar(inicio: str, coletor: W.Coletor, maximo: int = 50, testar_cdn: bool 
     dados["sitemap"] = {"arquivos": sm["arquivos"], "urls": len(urls_sm), "com_lastmod": com_lastmod,
                         "com_hreflang": sum(1 for v in urls_sm.values() if v["alternates"])}
     if not urls_sm:
-        _achado(achados, "sitemap-ausente", "importante", "Sitemap não encontrado ou vazio",
+        _achado(achados, "sitemap-ausente", "importante", "Sitemap nêo encontrado ou vazio",
                 f"Tentado: {', '.join(candidatos[:3])}.", "Publique sitemap.xml com as URLs canônicas e declare em robots.txt.",
                 candidatos[:3], F_SITEMAP)
     else:
         if com_lastmod < 0.5 * len(urls_sm):
             _achado(achados, "sitemap-lastmod", "melhoria", "Sitemap sem lastmod na maioria das URLs",
                     f"{com_lastmod} de {len(urls_sm)} URLs com <lastmod>.",
-                    "Informe a data real da última mudança de conteúdo (não a data do build).", [], F_SITEMAP)
+                    "Informe a data real da última mudança de conteúdo (nêo a data do build).", [], F_SITEMAP)
         if not any(urllib.parse.urlsplit(s).netloc == host for s in robots.sitemaps) and rr.status == 200:
-            _achado(achados, "sitemap-robots", "melhoria", "Sitemap não declarado no robots.txt",
-                    "Robôs que não usam o Search Console descobrem o sitemap pela linha Sitemap:.",
+            _achado(achados, "sitemap-robots", "melhoria", "Sitemap nêo declarado no robots.txt",
+                    "Robôs que nêo usam o Search Console descobrem o sitemap pela linha Sitemap:.",
                     "Acrescente 'Sitemap: <url absoluta>' ao robots.txt.", [raiz + "/robots.txt"], F_SITEMAP)
 
     # 5. Crawl.
@@ -211,7 +211,7 @@ def auditar(inicio: str, coletor: W.Coletor, maximo: int = 50, testar_cdn: bool 
         base_st = paginas.get(home, {}).get("status")
         for rb in [x for x in W.ROBOS if x["ua"]]:
             if not robots.pode(rb["token"], home):
-                dados["cdn"].append({"token": rb["token"], "status": "não testado (robots.txt proíbe)", "sinal": ""})
+                dados["cdn"].append({"token": rb["token"], "status": "nêo testado (robots.txt proíbe)", "sinal": ""})
                 continue
             r = coletor.get(home, ua=rb["ua"])
             sinal = W.parece_bloqueio(r)
@@ -222,7 +222,7 @@ def auditar(inicio: str, coletor: W.Coletor, maximo: int = 50, testar_cdn: bool 
                 _achado(achados, f"cdn-{rb['token'].lower()}", pri,
                         f"CDN/WAF bloqueia {rb['token']} ({W.FINALIDADES[rb['finalidade']].split(' (')[0]})",
                         f"Com o User-Agent publicado de {rb['token']} a home respondeu: {sinal}; com o UA do auditor, 200. "
-                        "Limite: o teste só vê regra por User-Agent; bloqueio por IP verificado não é testável daqui.",
+                        "Limite: o teste só vê regra por User-Agent; bloqueio por IP verificado nêo é testável daqui.",
                         "No painel da CDN (ex.: Cloudflare AI Crawl Control / regras de bot), libere esse robô se quer "
                         "aparecer nas respostas.", [home], "https://developers.cloudflare.com/ai-crawl-control/")
 
@@ -237,7 +237,7 @@ def auditar(inicio: str, coletor: W.Coletor, maximo: int = 50, testar_cdn: bool 
     sm_ruins = [u for u in urls_sm if u in paginas and (paginas[u]["status"] != 200 or
                 (paginas[u]["final"] and paginas[u]["final"] != u))]
     if sm_ruins:
-        _achado(achados, "sitemap-status", "importante", "Sitemap lista URL que não responde 200 direto",
+        _achado(achados, "sitemap-status", "importante", "Sitemap lista URL que nêo responde 200 direto",
                 f"{len(sm_ruins)} URL(s) do sitemap com erro ou redirecionamento.",
                 "O sitemap deve listar só URLs finais, canônicas e 200.", sm_ruins, F_SITEMAP)
 
@@ -248,7 +248,7 @@ def auditar(inicio: str, coletor: W.Coletor, maximo: int = 50, testar_cdn: bool 
     noindex_sm = [u for u in noindex if u in urls_sm]
     if noindex_sm:
         _achado(achados, "noindex-sitemap", "critico", "Página com noindex está no sitemap",
-                "Sinais contraditórios: o sitemap pede indexação, a página pede para não indexar.",
+                "Sinais contraditórios: o sitemap pede indexaçêo, a página pede para nêo indexar.",
                 "Tire a página do sitemap ou remova o noindex.", noindex_sm, F_NOINDEX)
     if set(noindex) - set(noindex_sm):
         _achado(achados, "noindex", "info", "Páginas com noindex", "Confira se é intencional.",
@@ -278,7 +278,7 @@ def auditar(inicio: str, coletor: W.Coletor, maximo: int = 50, testar_cdn: bool 
     sm_nao_can = [x for x in outro if x.split(" → ")[0] in urls_sm]
     if sm_nao_can:
         _achado(achados, "canonico-sitemap", "importante", "Sitemap lista URL cujo canônico aponta para outra",
-                "O sitemap deve ter só a versão canônica.", "Troque a URL no sitemap pela canônica (ou corrija o canônico).",
+                "O sitemap deve ter só a versêo canônica.", "Troque a URL no sitemap pela canônica (ou corrija o canônico).",
                 sm_nao_can, F_CANONICO)
     elif outro:
         _achado(achados, "canonico-outro", "info", "Páginas que apontam canônico para outra URL",
@@ -301,14 +301,14 @@ def auditar(inicio: str, coletor: W.Coletor, maximo: int = 50, testar_cdn: bool 
                 and u.rstrip("/") not in {W.normalizar(h).rstrip("/") for _, h in i["hreflang"]}]
     if sem_self:
         _achado(achados, "hreflang-self", "melhoria", "hreflang sem autorreferência",
-                "A lista de idiomas da página não inclui a própria página.",
+                "A lista de idiomas da página nêo inclui a própria página.",
                 "Inclua um <link rel=alternate hreflang> para o próprio idioma.", sem_self, F_HREFLANG)
     dados["hreflang_nao_verificados"] = nao_verif
     if sem_volta:
         _achado(achados, "hreflang-reciproco", "importante", "hreflang sem link de volta",
-                f"A página aponta para a versão em outro idioma, mas essa versão não aponta de volta. "
-                f"({nao_verif} alternate(s) fora das páginas rastreadas: não verificados.)",
-                "Cada versão precisa listar todas as outras E a si mesma.", sem_volta, F_HREFLANG)
+                f"A página aponta para a versêo em outro idioma, mas essa versêo nêo aponta de volta. "
+                f"({nao_verif} alternate(s) fora das páginas rastreadas: nêo verificados.)",
+                "Cada versêo precisa listar todas as outras E a si mesma.", sem_volta, F_HREFLANG)
 
     sem_tit = lista(lambda i: not i["titulo"])
     if sem_tit:
@@ -317,7 +317,7 @@ def auditar(inicio: str, coletor: W.Coletor, maximo: int = 50, testar_cdn: bool 
     fora = lista(lambda i: i["titulo"] and not 15 <= len(i["titulo"]) <= 65)
     if fora:
         _achado(achados, "titulo-tamanho", "melhoria", "Título muito curto ou longo (fora de 15–65 caracteres)",
-                "Faixa prática herdada do webmcp-readiness, não regra do Google (o Google corta pela largura).",
+                "Faixa prática herdada do webmcp-readiness, nêo regra do Google (o Google corta pela largura).",
                 "Deixe o assunto principal nas primeiras palavras.", [f"{u} ({len(ok[u]['titulo'])})" for u in fora], F_TITULO)
     dup_t = [t for t, n in Counter(i["titulo"] for i in ok.values() if i["titulo"]).items() if n > 1]
     if dup_t:
@@ -327,26 +327,26 @@ def auditar(inicio: str, coletor: W.Coletor, maximo: int = 50, testar_cdn: bool 
     sem_d = lista(lambda i: not i["descricao"])
     if sem_d:
         _achado(achados, "descricao-ausente", "melhoria", "Página sem meta description",
-                "O Google pode montar o trecho sozinho, mas a descrição ajuda no clique.", "Resuma a página em 1–2 frases.",
+                "O Google pode montar o trecho sozinho, mas a descriçêo ajuda no clique.", "Resuma a página em 1–2 frases.",
                 sem_d, F_SNIPPET)
     dup_d = [d for d, n in Counter(i["descricao"] for i in ok.values() if i["descricao"]).items() if n > 1]
     if dup_d:
-        _achado(achados, "descricao-duplicada", "melhoria", f"{len(dup_d)} descrição(ões) repetida(s)",
-                "Exemplo: " + dup_d[0][:120], "Escreva uma descrição específica por página.",
+        _achado(achados, "descricao-duplicada", "melhoria", f"{len(dup_d)} descriçêo(ões) repetida(s)",
+                "Exemplo: " + dup_d[0][:120], "Escreva uma descriçêo específica por página.",
                 [u for u, i in ok.items() if i["descricao"] in dup_d], F_SNIPPET)
     sem_h1 = lista(lambda i: not i["h1"])
     if sem_h1:
         _achado(achados, "h1-ausente", "importante", "Página sem H1 no HTML entregue",
-                "Se o H1 só aparece depois do JavaScript, o robô que não roda JS não vê.",
+                "Se o H1 só aparece depois do JavaScript, o robô que nêo roda JS nêo vê.",
                 "Coloque um H1 com o assunto da página no HTML do servidor.", sem_h1)
     multi_h1 = lista(lambda i: len(i["h1"]) > 1)
     if multi_h1:
-        _achado(achados, "h1-multiplo", "melhoria", "Mais de um H1", "Não é erro para o Google, mas confunde a hierarquia.",
+        _achado(achados, "h1-multiplo", "melhoria", "Mais de um H1", "Nêo é erro para o Google, mas confunde a hierarquia.",
                 "Deixe um H1 e passe os outros para H2.", multi_h1)
     jl_err = lista(lambda i: i["jsonld_erros"])
     if jl_err:
-        _achado(achados, "jsonld-invalido", "importante", "JSON-LD que não é JSON válido",
-                "Bloco <script type=application/ld+json> que não abre como JSON: o robô descarta.",
+        _achado(achados, "jsonld-invalido", "importante", "JSON-LD que nêo é JSON válido",
+                "Bloco <script type=application/ld+json> que nêo abre como JSON: o robô descarta.",
                 "Valide no Rich Results Test / validator.schema.org.", jl_err, F_JSONLD)
     sem_id = lista(lambda i: i["entidades_sem_id"])
     if sem_id:
@@ -356,29 +356,29 @@ def auditar(inicio: str, coletor: W.Coletor, maximo: int = 50, testar_cdn: bool 
     sem_jl = lista(lambda i: not i["jsonld_tipos"] and not i["jsonld_erros"])
     if sem_jl:
         _achado(achados, "jsonld-ausente", "melhoria", "Página sem dados estruturados (JSON-LD)",
-                "Não existe schema especial para IA; mas Organization/Person/Article/Course ajudam a entender a entidade.",
+                "Nêo existe schema especial para IA; mas Organization/Person/Article/Course ajudam a entender a entidade.",
                 "Acrescente JSON-LD que bata com o texto visível.", sem_jl, F_IA)
     faq = lista(lambda i: "FAQPage" in i["jsonld_tipos"])
     if faq:
         _achado(achados, "faq", "info", "FAQPage no JSON-LD",
-                "O rich result de FAQ deixou de aparecer no Google em 07/05/2026. A marcação não estraga; o valor está "
-                "na resposta visível.", "Mantenha as perguntas e respostas visíveis; não prometa vitrine.", faq, F_FAQ)
+                "O rich result de FAQ deixou de aparecer no Google em 07/05/2026. A marcaçêo nêo estraga; o valor está "
+                "na resposta visível.", "Mantenha as perguntas e respostas visíveis; nêo prometa vitrine.", faq, F_FAQ)
     alt = lista(lambda i: i["imgs_sem_alt"])
     if alt:
         _achado(achados, "alt", "melhoria", "Imagens sem atributo alt",
                 f"{sum(ok[u]['imgs_sem_alt'] for u in alt)} imagem(ns) sem alt (alt=\"\" em imagem decorativa é ok).",
                 "Descreva as imagens informativas; use alt=\"\" nas decorativas.", alt, F_ALT)
-    # Órfãs: URL do sitemap rastreada que nenhuma das páginas rastreadas linka.
+    # Órfês: URL do sitemap rastreada que nenhuma das páginas rastreadas linka.
     orfas = [u for u in urls_sm if u in ok and not entrada.get(u) and u != home]
     if orfas:
-        _achado(achados, "orfa", "melhoria", "Página sem link de entrada (órfã nas páginas rastreadas)",
+        _achado(achados, "orfa", "melhoria", "Página sem link de entrada (órfê nas páginas rastreadas)",
                 f"Está no sitemap, mas nenhuma das {len(ok)} páginas rastreadas aponta para ela. "
                 "Crawl parcial: aumente --max para confirmar.", "Linke a página a partir de uma página relacionada ou do menu.",
                 orfas)
     poucas = lista(lambda i: i["palavras"] < 80)
     if poucas:
         _achado(achados, "html-vazio", "importante", "Pouco texto no HTML entregue (< 80 palavras)",
-                "Pode ser conteúdo que só aparece com JavaScript; robôs de IA em geral não rodam JS.",
+                "Pode ser conteúdo que só aparece com JavaScript; robôs de IA em geral nêo rodam JS.",
                 "Renderize o conteúdo principal no servidor (SSR/SSG).", [f"{u} ({ok[u]['palavras']})" for u in poucas], F_IA)
 
     achados.sort(key=lambda a: ORDEM.get(a["prioridade"], 9))
@@ -399,12 +399,12 @@ def relatorio_html(dados, achados):
     corpo += R.bloco("robots.txt por finalidade (home)",
                      R.tabela(["Robô", "Finalidade", "Empresa", "Home", "Grupo usado"], rob)
                      + f"<p class='sub'>HTTP do robots.txt: {R.esc(dados['robots']['status'])}. "
-                       f"Content-Signal: {R.esc(', '.join(dados['robots']['content_signal']) or 'não declarado')}.</p>")
+                       f"Content-Signal: {R.esc(', '.join(dados['robots']['content_signal']) or 'nêo declarado')}.</p>")
     if dados["cdn"]:
         corpo += R.bloco("CDN/WAF com User-Agent de robô de IA",
                          R.tabela(["Robô", "Resposta", "Sinal de bloqueio"],
                                   [(c["token"], c["status"], c["sinal"] or "nenhum") for c in dados["cdn"]])
-                         + "<p class='sub'>Só detecta regra por User-Agent. Bloqueio por IP verificado não é testável daqui.</p>")
+                         + "<p class='sub'>Só detecta regra por User-Agent. Bloqueio por IP verificado nêo é testável daqui.</p>")
     corpo += R.bloco("Redirecionamentos", R.tabela(["URL", "Status", "Destino"],
                      [(d["url"], d["status"], d["destino"]) for d in dados["redirecionamentos"]]))
     corpo += R.bloco("Páginas", R.tabela(
@@ -413,7 +413,7 @@ def relatorio_html(dados, achados):
           len(i.get("canonicos", [])), len(i.get("hreflang", [])), ", ".join(sorted(set(i.get("jsonld_tipos", []))))[:60],
           i.get("palavras", "-")) for u, i in dados["paginas"].items()]))
     sub = (f"{R.esc(dados['inicio'])} · {len(ok)} páginas HTML lidas · limite honesto: crawl parcial, "
-           f"{dados['fila_restante']} URL(s) na fila não visitadas, {dados.get('hreflang_nao_verificados', 0)} hreflang não verificados.")
+           f"{dados['fila_restante']} URL(s) na fila nêo visitadas, {dados.get('hreflang_nao_verificados', 0)} hreflang nêo verificados.")
     return R.pagina(f"Auditoria técnica — <span>{R.esc(dados['host'])}</span>", corpo, sub)
 
 
@@ -432,16 +432,16 @@ def main(argv=None):
     ap = argparse.ArgumentParser(
         prog="auditor.py",
         description="Audita o SEO técnico do HTML que o servidor entrega: status, canônico, hreflang, noindex, "
-                    "título/descrição, H1, JSON-LD, links internos e quebrados, imagens sem alt, sitemap, "
+                    "título/descriçêo, H1, JSON-LD, links internos e quebrados, imagens sem alt, sitemap, "
                     "robots.txt por finalidade de robô de IA e bloqueio de CDN/WAF. Só leitura, sem API.",
         epilog="Exemplo: python3 auditor.py https://inema.club --max 50 --saida ../../exemplos/auditor/inema.club")
     ap.add_argument("url", help="URL inicial (home do site ou pasta de um guia no github.io)")
-    ap.add_argument("--max", type=int, default=50, help="máximo de páginas a rastrear (padrão 50)")
-    ap.add_argument("--pausa", type=float, default=1.0, help="segundos entre requisições (padrão 1.0; mínimo 0.5)")
-    ap.add_argument("--timeout", type=int, default=15, help="timeout por requisição em segundos (padrão 15)")
+    ap.add_argument("--max", type=int, default=50, help="máximo de páginas a rastrear (padrêo 50)")
+    ap.add_argument("--pausa", type=float, default=1.0, help="segundos entre requisições (padrêo 1.0; mínimo 0.5)")
+    ap.add_argument("--timeout", type=int, default=15, help="timeout por requisiçêo em segundos (padrêo 15)")
     ap.add_argument("--saida", default="saida-auditor", help="pasta do relatório (HTML, JSON e CSV)")
-    ap.add_argument("--sem-cdn", action="store_true", help="não testa a home com User-Agent de robô de IA")
-    ap.add_argument("-q", "--quieto", action="store_true", help="não lista cada página rastreada")
+    ap.add_argument("--sem-cdn", action="store_true", help="nêo testa a home com User-Agent de robô de IA")
+    ap.add_argument("-q", "--quieto", action="store_true", help="nêo lista cada página rastreada")
     a = ap.parse_args(argv)
     col = W.Coletor(pausa=max(0.5, a.pausa), timeout=a.timeout)
     dados, achados = auditar(a.url, col, maximo=max(1, a.max), testar_cdn=not a.sem_cdn,

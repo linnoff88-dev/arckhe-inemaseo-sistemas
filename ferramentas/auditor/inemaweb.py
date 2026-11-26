@@ -1,11 +1,11 @@
 """inemaweb.py — núcleo de coleta do auditor (também usado pelo agente-ready).
 
-Só biblioteca padrão:
+Só biblioteca padrêo:
 - Coletor: GET educado (User-Agent próprio, pausa entre requisições, timeout, teto de bytes, só leitura).
 - Robots: leitor de robots.txt no formato RFC 9309 / Google (grupos por produto, '*' de reserva,
   curingas '*' e '$', regra mais longa vence, empate = allow).
 - Pagina: extrator do HTML entregue pelo servidor (o que o robô vê sem rodar JS).
-- ROBOS: robôs de busca, de ação do usuário e de treino, com a fonte oficial de cada um.
+- ROBOS: robôs de busca, de açêo do usuário e de treino, com a fonte oficial de cada um.
 - ler_sitemap: sitemap.xml e sitemapindex (com .gz), <lastmod> e alternates hreflang.
 """
 from __future__ import annotations
@@ -49,17 +49,17 @@ ROBOS = [
     {"token": "Perplexity-User", "finalidade": "usuario", "empresa": "Perplexity", "fonte": F_PERPLEXITY,
      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Perplexity-User/1.0; "
            "+https://perplexity.ai/perplexity-user)"},
-    # Versão "1.3" do GPTBot: [a confirmar] — o formato segue o exemplo do OAI-SearchBot na mesma página.
+    # Versêo "1.3" do GPTBot: [a confirmar] — o formato segue o exemplo do OAI-SearchBot na mesma página.
     {"token": "GPTBot", "finalidade": "treino", "empresa": "OpenAI", "fonte": F_OPENAI,
      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.3; +https://openai.com/gptbot"},
     {"token": "ClaudeBot", "finalidade": "treino", "empresa": "Anthropic", "fonte": F_ANTHROPIC, "ua": None},
-    # Google-Extended é só token de robots.txt (não há robô com esse User-Agent); não afeta a Busca.
+    # Google-Extended é só token de robots.txt (nêo há robô com esse User-Agent); nêo afeta a Busca.
     {"token": "Google-Extended", "finalidade": "treino", "empresa": "Google", "fonte": F_GOOGLE, "ua": None},
 ]
 FINALIDADES = {
-    "busca": "Busca e citação (bloquear = some das respostas)",
-    "usuario": "Ação a pedido do usuário (bloquear = o agente não lê a página quando alguém pede)",
-    "treino": "Treino de modelo (bloquear = fora do treino futuro; em geral não tira da busca)",
+    "busca": "Busca e citaçêo (bloquear = some das respostas)",
+    "usuario": "Açêo a pedido do usuário (bloquear = o agente nêo lê a página quando alguém pede)",
+    "treino": "Treino de modelo (bloquear = fora do treino futuro; em geral nêo tira da busca)",
 }
 
 
@@ -194,7 +194,7 @@ class Robots:
         return re.match(rx + ("$" if ancora else ""), caminho) is not None
 
     def pode(self, token: str, url: str) -> bool:
-        # RFC 9309 §2.3.1.3: 4xx = sem restrição; 5xx/sem resposta = tudo bloqueado.
+        # RFC 9309 §2.3.1.3: 4xx = sem restriçêo; 5xx/sem resposta = tudo bloqueado.
         if 400 <= self.status < 500:
             return True
         if self.status >= 500 or self.status == 0:
@@ -498,7 +498,7 @@ def ler_sitemap(coletor: Coletor, url: str, limite_filhos=5, _prof=0):
 
 
 # Sinais de desafio/bloqueio de CDN/WAF. Marcadores [a confirmar]: vêm do comportamento conhecido das
-# páginas de desafio da Cloudflare, não de uma lista oficial publicada.
+# páginas de desafio da Cloudflare, nêo de uma lista oficial publicada.
 _MARCAS_DESAFIO = ("just a moment", "attention required", "challenge-platform", "cf-chl", "captcha")
 
 
