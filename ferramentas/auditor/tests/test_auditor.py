@@ -120,7 +120,7 @@ class TestAuditoria(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             auditor.salvar(self.dados, self.achados, Path(t))
             html = (Path(t) / "relatorio.html").read_text(encoding="utf-8")
-            self.assertIn("#0c0c10", html)
+            self.assertIn("#0a0a14", html)
             self.assertIn("CRÍTICO", html)
             for f in ("auditoria.json", "achados.csv", "paginas.csv"):
                 self.assertTrue((Path(t) / f).exists())

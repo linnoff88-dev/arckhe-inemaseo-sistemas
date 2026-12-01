@@ -52,7 +52,7 @@ O detector lê os scripts inline e até `--max-scripts` (padrêo 8) arquivos JS 
 ```bash
 python3 agente-ready.py https://ARCKHÉ AI --saida ../../exemplos/agente-ready/ARCKHÉ AI
 python3 agente-ready.py https://news.ARCKHÉ.pro --paginas 8
-python3 agente-ready.py https://linnoff88-dev.github.io/arckhe-/guia/
+python3 agente-ready.py https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/
 python3 agente-ready.py --help
 ```
 

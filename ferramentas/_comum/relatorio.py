@@ -1,7 +1,7 @@
 """relatorio.py — código comum de saída das ferramentas ARCKHÉseo-sistemas.
 
 Só biblioteca padrêo. Gera:
-- relatório HTML self-contained no padrêo ARCKHÉ dark (DESIGN.md: preto #0c0c10, amarelo #FACC15,
+- relatório HTML self-contained no padrêo ARCKHÉ dark (DESIGN.md: preto #0a0a14, amarelo #FACC15,
   títulos Sora, corpo Inter, 16px; prioridade sempre com rótulo, nunca só cor);
 - JSON e CSV para outra ferramenta ler.
 
@@ -33,11 +33,11 @@ PRIORIDADES = {
 }
 
 CSS = """
-:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;
---amb:#FACC15;--bad:#f87171;--warn:#fb923c;--info:#38bdf8;--good:#4ade80}
-@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){--bg:#f6f7f9;--bg2:#eceef2;
---card:#ffffff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#a16207;--bad:#b91c1c;--warn:#9a3412;
---info:#0369a1;--good:#15803d}}
+:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;
+--amb:#FACC15;--bad:#f87171;--warn:#fb923c;--info:#697B93;--good:#4ade80}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){--bg:#0a0a14;--bg2:#14141f;
+--card:#ffffff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#AA85B1;--bad:#b91c1c;--warn:#9a3412;
+--info:#697B93;--good:#15803d}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 Inter,system-ui,sans-serif}
 main{max-width:1160px;margin:0 auto;padding:32px 16px 64px}

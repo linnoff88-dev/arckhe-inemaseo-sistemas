@@ -1,12 +1,12 @@
 {
   "dados": {
-    "inicio": "https://linnoff88-dev.github.io/arckhe-/guia/",
-    "host": "https://linnoff88-dev.github.io",
+    "inicio": "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/",
+    "host": "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas",
     "redirecionamentos": [
       {
-        "url": "http://https://linnoff88-dev.github.io/arckhe-/guia/",
+        "url": "http://https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/",
         "status": 301,
-        "destino": "https://linnoff88-dev.github.io/arckhe-/guia/"
+        "destino": "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/"
       }
     ],
     "robots": {
@@ -107,7 +107,7 @@
     "sitemap": {
       "arquivos": [
         [
-          "https://linnoff88-dev.github.io/arckhe-/guia/sitemap.xml",
+          "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/sitemap.xml",
           404,
           0
         ]
@@ -117,9 +117,9 @@
       "com_hreflang": 0
     },
     "paginas": {
-      "https://linnoff88-dev.github.io/arckhe-/guia/": {
+      "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/": {
         "status": 200,
-        "final": "https://linnoff88-dev.github.io/arckhe-/guia/",
+        "final": "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/",
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "REA em português — engenharia reversa com IA",
@@ -132,15 +132,15 @@
         "hreflang": [
           [
             "pt-br",
-            "https://linnoff88-dev.github.io/arckhe-/guia/"
+            "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/"
           ],
           [
             "en",
-            "https://linnoff88-dev.github.io/arckhe-/guia/en/"
+            "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/en/"
           ],
           [
             "es",
-            "https://linnoff88-dev.github.io/arckhe-/guia/es/"
+            "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/es/"
           ]
         ],
         "robots_meta": "",
@@ -152,9 +152,9 @@
         "palavras": 3600,
         "links_internos": 2
       },
-      "https://linnoff88-dev.github.io/arckhe-/guia/en/": {
+      "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/en/": {
         "status": 200,
-        "final": "https://linnoff88-dev.github.io/arckhe-/guia/en/",
+        "final": "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/en/",
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "REA explained — reverse engineering with AI",
@@ -167,15 +167,15 @@
         "hreflang": [
           [
             "pt-br",
-            "https://linnoff88-dev.github.io/arckhe-/guia/"
+            "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/"
           ],
           [
             "en",
-            "https://linnoff88-dev.github.io/arckhe-/guia/en/"
+            "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/en/"
           ],
           [
             "es",
-            "https://linnoff88-dev.github.io/arckhe-/guia/es/"
+            "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/es/"
           ]
         ],
         "robots_meta": "",
@@ -187,9 +187,9 @@
         "palavras": 3964,
         "links_internos": 2
       },
-      "https://linnoff88-dev.github.io/arckhe-/guia/es/": {
+      "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/es/": {
         "status": 200,
-        "final": "https://linnoff88-dev.github.io/arckhe-/guia/es/",
+        "final": "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/es/",
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "REA en español — ingeniería inversa con IA",
@@ -202,15 +202,15 @@
         "hreflang": [
           [
             "pt-br",
-            "https://linnoff88-dev.github.io/arckhe-/guia/"
+            "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/"
           ],
           [
             "en",
-            "https://linnoff88-dev.github.io/arckhe-/guia/en/"
+            "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/en/"
           ],
           [
             "es",
-            "https://linnoff88-dev.github.io/arckhe-/guia/es/"
+            "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/es/"
           ]
         ],
         "robots_meta": "",
@@ -260,11 +260,11 @@
       "id": "sitemap-ausente",
       "prioridade": "importante",
       "titulo": "Sitemap nêo encontrado ou vazio",
-      "detalhe": "Tentado: https://linnoff88-dev.github.io/arckhe-/guia/sitemap.xml. Fonte: https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+      "detalhe": "Tentado: https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/sitemap.xml. Fonte: https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
       "como_corrigir": "Publique sitemap.xml com as URLs canônicas e declare em robots.txt.",
-      "url": "https://linnoff88-dev.github.io/arckhe-/guia/sitemap.xml",
+      "url": "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/sitemap.xml",
       "urls": [
-        "https://linnoff88-dev.github.io/arckhe-/guia/sitemap.xml"
+        "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/sitemap.xml"
       ],
       "fonte": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap"
     },
@@ -274,11 +274,11 @@
       "titulo": "Página sem link canônico",
       "detalhe": "3 página(s) sem <link rel=canonical> no HTML entregue. Fonte: https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
       "como_corrigir": "Declare um canônico absoluto apontando para a própria URL preferida.",
-      "url": "https://linnoff88-dev.github.io/arckhe-/guia/; https://linnoff88-dev.github.io/arckhe-/guia/en/; https://linnoff88-dev.github.io/arckhe-/guia/es/",
+      "url": "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/; https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/en/; https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/es/",
       "urls": [
-        "https://linnoff88-dev.github.io/arckhe-/guia/",
-        "https://linnoff88-dev.github.io/arckhe-/guia/en/",
-        "https://linnoff88-dev.github.io/arckhe-/guia/es/"
+        "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/",
+        "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/en/",
+        "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/es/"
       ],
       "fonte": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls"
     },
@@ -288,9 +288,9 @@
       "titulo": "robots.txt nêo existe",
       "detalhe": "Sem robots.txt tudo fica liberado, mas também nêo há onde declarar o sitemap. Fonte: https://developers.google.com/search/docs/crawling-indexing/robots/robots_txt",
       "como_corrigir": "Publique /robots.txt com as regras por robô e a linha Sitemap:.",
-      "url": "https://linnoff88-dev.github.io/arckhe-robots.txt",
+      "url": "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-robots.txt",
       "urls": [
-        "https://linnoff88-dev.github.io/arckhe-robots.txt"
+        "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-robots.txt"
       ],
       "fonte": "https://developers.google.com/search/docs/crawling-indexing/robots/robots_txt"
     },
@@ -300,11 +300,11 @@
       "titulo": "Página sem dados estruturados (JSON-LD)",
       "detalhe": "Nêo existe schema especial para IA; mas Organization/Person/Article/Course ajudam a entender a entidade. Fonte: https://developers.google.com/search/docs/appearance/ai-features",
       "como_corrigir": "Acrescente JSON-LD que bata com o texto visível.",
-      "url": "https://linnoff88-dev.github.io/arckhe-/guia/; https://linnoff88-dev.github.io/arckhe-/guia/en/; https://linnoff88-dev.github.io/arckhe-/guia/es/",
+      "url": "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/; https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/en/; https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/es/",
       "urls": [
-        "https://linnoff88-dev.github.io/arckhe-/guia/",
-        "https://linnoff88-dev.github.io/arckhe-/guia/en/",
-        "https://linnoff88-dev.github.io/arckhe-/guia/es/"
+        "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/",
+        "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/en/",
+        "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/es/"
       ],
       "fonte": "https://developers.google.com/search/docs/appearance/ai-features"
     },

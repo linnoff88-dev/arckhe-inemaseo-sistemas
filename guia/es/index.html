@@ -1,37 +1,38 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ARCKHÉseo-sistemas — el Semrush abierto de tu propio sitio</title>
 <meta name="description" content="5 herramientas de línea de comandos, locales y gratuitas, para el SEO de tu propio sitio: historial de Search Console, citas de IA en Bing, robots de IA en el log, auditor técnico y nota de preparación para agentes. Python estándar, sin API de pago, MIT.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
-<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/es/">
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     --ambs:rgba(250,204,21,.13); --bad:#f0918a;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     --ambs:rgba(250,204,21,.28); --bad:#a83426;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
-  body.light .btn{background:#FACC15}
-  body.light .step .b{background:#FACC15}
-  body.light .bar i{background:#EAB308}
+  body.light pre .k{color:#aa85b1}
+  body.light .btn{background:#6C67BD}
+  body.light .step .b{background:#6C67BD}
+  body.light .bar i{background:#6C67BD}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -58,7 +59,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--ambs)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:900px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -95,7 +96,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .bars{display:grid;gap:12px;margin:6px 0 4px}
@@ -152,7 +153,7 @@
         <a class="btn ghost" href="https://github.com/linnoff88-dev/ARCKHÉseo-sistemas" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="Banner: Semrush abierto de tu propio sitio — 5 herramientas locales, sin API de pago"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner: Semrush abierto de tu propio sitio — 5 herramientas locales, sin API de pago"></figure>
   </div>
 </header>
 
@@ -165,7 +166,7 @@
   <span class="chip">Video</span>
   <h2>Míralo en video</h2>
   <p class="sub">El proyecto explicado en pocos minutos.</p>
-  <div style="position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;border:1px solid var(--line,#272730)"><iframe src="https://www.youtube.com/embed/R5jHoJJzi4I" title="Míralo en video" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen></iframe></div>
+  <div style="position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;border:1px solid var(--line,#26263a)"><iframe src="https://www.youtube.com/embed/R5jHoJJzi4I" title="Míralo en video" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen></iframe></div>
 </div></section>
 
 
@@ -173,7 +174,7 @@
   <span class="chip">Qué es</span>
   <h2>Cinco preguntas, cinco herramientas</h2>
   <p class="sub">Cada herramienta responde una pregunta, lee un dato que ya tienes y entrega un informe HTML (estándar ARCKHÉ) más JSON y CSV para que otra herramienta los lea.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Banner: el Semrush abierto de tu sitio, con las cinco herramientas gsc-historico, bing-ia, botlog, auditor y agente-ready" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Banner: el Semrush abierto de tu sitio, con las cinco herramientas gsc-historico, bing-ia, botlog, auditor y agente-ready" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><div class="num">1</div><h3>📈 gsc-historico</h3><p>Cuántas búsquedas <strong>sin tu marca</strong> te encontraron, semana a semana, para siempre. Search Console solo guarda 16 meses; aquí queda en una base SQLite que nunca borra.</p><p class="src"><b>Dato:</b> CSV de <code>gsc_semanal.py</code> (Search Console)</p></div>
     <div class="card"><div class="num">2</div><h3>💬 bing-ia</h3><p>Qué páginas citaron Copilot y Bing en respuestas de IA y si también tienen clic en Google. Las consultas de la IA que aún no cubres se vuelven ideas de contenido.</p><p class="src"><b>Dato:</b> export del informe AI Performance de Bing Webmaster</p></div>
@@ -324,7 +325,7 @@
   <p class="sub">ARCKHÉseo-sistemas forma parte de ARCKHÉSEO y es la base del curso 7 de la Formaçêo ARCKHÉSEO.</p>
   <div class="grid g2">
     <a class="card" href="https://eventos.ARCKHÉ.pro/ARCKHÉseo/" target="_blank" rel="noopener"><span class="tag real">Formación</span><h3>Formaçêo ARCKHÉSEO (en portugués)</h3><p>El área de ARCKHÉSEO, con los cursos de la formación.</p><p class="src">eventos.ARCKHÉ.pro/ARCKHÉseo</p></a>
-    <a class="card" href="https://linnoff88-dev.github.io/arckhe-/es/" target="_blank" rel="noopener"><span class="tag real">Curso 7 de 7</span><h3>ARCKHÉSEO 7 — Sistemas: arma tu propio Semrush abierto</h3><p>El curso que enseña estas cinco herramientas, en 8 clases con salida real. También en portugués e inglés.</p><p class="src">https://linnoff88-dev.github.io/arckhe-/es</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/es/" target="_blank" rel="noopener"><span class="tag real">Curso 7 de 7</span><h3>ARCKHÉSEO 7 — Sistemas: arma tu propio Semrush abierto</h3><p>El curso que enseña estas cinco herramientas, en 8 clases con salida real. También en portugués e inglés.</p><p class="src">https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/es</p></a>
   </div>
 </div></section>
 

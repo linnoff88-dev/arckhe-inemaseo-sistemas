@@ -4,6 +4,6 @@ home + 4 páginas do sitemap, pesos.json v1.0.0). Rodado a partir de ferramentas
 python3 agente-ready/agente-ready.py https://ARCKHÉ AI --saida ../exemplos/agente-ready/ARCKHÉ AI
 python3 agente-ready/agente-ready.py https://eventos.ARCKHÉ.pro --saida ../exemplos/agente-ready/eventos.ARCKHÉ.pro
 python3 agente-ready/agente-ready.py https://news.ARCKHÉ.pro --saida ../exemplos/agente-ready/news.ARCKHÉ.pro
-python3 agente-ready/agente-ready.py https://linnoff88-dev.github.io/arckhe-/guia/ --saida ../exemplos/agente-ready/github.io-rea-engenharia-reversa
+python3 agente-ready/agente-ready.py https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/ --saida ../exemplos/agente-ready/github.io-rea-engenharia-reversa
 
 Cada pasta: relatorio.html, agente-ready.json, criterios.csv.

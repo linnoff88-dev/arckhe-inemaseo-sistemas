@@ -1,6 +1,6 @@
 # ARCKHÉseo-sistemas
 
-[![ARCKHÉseo-sistemas](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![ARCKHÉseo-sistemas](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ ARCKHÉseo-sistemas is a set of five free programs for taking care of the SEO (h
 
 ## 📖 User guide
 
-Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/en/**
 
 🎬 Video: https://www.youtube.com/watch?v=R5jHoJJzi4I
 

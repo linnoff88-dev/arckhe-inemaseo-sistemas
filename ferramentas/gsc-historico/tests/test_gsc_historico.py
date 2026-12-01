@@ -93,7 +93,7 @@ class TestAnalise(Base):
     def test_saida(self):
         out = G.salvar(self.res, self.dir / 'saida')
         h = (out / 'relatorio.html').read_text()
-        self.assertIn('#0c0c10', h)
+        self.assertIn('#0a0a14', h)
         self.assertIn('receita bolo', h)
         self.assertEqual(json.loads((out / 'relatorio.json').read_text())['site'], 'ex.com')
         self.assertTrue((out / 'pauta.csv').exists())

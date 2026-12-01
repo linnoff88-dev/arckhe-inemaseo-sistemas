@@ -125,7 +125,7 @@ class TestAnalise(unittest.TestCase):
         self.assertEqual(r['nunca_visitadas'], ['/nunca/', '/so-403/'])
         out = B.salvar(r, self.d / 's')
         h = (out / 'relatorio.html').read_text()
-        self.assertIn('#0c0c10', h)
+        self.assertIn('#0a0a14', h)
         self.assertIn('192.0.2.10', h)
         self.assertNotIn('198.51.100.7', (out / 'acessos.csv').read_text())  # pessoa nêo entra no CSV
 
