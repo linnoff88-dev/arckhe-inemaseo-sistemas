@@ -9,7 +9,7 @@
   },
   "evidencias": {
     "inicio": "https://linnoff88-dev.github.io/arckhe-/guia/",
-    "host": "linnoff88-dev.github.io",
+    "host": "https://linnoff88-dev.github.io",
     "robots_status": 404,
     "robots": {
       "Googlebot": true,

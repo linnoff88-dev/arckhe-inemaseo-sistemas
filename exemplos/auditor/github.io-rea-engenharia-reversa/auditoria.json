@@ -1,10 +1,10 @@
 {
   "dados": {
     "inicio": "https://linnoff88-dev.github.io/arckhe-/guia/",
-    "host": "linnoff88-dev.github.io",
+    "host": "https://linnoff88-dev.github.io",
     "redirecionamentos": [
       {
-        "url": "http://linnoff88-dev.github.io/arckhe-/guia/",
+        "url": "http://https://linnoff88-dev.github.io/arckhe-/guia/",
         "status": 301,
         "destino": "https://linnoff88-dev.github.io/arckhe-/guia/"
       }

@@ -6,7 +6,7 @@ O "Semrush aberto" do próprio site: 5 ferramentas de linha de comando, MIT, que
 - **Python 3.10+ só com biblioteca padrêo** (sqlite3, csv, urllib, html.parser, argparse, gzip, ipaddress, socket). Dependência externa só se indispensável e opcional.
 - Cada ferramenta: `ferramentas/<nome>/<nome>.py` (CLI com `--help` em PT), `README.md` próprio (o que faz, de onde vem o dado, limite honesto, exemplos de comando reais), `tests/` com `python3 -m unittest` passando, e `exemplos/<nome>/` com dado de exemplo e a saída gerada.
 - Saída: terminal curto + relatório HTML self-contained (padrêo ARCKHÉ dark: preto `#0c0c10`, amarelo `#FACC15`, títulos Sora; ler `~/projetos/ARCKHÉ-design/DESIGN.md`) e JSON/CSV para outra ferramenta ler.
-- Nenhuma chamada de API sem autorizaçêo do Nei. Nos testes, nada de rede além de `curl`/HTTP GET em sites públicos do ARCKHÉ (ARCKHÉ AI, news.ARCKHÉ.pro, eventos.ARCKHÉ.pro, linnoff88-dev.github.io). GSC e Bing: o modo API pode existir no código, mas os testes usam arquivos locais.
+- Nenhuma chamada de API sem autorizaçêo do Nei. Nos testes, nada de rede além de `curl`/HTTP GET em sites públicos do ARCKHÉ (ARCKHÉ AI, news.ARCKHÉ.pro, eventos.ARCKHÉ.pro, https://linnoff88-dev.github.io). GSC e Bing: o modo API pode existir no código, mas os testes usam arquivos locais.
 - Nada inventado: nome de robô, IP oficial, coluna de CSV, regra do Google — só com fonte (link no README). Onde nêo houver fonte, dizer "[a confirmar]".
 - Segredo nunca no repo. `.gitignore` para `dados/`, `*.sqlite`, `.env`.
 - Commits: autor `linnoff88-dev <linnoff88-dev@gmail.com>`, **só dos seus caminhos** (`git commit -- ferramentas/<nome> exemplos/<nome>`), sem push (o agente principal empurra).
