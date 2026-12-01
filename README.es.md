@@ -1,6 +1,6 @@
 # ARCKHÉseo-sistemas
 
-[![ARCKHÉseo-sistemas](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/es/)
+[![ARCKHÉseo-sistemas](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-arckheseo-sistemas/arckhe-/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ ARCKHÉseo-sistemas es un conjunto de cinco programas gratuitos para cuidar el S
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-arckheseo-sistemas/arckhe-/guia/es/**
 
 🎬 Video: https://www.youtube.com/watch?v=R5jHoJJzi4I
 

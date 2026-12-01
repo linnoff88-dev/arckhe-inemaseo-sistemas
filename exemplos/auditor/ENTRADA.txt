@@ -4,6 +4,6 @@ Rodado a partir de ferramentas/:
 python3 auditor/auditor.py https://ARCKHÉ AI --max 50 -q --saida ../exemplos/auditor/ARCKHÉ AI
 python3 auditor/auditor.py https://eventos.ARCKHÉ.pro --max 50 -q --saida ../exemplos/auditor/eventos.ARCKHÉ.pro
 python3 auditor/auditor.py https://news.ARCKHÉ.pro --max 50 -q --saida ../exemplos/auditor/news.ARCKHÉ.pro
-python3 auditor/auditor.py https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/ --max 50 -q --saida ../exemplos/auditor/github.io-rea-engenharia-reversa
+python3 auditor/auditor.py https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-arckheseo-sistemas/arckhe-/guia/ --max 50 -q --saida ../exemplos/auditor/github.io-rea-engenharia-reversa
 
 Cada pasta: relatorio.html (abrir no navegador), auditoria.json, achados.csv, paginas.csv.

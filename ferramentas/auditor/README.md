@@ -27,7 +27,7 @@ Cada achado sai com **uma linha de "como corrigir"** e a fonte.
 ```bash
 python3 auditor.py https://ARCKHÉ AI --max 50 --saida ../../exemplos/auditor/ARCKHÉ AI
 python3 auditor.py https://eventos.ARCKHÉ.pro --max 50 -q
-python3 auditor.py https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-/guia/ --max 20   # só a pasta do guia
+python3 auditor.py https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-arckheseo-sistemas/arckhe-/guia/ --max 20   # só a pasta do guia
 python3 auditor.py --help
 ```
 
