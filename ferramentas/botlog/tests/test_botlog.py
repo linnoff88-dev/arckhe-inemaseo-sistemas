@@ -60,7 +60,7 @@ class TestListas(unittest.TestCase):
         self.assertEqual(versoes, {4, 6})
 
     def test_ip_real_do_log_e_oficial(self):
-        # IPs vistos no log real de desenho.ARCKHÉ.pro (VPS6, 06–19/10/2026)
+        # IPs vistos no log real de desenho.ARCKHÉ AI (VPS6, 06–19/10/2026)
         self.assertTrue(B.ip_na_lista('74.7.227.62', ['openai.com_gptbot.json']))
         self.assertTrue(B.ip_na_lista('216.73.217.101', ['claude.com_bots.json']))
         self.assertFalse(B.ip_na_lista('192.0.2.10', ['openai.com_gptbot.json']))

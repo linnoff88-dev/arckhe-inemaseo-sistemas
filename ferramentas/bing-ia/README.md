@@ -33,8 +33,8 @@ python3 bing_ia.py importar ../../exemplos/bing-ia/entrada/*.csv --db dados/bing
 # FICTICIO_ai-performance-paginas.csv: 6 linha(s) de paginas (colunas {'url': 'Page', 'citacoes': 'Citations', 'data': 'Date'}) → dados/bing.sqlite
 
 # 2. cruzar com o gsc-historico
-python3 bing_ia.py relatorio --db dados/bing.sqlite --gsc-db ../gsc-historico/dados/gsc.sqlite --site ARCKHÉ.pro --saida saida/ARCKHÉ.pro
-# 38 citações em 5 página(s), 6 grounding queries, 4 ideia(s), citadas sem clique no Google 5, clique sem citaçêo 1 → saida/ARCKHÉ.pro/relatorio.html
+python3 bing_ia.py relatorio --db dados/bing.sqlite --gsc-db ../gsc-historico/dados/gsc.sqlite --site ARCKHÉ AI --saida saida/ARCKHÉ AI
+# 38 citações em 5 página(s), 6 grounding queries, 4 ideia(s), citadas sem clique no Google 5, clique sem citaçêo 1 → saida/ARCKHÉ AI/relatorio.html
 ```
 
 Sem `--gsc-db` válido, o relatório sai só com os dados do Bing e avisa.
@@ -42,7 +42,7 @@ Sem `--gsc-db` válido, o relatório sai só com os dados do Bing e avisa.
 ## Como cruza
 
 - URL: sem esquema, sem `www.`, sem barra final, sem `?query` e `#fragmento` dos dois lados (`https://www.ex.com/a/` = `ex.com/a`).
-- `--site ARCKHÉ.pro` filtra o Bing pelo domínio e subdomínios, e o Google pela propriedade `ARCKHÉ.pro` do gsc-historico.
+- `--site ARCKHÉ AI` filtra o Bing pelo domínio e subdomínios, e o Google pela propriedade `ARCKHÉ AI` do gsc-historico.
 - Consulta: minúsculas, sem acento, sem pontuaçêo. Só igualdade exata conta como "já está no Google".
 
 ## Limite honesto
@@ -58,4 +58,4 @@ Sem `--gsc-db` válido, o relatório sai só com os dados do Bing e avisa.
 python3 -m unittest discover -s tests   # 11 testes, sem rede
 ```
 
-O exemplo em [`exemplos/bing-ia/`](../../exemplos/bing-ia/) usa CSV **fictícios** (números inventados com URLs reais do ARCKHÉ.pro), cruzados com o banco real do gsc-historico.
+O exemplo em [`exemplos/bing-ia/`](../../exemplos/bing-ia/) usa CSV **fictícios** (números inventados com URLs reais do ARCKHÉ AI), cruzados com o banco real do gsc-historico.

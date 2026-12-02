@@ -1,20 +1,20 @@
 {
   "dados": {
-    "inicio": "https://news.ARCKHÉ.pro/",
-    "host": "news.ARCKHÉ.pro",
+    "inicio": "https://news.ARCKHÉ AI/",
+    "host": "news.ARCKHÉ AI",
     "redirecionamentos": [
       {
-        "url": "http://news.ARCKHÉ.pro/",
+        "url": "http://news.ARCKHÉ AI/",
         "status": 308,
-        "destino": "https://news.ARCKHÉ.pro/"
+        "destino": "https://news.ARCKHÉ AI/"
       },
       {
-        "url": "https://news.ARCKHÉ.pro/",
+        "url": "https://news.ARCKHÉ AI/",
         "status": 200,
         "destino": ""
       },
       {
-        "url": "https://www.news.ARCKHÉ.pro/",
+        "url": "https://www.news.ARCKHÉ AI/",
         "status": "URLError: <urlopen error [Errno -2] Name or service not known>",
         "destino": ""
       }
@@ -22,7 +22,7 @@
     "robots": {
       "status": 200,
       "sitemaps": [
-        "https://news.ARCKHÉ.pro/sitemap.xml"
+        "https://news.ARCKHÉ AI/sitemap.xml"
       ],
       "content_signal": [],
       "robos": [
@@ -119,7 +119,7 @@
     "sitemap": {
       "arquivos": [
         [
-          "https://news.ARCKHÉ.pro/sitemap.xml",
+          "https://news.ARCKHÉ AI/sitemap.xml",
           200,
           690
         ]
@@ -129,36 +129,36 @@
       "com_hreflang": 690
     },
     "paginas": {
-      "https://news.ARCKHÉ.pro/": {
+      "https://news.ARCKHÉ AI/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/",
+        "final": "https://news.ARCKHÉ AI/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "news.ARCKHÉ.pro — O que mudou em IA esta semana, explicado pra quem nêo é da área",
+        "titulo": "news.ARCKHÉ AI — O que mudou em IA esta semana, explicado pra quem nêo é da área",
         "descricao": "Briefing diário de inteligência artificial em linguagem simples, eventos do ecossistema ARCKHÉ e trilhas gratuitas para aprender.",
         "h1": [
           "O que mudou em IA esta semana, explicado pra quem nêo é da área."
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/"
+          "https://news.ARCKHÉ AI/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/"
+            "https://news.ARCKHÉ AI/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/"
+            "https://news.ARCKHÉ AI/en/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/"
+            "https://news.ARCKHÉ AI/es/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/"
+            "https://news.ARCKHÉ AI/"
           ]
         ],
         "robots_meta": "",
@@ -172,36 +172,36 @@
         "palavras": 1531,
         "links_internos": 39
       },
-      "https://news.ARCKHÉ.pro/en/": {
+      "https://news.ARCKHÉ AI/en/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/en/",
+        "final": "https://news.ARCKHÉ AI/en/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "news.ARCKHÉ.pro — What changed in AI this week, explained for people outside the field",
+        "titulo": "news.ARCKHÉ AI — What changed in AI this week, explained for people outside the field",
         "descricao": "A daily artificial intelligence briefing in plain language, events from the ARCKHÉ ecosystem and free learning tracks.",
         "h1": [
           "What changed in AI this week, explained for people outside the field."
         ],
         "lang": "en",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/en/"
+          "https://news.ARCKHÉ AI/en/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/"
+            "https://news.ARCKHÉ AI/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/"
+            "https://news.ARCKHÉ AI/en/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/"
+            "https://news.ARCKHÉ AI/es/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/"
+            "https://news.ARCKHÉ AI/"
           ]
         ],
         "robots_meta": "",
@@ -215,36 +215,36 @@
         "palavras": 1580,
         "links_internos": 39
       },
-      "https://news.ARCKHÉ.pro/es/": {
+      "https://news.ARCKHÉ AI/es/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/es/",
+        "final": "https://news.ARCKHÉ AI/es/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "news.ARCKHÉ.pro — Lo que cambió en IA esta semana, explicado para quien no es del área",
+        "titulo": "news.ARCKHÉ AI — Lo que cambió en IA esta semana, explicado para quien no es del área",
         "descricao": "Briefing diario de inteligencia artificial en lenguaje simple, eventos del ecosistema ARCKHÉ y rutas gratuitas para aprender.",
         "h1": [
           "Lo que cambió en IA esta semana, explicado para quien no es del área."
         ],
         "lang": "es",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/es/"
+          "https://news.ARCKHÉ AI/es/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/"
+            "https://news.ARCKHÉ AI/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/"
+            "https://news.ARCKHÉ AI/en/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/"
+            "https://news.ARCKHÉ AI/es/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/"
+            "https://news.ARCKHÉ AI/"
           ]
         ],
         "robots_meta": "",
@@ -258,36 +258,36 @@
         "palavras": 1611,
         "links_internos": 39
       },
-      "https://news.ARCKHÉ.pro/noticias/video-viral-9x16/": {
+      "https://news.ARCKHÉ AI/noticias/video-viral-9x16/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/noticias/video-viral-9x16/",
+        "final": "https://news.ARCKHÉ AI/noticias/video-viral-9x16/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "video-viral-9x16 — crie vídeos verticais com cenas, legendas e áudio sincronizados | news.ARCKHÉ.pro",
+        "titulo": "video-viral-9x16 — crie vídeos verticais com cenas, legendas e áudio sincronizados | news.ARCKHÉ AI",
         "descricao": "Projeto para montar vídeos verticais com cenas, legendas e áudio sincronizados.",
         "h1": [
           "video-viral-9x16 — crie vídeos verticais com cenas, legendas e áudio sincronizados"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/noticias/video-viral-9x16/"
+          "https://news.ARCKHÉ AI/noticias/video-viral-9x16/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/video-viral-9x16/"
+            "https://news.ARCKHÉ AI/noticias/video-viral-9x16/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/video-viral-9x16/"
+            "https://news.ARCKHÉ AI/en/noticias/video-viral-9x16/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/video-viral-9x16/"
+            "https://news.ARCKHÉ AI/es/noticias/video-viral-9x16/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/video-viral-9x16/"
+            "https://news.ARCKHÉ AI/noticias/video-viral-9x16/"
           ]
         ],
         "robots_meta": "",
@@ -301,36 +301,36 @@
         "palavras": 523,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/en/noticias/video-viral-9x16/": {
+      "https://news.ARCKHÉ AI/en/noticias/video-viral-9x16/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/en/noticias/video-viral-9x16/",
+        "final": "https://news.ARCKHÉ AI/en/noticias/video-viral-9x16/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "video-viral-9x16 — create vertical videos with synchronized scenes, captions and audio | news.ARCKHÉ.pro",
+        "titulo": "video-viral-9x16 — create vertical videos with synchronized scenes, captions and audio | news.ARCKHÉ AI",
         "descricao": "A project for creating vertical videos with synchronized scenes, captions and audio.",
         "h1": [
           "video-viral-9x16 — create vertical videos with synchronized scenes, captions and audio"
         ],
         "lang": "en",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/en/noticias/video-viral-9x16/"
+          "https://news.ARCKHÉ AI/en/noticias/video-viral-9x16/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/video-viral-9x16/"
+            "https://news.ARCKHÉ AI/noticias/video-viral-9x16/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/video-viral-9x16/"
+            "https://news.ARCKHÉ AI/en/noticias/video-viral-9x16/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/video-viral-9x16/"
+            "https://news.ARCKHÉ AI/es/noticias/video-viral-9x16/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/video-viral-9x16/"
+            "https://news.ARCKHÉ AI/noticias/video-viral-9x16/"
           ]
         ],
         "robots_meta": "",
@@ -344,36 +344,36 @@
         "palavras": 557,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/es/noticias/video-viral-9x16/": {
+      "https://news.ARCKHÉ AI/es/noticias/video-viral-9x16/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/es/noticias/video-viral-9x16/",
+        "final": "https://news.ARCKHÉ AI/es/noticias/video-viral-9x16/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "video-viral-9x16 — crea vídeos verticales con escenas, subtítulos y audio sincronizados | news.ARCKHÉ.pro",
+        "titulo": "video-viral-9x16 — crea vídeos verticales con escenas, subtítulos y audio sincronizados | news.ARCKHÉ AI",
         "descricao": "Proyecto para crear vídeos verticales con escenas, subtítulos y audio sincronizados.",
         "h1": [
           "video-viral-9x16 — crea vídeos verticales con escenas, subtítulos y audio sincronizados"
         ],
         "lang": "es",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/es/noticias/video-viral-9x16/"
+          "https://news.ARCKHÉ AI/es/noticias/video-viral-9x16/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/video-viral-9x16/"
+            "https://news.ARCKHÉ AI/noticias/video-viral-9x16/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/video-viral-9x16/"
+            "https://news.ARCKHÉ AI/en/noticias/video-viral-9x16/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/video-viral-9x16/"
+            "https://news.ARCKHÉ AI/es/noticias/video-viral-9x16/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/video-viral-9x16/"
+            "https://news.ARCKHÉ AI/noticias/video-viral-9x16/"
           ]
         ],
         "robots_meta": "",
@@ -387,36 +387,36 @@
         "palavras": 557,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/noticias/r7ex/": {
+      "https://news.ARCKHÉ AI/noticias/r7ex/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/noticias/r7ex/",
+        "final": "https://news.ARCKHÉ AI/noticias/r7ex/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "r7ex — transforme uma tese em reel vertical com 7 etapas | news.ARCKHÉ.pro",
+        "titulo": "r7ex — transforme uma tese em reel vertical com 7 etapas | news.ARCKHÉ AI",
         "descricao": "Projeto para transformar uma tese em reel 9:16 com sete etapas de gatilho e visual de telejornal.",
         "h1": [
           "r7ex — transforme uma tese em reel vertical com 7 etapas"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/noticias/r7ex/"
+          "https://news.ARCKHÉ AI/noticias/r7ex/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/r7ex/"
+            "https://news.ARCKHÉ AI/noticias/r7ex/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/r7ex/"
+            "https://news.ARCKHÉ AI/en/noticias/r7ex/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/r7ex/"
+            "https://news.ARCKHÉ AI/es/noticias/r7ex/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/r7ex/"
+            "https://news.ARCKHÉ AI/noticias/r7ex/"
           ]
         ],
         "robots_meta": "",
@@ -430,36 +430,36 @@
         "palavras": 583,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/en/noticias/r7ex/": {
+      "https://news.ARCKHÉ AI/en/noticias/r7ex/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/en/noticias/r7ex/",
+        "final": "https://news.ARCKHÉ AI/en/noticias/r7ex/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "r7ex — turn a thesis into a vertical reel in 7 steps | news.ARCKHÉ.pro",
+        "titulo": "r7ex — turn a thesis into a vertical reel in 7 steps | news.ARCKHÉ AI",
         "descricao": "A project for turning a thesis into a 9:16 reel with seven hook-building steps and a TV news look.",
         "h1": [
           "r7ex — turn a thesis into a vertical reel in 7 steps"
         ],
         "lang": "en",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/en/noticias/r7ex/"
+          "https://news.ARCKHÉ AI/en/noticias/r7ex/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/r7ex/"
+            "https://news.ARCKHÉ AI/noticias/r7ex/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/r7ex/"
+            "https://news.ARCKHÉ AI/en/noticias/r7ex/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/r7ex/"
+            "https://news.ARCKHÉ AI/es/noticias/r7ex/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/r7ex/"
+            "https://news.ARCKHÉ AI/noticias/r7ex/"
           ]
         ],
         "robots_meta": "",
@@ -473,36 +473,36 @@
         "palavras": 609,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/es/noticias/r7ex/": {
+      "https://news.ARCKHÉ AI/es/noticias/r7ex/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/es/noticias/r7ex/",
+        "final": "https://news.ARCKHÉ AI/es/noticias/r7ex/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "r7ex — convierte una tesis en un reel vertical en 7 pasos | news.ARCKHÉ.pro",
+        "titulo": "r7ex — convierte una tesis en un reel vertical en 7 pasos | news.ARCKHÉ AI",
         "descricao": "Proyecto para transformar una tesis en un reel 9:16 con siete etapas de gancho y aspecto de noticiero.",
         "h1": [
           "r7ex — convierte una tesis en un reel vertical en 7 pasos"
         ],
         "lang": "es",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/es/noticias/r7ex/"
+          "https://news.ARCKHÉ AI/es/noticias/r7ex/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/r7ex/"
+            "https://news.ARCKHÉ AI/noticias/r7ex/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/r7ex/"
+            "https://news.ARCKHÉ AI/en/noticias/r7ex/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/r7ex/"
+            "https://news.ARCKHÉ AI/es/noticias/r7ex/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/r7ex/"
+            "https://news.ARCKHÉ AI/noticias/r7ex/"
           ]
         ],
         "robots_meta": "",
@@ -516,36 +516,36 @@
         "palavras": 617,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/noticias/motor-videos-narrativos/": {
+      "https://news.ARCKHÉ AI/noticias/motor-videos-narrativos/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/noticias/motor-videos-narrativos/",
+        "final": "https://news.ARCKHÉ AI/noticias/motor-videos-narrativos/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "motor-videos-narrativos — planos de vídeo com cenas, voz e prompts | news.ARCKHÉ.pro",
+        "titulo": "motor-videos-narrativos — planos de vídeo com cenas, voz e prompts | news.ARCKHÉ AI",
         "descricao": "Projeto para criar planos de vídeo com cenas, voz e prompts.",
         "h1": [
           "motor-videos-narrativos — planos de vídeo com cenas, voz e prompts"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/noticias/motor-videos-narrativos/"
+          "https://news.ARCKHÉ AI/noticias/motor-videos-narrativos/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/motor-videos-narrativos/"
+            "https://news.ARCKHÉ AI/noticias/motor-videos-narrativos/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/motor-videos-narrativos/"
+            "https://news.ARCKHÉ AI/en/noticias/motor-videos-narrativos/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/motor-videos-narrativos/"
+            "https://news.ARCKHÉ AI/es/noticias/motor-videos-narrativos/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/motor-videos-narrativos/"
+            "https://news.ARCKHÉ AI/noticias/motor-videos-narrativos/"
           ]
         ],
         "robots_meta": "",
@@ -559,36 +559,36 @@
         "palavras": 561,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/en/noticias/motor-videos-narrativos/": {
+      "https://news.ARCKHÉ AI/en/noticias/motor-videos-narrativos/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/en/noticias/motor-videos-narrativos/",
+        "final": "https://news.ARCKHÉ AI/en/noticias/motor-videos-narrativos/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "motor-videos-narrativos — video plans with scenes, voice and prompts | news.ARCKHÉ.pro",
+        "titulo": "motor-videos-narrativos — video plans with scenes, voice and prompts | news.ARCKHÉ AI",
         "descricao": "A project for creating video plans with scenes, voice and prompts.",
         "h1": [
           "motor-videos-narrativos — video plans with scenes, voice and prompts"
         ],
         "lang": "en",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/en/noticias/motor-videos-narrativos/"
+          "https://news.ARCKHÉ AI/en/noticias/motor-videos-narrativos/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/motor-videos-narrativos/"
+            "https://news.ARCKHÉ AI/noticias/motor-videos-narrativos/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/motor-videos-narrativos/"
+            "https://news.ARCKHÉ AI/en/noticias/motor-videos-narrativos/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/motor-videos-narrativos/"
+            "https://news.ARCKHÉ AI/es/noticias/motor-videos-narrativos/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/motor-videos-narrativos/"
+            "https://news.ARCKHÉ AI/noticias/motor-videos-narrativos/"
           ]
         ],
         "robots_meta": "",
@@ -602,36 +602,36 @@
         "palavras": 581,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/es/noticias/motor-videos-narrativos/": {
+      "https://news.ARCKHÉ AI/es/noticias/motor-videos-narrativos/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/es/noticias/motor-videos-narrativos/",
+        "final": "https://news.ARCKHÉ AI/es/noticias/motor-videos-narrativos/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "motor-videos-narrativos — planes de vídeo con escenas, voz e instrucciones | news.ARCKHÉ.pro",
+        "titulo": "motor-videos-narrativos — planes de vídeo con escenas, voz e instrucciones | news.ARCKHÉ AI",
         "descricao": "Proyecto para crear planes de vídeo con escenas, voz e instrucciones.",
         "h1": [
           "motor-videos-narrativos — planes de vídeo con escenas, voz e instrucciones"
         ],
         "lang": "es",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/es/noticias/motor-videos-narrativos/"
+          "https://news.ARCKHÉ AI/es/noticias/motor-videos-narrativos/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/motor-videos-narrativos/"
+            "https://news.ARCKHÉ AI/noticias/motor-videos-narrativos/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/motor-videos-narrativos/"
+            "https://news.ARCKHÉ AI/en/noticias/motor-videos-narrativos/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/motor-videos-narrativos/"
+            "https://news.ARCKHÉ AI/es/noticias/motor-videos-narrativos/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/motor-videos-narrativos/"
+            "https://news.ARCKHÉ AI/noticias/motor-videos-narrativos/"
           ]
         ],
         "robots_meta": "",
@@ -645,36 +645,36 @@
         "palavras": 591,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/noticias/mostratec-2/": {
+      "https://news.ARCKHÉ AI/noticias/mostratec-2/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/noticias/mostratec-2/",
+        "final": "https://news.ARCKHÉ AI/noticias/mostratec-2/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "mostratec — 7 projetos com ESP32 e IA para montar e vender | news.ARCKHÉ.pro",
+        "titulo": "mostratec — 7 projetos com ESP32 e IA para montar e vender | news.ARCKHÉ AI",
         "descricao": "Projeto com sete soluções usando ESP32 e IA, com orientações para montar e vender.",
         "h1": [
           "mostratec — 7 projetos com ESP32 e IA para montar e vender"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/noticias/mostratec-2/"
+          "https://news.ARCKHÉ AI/noticias/mostratec-2/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/mostratec-2/"
+            "https://news.ARCKHÉ AI/noticias/mostratec-2/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/mostratec-2/"
+            "https://news.ARCKHÉ AI/en/noticias/mostratec-2/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/mostratec-2/"
+            "https://news.ARCKHÉ AI/es/noticias/mostratec-2/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/mostratec-2/"
+            "https://news.ARCKHÉ AI/noticias/mostratec-2/"
           ]
         ],
         "robots_meta": "",
@@ -688,36 +688,36 @@
         "palavras": 563,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/en/noticias/mostratec-2/": {
+      "https://news.ARCKHÉ AI/en/noticias/mostratec-2/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/en/noticias/mostratec-2/",
+        "final": "https://news.ARCKHÉ AI/en/noticias/mostratec-2/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "mostratec — 7 ESP32 and AI projects to build and sell | news.ARCKHÉ.pro",
+        "titulo": "mostratec — 7 ESP32 and AI projects to build and sell | news.ARCKHÉ AI",
         "descricao": "A project featuring seven solutions that use ESP32 and AI, with guidance on building and selling them.",
         "h1": [
           "mostratec — 7 ESP32 and AI projects to build and sell"
         ],
         "lang": "en",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/en/noticias/mostratec-2/"
+          "https://news.ARCKHÉ AI/en/noticias/mostratec-2/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/mostratec-2/"
+            "https://news.ARCKHÉ AI/noticias/mostratec-2/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/mostratec-2/"
+            "https://news.ARCKHÉ AI/en/noticias/mostratec-2/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/mostratec-2/"
+            "https://news.ARCKHÉ AI/es/noticias/mostratec-2/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/mostratec-2/"
+            "https://news.ARCKHÉ AI/noticias/mostratec-2/"
           ]
         ],
         "robots_meta": "",
@@ -731,36 +731,36 @@
         "palavras": 594,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/es/noticias/mostratec-2/": {
+      "https://news.ARCKHÉ AI/es/noticias/mostratec-2/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/es/noticias/mostratec-2/",
+        "final": "https://news.ARCKHÉ AI/es/noticias/mostratec-2/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "mostratec — 7 proyectos con ESP32 e IA para montar y vender | news.ARCKHÉ.pro",
+        "titulo": "mostratec — 7 proyectos con ESP32 e IA para montar y vender | news.ARCKHÉ AI",
         "descricao": "Proyecto con siete soluciones que usan ESP32 e IA, con orientaciones para montarlas y venderlas.",
         "h1": [
           "mostratec — 7 proyectos con ESP32 e IA para montar y vender"
         ],
         "lang": "es",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/es/noticias/mostratec-2/"
+          "https://news.ARCKHÉ AI/es/noticias/mostratec-2/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/mostratec-2/"
+            "https://news.ARCKHÉ AI/noticias/mostratec-2/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/mostratec-2/"
+            "https://news.ARCKHÉ AI/en/noticias/mostratec-2/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/mostratec-2/"
+            "https://news.ARCKHÉ AI/es/noticias/mostratec-2/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/mostratec-2/"
+            "https://news.ARCKHÉ AI/noticias/mostratec-2/"
           ]
         ],
         "robots_meta": "",
@@ -774,36 +774,36 @@
         "palavras": 595,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/noticias/kit-15-comandos/": {
+      "https://news.ARCKHÉ AI/noticias/kit-15-comandos/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/noticias/kit-15-comandos/",
+        "final": "https://news.ARCKHÉ AI/noticias/kit-15-comandos/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "kit-15-comandos — 15 comandos do Claude, como aplicar e baixar | news.ARCKHÉ.pro",
+        "titulo": "kit-15-comandos — 15 comandos do Claude, como aplicar e baixar | news.ARCKHÉ AI",
         "descricao": "Kit com 15 comandos do Claude, instruções para aplicá-los e arquivos para baixar.",
         "h1": [
           "kit-15-comandos — 15 comandos do Claude, como aplicar e baixar"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/noticias/kit-15-comandos/"
+          "https://news.ARCKHÉ AI/noticias/kit-15-comandos/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/kit-15-comandos/"
+            "https://news.ARCKHÉ AI/noticias/kit-15-comandos/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/kit-15-comandos/"
+            "https://news.ARCKHÉ AI/en/noticias/kit-15-comandos/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/kit-15-comandos/"
+            "https://news.ARCKHÉ AI/es/noticias/kit-15-comandos/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/kit-15-comandos/"
+            "https://news.ARCKHÉ AI/noticias/kit-15-comandos/"
           ]
         ],
         "robots_meta": "",
@@ -817,36 +817,36 @@
         "palavras": 605,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/en/noticias/kit-15-comandos/": {
+      "https://news.ARCKHÉ AI/en/noticias/kit-15-comandos/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/en/noticias/kit-15-comandos/",
+        "final": "https://news.ARCKHÉ AI/en/noticias/kit-15-comandos/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "kit-15-comandos — 15 Claude commands, how to use them and a download kit | news.ARCKHÉ.pro",
+        "titulo": "kit-15-comandos — 15 Claude commands, how to use them and a download kit | news.ARCKHÉ AI",
         "descricao": "A kit with 15 Claude commands, instructions for using them and files to download.",
         "h1": [
           "kit-15-comandos — 15 Claude commands, how to use them and a download kit"
         ],
         "lang": "en",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/en/noticias/kit-15-comandos/"
+          "https://news.ARCKHÉ AI/en/noticias/kit-15-comandos/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/kit-15-comandos/"
+            "https://news.ARCKHÉ AI/noticias/kit-15-comandos/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/kit-15-comandos/"
+            "https://news.ARCKHÉ AI/en/noticias/kit-15-comandos/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/kit-15-comandos/"
+            "https://news.ARCKHÉ AI/es/noticias/kit-15-comandos/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/kit-15-comandos/"
+            "https://news.ARCKHÉ AI/noticias/kit-15-comandos/"
           ]
         ],
         "robots_meta": "",
@@ -860,36 +860,36 @@
         "palavras": 644,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/es/noticias/kit-15-comandos/": {
+      "https://news.ARCKHÉ AI/es/noticias/kit-15-comandos/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/es/noticias/kit-15-comandos/",
+        "final": "https://news.ARCKHÉ AI/es/noticias/kit-15-comandos/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "kit-15-comandos — 15 comandos de Claude, cómo aplicarlos y descargarlos | news.ARCKHÉ.pro",
+        "titulo": "kit-15-comandos — 15 comandos de Claude, cómo aplicarlos y descargarlos | news.ARCKHÉ AI",
         "descricao": "Kit con 15 comandos de Claude, instrucciones para aplicarlos y archivos para descargar.",
         "h1": [
           "kit-15-comandos — 15 comandos de Claude, cómo aplicarlos y descargarlos"
         ],
         "lang": "es",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/es/noticias/kit-15-comandos/"
+          "https://news.ARCKHÉ AI/es/noticias/kit-15-comandos/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/kit-15-comandos/"
+            "https://news.ARCKHÉ AI/noticias/kit-15-comandos/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/kit-15-comandos/"
+            "https://news.ARCKHÉ AI/en/noticias/kit-15-comandos/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/kit-15-comandos/"
+            "https://news.ARCKHÉ AI/es/noticias/kit-15-comandos/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/kit-15-comandos/"
+            "https://news.ARCKHÉ AI/noticias/kit-15-comandos/"
           ]
         ],
         "robots_meta": "",
@@ -903,36 +903,36 @@
         "palavras": 633,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-4/": {
+      "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-4/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-4/",
+        "final": "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-4/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Do chat ao agente, degrau 4 — redes automáticas com fontes na tela (8 aulas) | news.ARCKHÉ.pro",
+        "titulo": "Do chat ao agente, degrau 4 — redes automáticas com fontes na tela (8 aulas) | news.ARCKHÉ AI",
         "descricao": "Curso de 8 aulas sobre como automatizar buscas em redes e mostrar as fontes na tela.",
         "h1": [
           "Do chat ao agente, degrau 4 — redes automáticas com fontes na tela (8 aulas)"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-4/"
+          "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-4/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-4/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-4/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-4/"
+            "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-4/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-4/"
+            "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-4/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-4/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-4/"
           ]
         ],
         "robots_meta": "",
@@ -946,36 +946,36 @@
         "palavras": 587,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-4/": {
+      "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-4/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-4/",
+        "final": "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-4/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "From chat to agent, step 4 — automated social searches with sources on screen (8 lessons) | news.ARCKHÉ.pro",
+        "titulo": "From chat to agent, step 4 — automated social searches with sources on screen (8 lessons) | news.ARCKHÉ AI",
         "descricao": "An 8-lesson course on automating searches on social networks and showing sources on screen.",
         "h1": [
           "From chat to agent, step 4 — automated social searches with sources on screen (8 lessons)"
         ],
         "lang": "en",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-4/"
+          "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-4/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-4/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-4/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-4/"
+            "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-4/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-4/"
+            "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-4/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-4/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-4/"
           ]
         ],
         "robots_meta": "",
@@ -989,36 +989,36 @@
         "palavras": 611,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-4/": {
+      "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-4/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-4/",
+        "final": "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-4/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Del chat al agente, nivel 4 — redes automáticas con fuentes en pantalla (8 clases) | news.ARCKHÉ.pro",
+        "titulo": "Del chat al agente, nivel 4 — redes automáticas con fuentes en pantalla (8 clases) | news.ARCKHÉ AI",
         "descricao": "Curso de 8 clases sobre cómo automatizar búsquedas en redes y mostrar las fuentes en pantalla.",
         "h1": [
           "Del chat al agente, nivel 4 — redes automáticas con fuentes en pantalla (8 clases)"
         ],
         "lang": "es",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-4/"
+          "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-4/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-4/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-4/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-4/"
+            "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-4/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-4/"
+            "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-4/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-4/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-4/"
           ]
         ],
         "robots_meta": "",
@@ -1032,36 +1032,36 @@
         "palavras": 614,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-3/": {
+      "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-3/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-3/",
+        "final": "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-3/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Do chat ao agente, degrau 3 — filas: dez tarefas para deixar rodando (7 aulas) | news.ARCKHÉ.pro",
+        "titulo": "Do chat ao agente, degrau 3 — filas: dez tarefas para deixar rodando (7 aulas) | news.ARCKHÉ AI",
         "descricao": "Curso de 7 aulas para organizar tarefas em filas e deixá-las rodando enquanto você descansa.",
         "h1": [
           "Do chat ao agente, degrau 3 — filas: dez tarefas para deixar rodando (7 aulas)"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-3/"
+          "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-3/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-3/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-3/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-3/"
+            "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-3/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-3/"
+            "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-3/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-3/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-3/"
           ]
         ],
         "robots_meta": "",
@@ -1075,36 +1075,36 @@
         "palavras": 606,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-3/": {
+      "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-3/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-3/",
+        "final": "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-3/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "From chat to agent, step 3 — queues: ten tasks to run while you rest (7 lessons) | news.ARCKHÉ.pro",
+        "titulo": "From chat to agent, step 3 — queues: ten tasks to run while you rest (7 lessons) | news.ARCKHÉ AI",
         "descricao": "A 7-lesson course on organizing tasks in queues and letting them run while you rest.",
         "h1": [
           "From chat to agent, step 3 — queues: ten tasks to run while you rest (7 lessons)"
         ],
         "lang": "en",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-3/"
+          "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-3/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-3/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-3/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-3/"
+            "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-3/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-3/"
+            "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-3/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-3/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-3/"
           ]
         ],
         "robots_meta": "",
@@ -1118,36 +1118,36 @@
         "palavras": 633,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-3/": {
+      "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-3/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-3/",
+        "final": "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-3/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Del chat al agente, nivel 3 — colas: diez tareas para dejar en marcha (7 clases) | news.ARCKHÉ.pro",
+        "titulo": "Del chat al agente, nivel 3 — colas: diez tareas para dejar en marcha (7 clases) | news.ARCKHÉ AI",
         "descricao": "Curso de 7 clases para organizar tareas en colas y dejarlas en marcha mientras descansas.",
         "h1": [
           "Del chat al agente, nivel 3 — colas: diez tareas para dejar en marcha (7 clases)"
         ],
         "lang": "es",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-3/"
+          "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-3/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-3/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-3/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-3/"
+            "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-3/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-3/"
+            "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-3/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-3/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-3/"
           ]
         ],
         "robots_meta": "",
@@ -1161,36 +1161,36 @@
         "palavras": 639,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-2/": {
+      "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-2/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-2/",
+        "final": "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-2/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Do chat ao agente, degrau 2 — seu Jarvis com memória no Telegram (8 aulas) | news.ARCKHÉ.pro",
+        "titulo": "Do chat ao agente, degrau 2 — seu Jarvis com memória no Telegram (8 aulas) | news.ARCKHÉ AI",
         "descricao": "Curso de 8 aulas para criar seu Jarvis com memória no Telegram.",
         "h1": [
           "Do chat ao agente, degrau 2 — seu Jarvis com memória no Telegram (8 aulas)"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-2/"
+          "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-2/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-2/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-2/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-2/"
+            "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-2/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-2/"
+            "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-2/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-2/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-2/"
           ]
         ],
         "robots_meta": "",
@@ -1204,36 +1204,36 @@
         "palavras": 574,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-2/": {
+      "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-2/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-2/",
+        "final": "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-2/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "From chat to agent, step 2 — your Jarvis with memory on Telegram (8 lessons) | news.ARCKHÉ.pro",
+        "titulo": "From chat to agent, step 2 — your Jarvis with memory on Telegram (8 lessons) | news.ARCKHÉ AI",
         "descricao": "An 8-lesson course on creating your Jarvis with memory on Telegram.",
         "h1": [
           "From chat to agent, step 2 — your Jarvis with memory on Telegram (8 lessons)"
         ],
         "lang": "en",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-2/"
+          "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-2/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-2/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-2/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-2/"
+            "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-2/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-2/"
+            "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-2/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-2/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-2/"
           ]
         ],
         "robots_meta": "",
@@ -1247,36 +1247,36 @@
         "palavras": 600,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-2/": {
+      "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-2/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-2/",
+        "final": "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-2/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Del chat al agente, nivel 2 — tu Jarvis con memoria en Telegram (8 clases) | news.ARCKHÉ.pro",
+        "titulo": "Del chat al agente, nivel 2 — tu Jarvis con memoria en Telegram (8 clases) | news.ARCKHÉ AI",
         "descricao": "Curso de 8 clases para crear tu Jarvis con memoria en Telegram.",
         "h1": [
           "Del chat al agente, nivel 2 — tu Jarvis con memoria en Telegram (8 clases)"
         ],
         "lang": "es",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-2/"
+          "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-2/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-2/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-2/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-2/"
+            "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-2/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-2/"
+            "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-2/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-2/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-2/"
           ]
         ],
         "robots_meta": "",
@@ -1290,36 +1290,36 @@
         "palavras": 599,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-1/": {
+      "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-1/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-1/",
+        "final": "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-1/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Do chat ao agente, degrau 1 — do zero no terminal à VPS (8 aulas) | news.ARCKHÉ.pro",
+        "titulo": "Do chat ao agente, degrau 1 — do zero no terminal à VPS (8 aulas) | news.ARCKHÉ AI",
         "descricao": "Curso de 8 aulas para aprender a usar o terminal do zero e chegar à VPS.",
         "h1": [
           "Do chat ao agente, degrau 1 — do zero no terminal à VPS (8 aulas)"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-1/"
+          "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-1/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-1/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-1/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-1/"
+            "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-1/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-1/"
+            "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-1/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-1/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-1/"
           ]
         ],
         "robots_meta": "",
@@ -1333,36 +1333,36 @@
         "palavras": 565,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-1/": {
+      "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-1/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-1/",
+        "final": "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-1/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "From chat to agent, step 1 — from terminal basics to the VPS (8 lessons) | news.ARCKHÉ.pro",
+        "titulo": "From chat to agent, step 1 — from terminal basics to the VPS (8 lessons) | news.ARCKHÉ AI",
         "descricao": "An 8-lesson course on learning to use the terminal from scratch and reaching the VPS.",
         "h1": [
           "From chat to agent, step 1 — from terminal basics to the VPS (8 lessons)"
         ],
         "lang": "en",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-1/"
+          "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-1/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-1/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-1/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-1/"
+            "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-1/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-1/"
+            "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-1/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-1/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-1/"
           ]
         ],
         "robots_meta": "",
@@ -1376,36 +1376,36 @@
         "palavras": 597,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-1/": {
+      "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-1/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-1/",
+        "final": "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-1/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Del chat al agente, nivel 1 — del terminal desde cero hasta la VPS (8 clases) | news.ARCKHÉ.pro",
+        "titulo": "Del chat al agente, nivel 1 — del terminal desde cero hasta la VPS (8 clases) | news.ARCKHÉ AI",
         "descricao": "Curso de 8 clases para aprender a usar el terminal desde cero y llegar a la VPS.",
         "h1": [
           "Del chat al agente, nivel 1 — del terminal desde cero hasta la VPS (8 clases)"
         ],
         "lang": "es",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-1/"
+          "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-1/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-1/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-1/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-1/"
+            "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-1/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-1/"
+            "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-1/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-1/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-1/"
           ]
         ],
         "robots_meta": "",
@@ -1419,36 +1419,36 @@
         "palavras": 590,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente/": {
+      "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente/",
+        "final": "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Do chat ao agente — terminal, Jarvis, filas e redes automáticas (6 aulas) | news.ARCKHÉ.pro",
+        "titulo": "Do chat ao agente — terminal, Jarvis, filas e redes automáticas (6 aulas) | news.ARCKHÉ AI",
         "descricao": "Curso de 6 aulas que reúne conteúdos sobre terminal, Jarvis, filas de tarefas e redes automáticas.",
         "h1": [
           "Do chat ao agente — terminal, Jarvis, filas e redes automáticas (6 aulas)"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente/"
+          "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente/"
+            "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente/"
+            "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente/"
           ]
         ],
         "robots_meta": "",
@@ -1462,36 +1462,36 @@
         "palavras": 576,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente/": {
+      "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente/",
+        "final": "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "From chat to agent — terminal, Jarvis, queues and automated social searches (6 lessons) | news.ARCKHÉ.pro",
+        "titulo": "From chat to agent — terminal, Jarvis, queues and automated social searches (6 lessons) | news.ARCKHÉ AI",
         "descricao": "A 6-lesson course covering the terminal, Jarvis, task queues and automated social searches.",
         "h1": [
           "From chat to agent — terminal, Jarvis, queues and automated social searches (6 lessons)"
         ],
         "lang": "en",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente/"
+          "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente/"
+            "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente/"
+            "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente/"
           ]
         ],
         "robots_meta": "",
@@ -1505,36 +1505,36 @@
         "palavras": 597,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente/": {
+      "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente/",
+        "final": "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Del chat al agente — terminal, Jarvis, colas y redes automáticas (6 clases) | news.ARCKHÉ.pro",
+        "titulo": "Del chat al agente — terminal, Jarvis, colas y redes automáticas (6 clases) | news.ARCKHÉ AI",
         "descricao": "Curso de 6 clases que reúne contenidos sobre el terminal, Jarvis, colas de tareas y redes automáticas.",
         "h1": [
           "Del chat al agente — terminal, Jarvis, colas y redes automáticas (6 clases)"
         ],
         "lang": "es",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente/"
+          "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente/"
+            "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente/"
+            "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente/"
+            "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente/"
           ]
         ],
         "robots_meta": "",
@@ -1548,36 +1548,36 @@
         "palavras": 596,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/noticias/robotica-do-zero-ao-expert/": {
+      "https://news.ARCKHÉ AI/noticias/robotica-do-zero-ao-expert/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/noticias/robotica-do-zero-ao-expert/",
+        "final": "https://news.ARCKHÉ AI/noticias/robotica-do-zero-ao-expert/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Robótica do Zero ao Expert: do ESP32 ao braço que aprende | news.ARCKHÉ.pro",
+        "titulo": "Robótica do Zero ao Expert: do ESP32 ao braço que aprende | news.ARCKHÉ AI",
         "descricao": "Curso refeito em 2026 com 31 módulos, que vai do ESP32 à criaçêo de um braço robótico que aprende.",
         "h1": [
           "Robótica do Zero ao Expert: do ESP32 ao braço que aprende"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/noticias/robotica-do-zero-ao-expert/"
+          "https://news.ARCKHÉ AI/noticias/robotica-do-zero-ao-expert/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/robotica-do-zero-ao-expert/"
+            "https://news.ARCKHÉ AI/noticias/robotica-do-zero-ao-expert/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/robotica-do-zero-ao-expert/"
+            "https://news.ARCKHÉ AI/en/noticias/robotica-do-zero-ao-expert/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/robotica-do-zero-ao-expert/"
+            "https://news.ARCKHÉ AI/es/noticias/robotica-do-zero-ao-expert/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/robotica-do-zero-ao-expert/"
+            "https://news.ARCKHÉ AI/noticias/robotica-do-zero-ao-expert/"
           ]
         ],
         "robots_meta": "",
@@ -1591,36 +1591,36 @@
         "palavras": 575,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/en/noticias/robotica-do-zero-ao-expert/": {
+      "https://news.ARCKHÉ AI/en/noticias/robotica-do-zero-ao-expert/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/en/noticias/robotica-do-zero-ao-expert/",
+        "final": "https://news.ARCKHÉ AI/en/noticias/robotica-do-zero-ao-expert/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Robótica do Zero ao Expert: from ESP32 to a learning robotic arm | news.ARCKHÉ.pro",
+        "titulo": "Robótica do Zero ao Expert: from ESP32 to a learning robotic arm | news.ARCKHÉ AI",
         "descricao": "A course revamped in 2026 with 31 modules, covering the path from ESP32 to building a robotic arm that learns.",
         "h1": [
           "Robótica do Zero ao Expert: from ESP32 to a learning robotic arm"
         ],
         "lang": "en",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/en/noticias/robotica-do-zero-ao-expert/"
+          "https://news.ARCKHÉ AI/en/noticias/robotica-do-zero-ao-expert/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/robotica-do-zero-ao-expert/"
+            "https://news.ARCKHÉ AI/noticias/robotica-do-zero-ao-expert/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/robotica-do-zero-ao-expert/"
+            "https://news.ARCKHÉ AI/en/noticias/robotica-do-zero-ao-expert/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/robotica-do-zero-ao-expert/"
+            "https://news.ARCKHÉ AI/es/noticias/robotica-do-zero-ao-expert/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/robotica-do-zero-ao-expert/"
+            "https://news.ARCKHÉ AI/noticias/robotica-do-zero-ao-expert/"
           ]
         ],
         "robots_meta": "",
@@ -1634,36 +1634,36 @@
         "palavras": 587,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/es/noticias/robotica-do-zero-ao-expert/": {
+      "https://news.ARCKHÉ AI/es/noticias/robotica-do-zero-ao-expert/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/es/noticias/robotica-do-zero-ao-expert/",
+        "final": "https://news.ARCKHÉ AI/es/noticias/robotica-do-zero-ao-expert/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "Robótica do Zero ao Expert: del ESP32 al brazo que aprende | news.ARCKHÉ.pro",
+        "titulo": "Robótica do Zero ao Expert: del ESP32 al brazo que aprende | news.ARCKHÉ AI",
         "descricao": "Curso renovado en 2026 con 31 módulos, que va desde el ESP32 hasta la creación de un brazo robótico que aprende.",
         "h1": [
           "Robótica do Zero ao Expert: del ESP32 al brazo que aprende"
         ],
         "lang": "es",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/es/noticias/robotica-do-zero-ao-expert/"
+          "https://news.ARCKHÉ AI/es/noticias/robotica-do-zero-ao-expert/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/robotica-do-zero-ao-expert/"
+            "https://news.ARCKHÉ AI/noticias/robotica-do-zero-ao-expert/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/robotica-do-zero-ao-expert/"
+            "https://news.ARCKHÉ AI/en/noticias/robotica-do-zero-ao-expert/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/robotica-do-zero-ao-expert/"
+            "https://news.ARCKHÉ AI/es/noticias/robotica-do-zero-ao-expert/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/robotica-do-zero-ao-expert/"
+            "https://news.ARCKHÉ AI/noticias/robotica-do-zero-ao-expert/"
           ]
         ],
         "robots_meta": "",
@@ -1677,36 +1677,36 @@
         "palavras": 592,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/noticias/git-jardineiro/": {
+      "https://news.ARCKHÉ AI/noticias/git-jardineiro/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/noticias/git-jardineiro/",
+        "final": "https://news.ARCKHÉ AI/noticias/git-jardineiro/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "git-jardineiro: aprenda Git com a imagem de um jardim | news.ARCKHÉ.pro",
+        "titulo": "git-jardineiro: aprenda Git com a imagem de um jardim | news.ARCKHÉ AI",
         "descricao": "Projeto explica clone, commit, branch, merge e push usando a comparaçêo com um jardim.",
         "h1": [
           "git-jardineiro: aprenda Git com a imagem de um jardim"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/noticias/git-jardineiro/"
+          "https://news.ARCKHÉ AI/noticias/git-jardineiro/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/git-jardineiro/"
+            "https://news.ARCKHÉ AI/noticias/git-jardineiro/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/git-jardineiro/"
+            "https://news.ARCKHÉ AI/en/noticias/git-jardineiro/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/git-jardineiro/"
+            "https://news.ARCKHÉ AI/es/noticias/git-jardineiro/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/git-jardineiro/"
+            "https://news.ARCKHÉ AI/noticias/git-jardineiro/"
           ]
         ],
         "robots_meta": "",
@@ -1720,36 +1720,36 @@
         "palavras": 569,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/en/noticias/git-jardineiro/": {
+      "https://news.ARCKHÉ AI/en/noticias/git-jardineiro/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/en/noticias/git-jardineiro/",
+        "final": "https://news.ARCKHÉ AI/en/noticias/git-jardineiro/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "git-jardineiro: learn Git through the image of a garden | news.ARCKHÉ.pro",
+        "titulo": "git-jardineiro: learn Git through the image of a garden | news.ARCKHÉ AI",
         "descricao": "The project explains clone, commit, branch, merge, and push using a garden analogy.",
         "h1": [
           "git-jardineiro: learn Git through the image of a garden"
         ],
         "lang": "en",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/en/noticias/git-jardineiro/"
+          "https://news.ARCKHÉ AI/en/noticias/git-jardineiro/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/git-jardineiro/"
+            "https://news.ARCKHÉ AI/noticias/git-jardineiro/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/git-jardineiro/"
+            "https://news.ARCKHÉ AI/en/noticias/git-jardineiro/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/git-jardineiro/"
+            "https://news.ARCKHÉ AI/es/noticias/git-jardineiro/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/git-jardineiro/"
+            "https://news.ARCKHÉ AI/noticias/git-jardineiro/"
           ]
         ],
         "robots_meta": "",
@@ -1763,36 +1763,36 @@
         "palavras": 597,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/es/noticias/git-jardineiro/": {
+      "https://news.ARCKHÉ AI/es/noticias/git-jardineiro/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/es/noticias/git-jardineiro/",
+        "final": "https://news.ARCKHÉ AI/es/noticias/git-jardineiro/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "git-jardineiro: aprende Git con la imagen de un jardín | news.ARCKHÉ.pro",
+        "titulo": "git-jardineiro: aprende Git con la imagen de un jardín | news.ARCKHÉ AI",
         "descricao": "El proyecto explica clone, commit, branch, merge y push mediante la comparación con un jardín.",
         "h1": [
           "git-jardineiro: aprende Git con la imagen de un jardín"
         ],
         "lang": "es",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/es/noticias/git-jardineiro/"
+          "https://news.ARCKHÉ AI/es/noticias/git-jardineiro/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/git-jardineiro/"
+            "https://news.ARCKHÉ AI/noticias/git-jardineiro/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/git-jardineiro/"
+            "https://news.ARCKHÉ AI/en/noticias/git-jardineiro/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/git-jardineiro/"
+            "https://news.ARCKHÉ AI/es/noticias/git-jardineiro/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/git-jardineiro/"
+            "https://news.ARCKHÉ AI/noticias/git-jardineiro/"
           ]
         ],
         "robots_meta": "",
@@ -1806,36 +1806,36 @@
         "palavras": 600,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/noticias/longcat-video/": {
+      "https://news.ARCKHÉ AI/noticias/longcat-video/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/noticias/longcat-video/",
+        "final": "https://news.ARCKHÉ AI/noticias/longcat-video/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "LongCat-Video cria vídeos de minutos e avatares falantes com IA aberta | news.ARCKHÉ.pro",
+        "titulo": "LongCat-Video cria vídeos de minutos e avatares falantes com IA aberta | news.ARCKHÉ AI",
         "descricao": "Projeto da Meituan com IA aberta para criar vídeos de vários minutos e avatares falantes, sob licença MIT.",
         "h1": [
           "LongCat-Video cria vídeos de minutos e avatares falantes com IA aberta"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/noticias/longcat-video/"
+          "https://news.ARCKHÉ AI/noticias/longcat-video/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/longcat-video/"
+            "https://news.ARCKHÉ AI/noticias/longcat-video/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/longcat-video/"
+            "https://news.ARCKHÉ AI/en/noticias/longcat-video/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/longcat-video/"
+            "https://news.ARCKHÉ AI/es/noticias/longcat-video/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/longcat-video/"
+            "https://news.ARCKHÉ AI/noticias/longcat-video/"
           ]
         ],
         "robots_meta": "",
@@ -1849,36 +1849,36 @@
         "palavras": 622,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/en/noticias/longcat-video/": {
+      "https://news.ARCKHÉ AI/en/noticias/longcat-video/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/en/noticias/longcat-video/",
+        "final": "https://news.ARCKHÉ AI/en/noticias/longcat-video/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "LongCat-Video creates multi-minute videos and talking avatars with open AI | news.ARCKHÉ.pro",
+        "titulo": "LongCat-Video creates multi-minute videos and talking avatars with open AI | news.ARCKHÉ AI",
         "descricao": "Meituan project using open AI to create videos several minutes long and talking avatars under the MIT license.",
         "h1": [
           "LongCat-Video creates multi-minute videos and talking avatars with open AI"
         ],
         "lang": "en",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/en/noticias/longcat-video/"
+          "https://news.ARCKHÉ AI/en/noticias/longcat-video/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/longcat-video/"
+            "https://news.ARCKHÉ AI/noticias/longcat-video/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/longcat-video/"
+            "https://news.ARCKHÉ AI/en/noticias/longcat-video/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/longcat-video/"
+            "https://news.ARCKHÉ AI/es/noticias/longcat-video/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/longcat-video/"
+            "https://news.ARCKHÉ AI/noticias/longcat-video/"
           ]
         ],
         "robots_meta": "",
@@ -1892,36 +1892,36 @@
         "palavras": 644,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/es/noticias/longcat-video/": {
+      "https://news.ARCKHÉ AI/es/noticias/longcat-video/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/es/noticias/longcat-video/",
+        "final": "https://news.ARCKHÉ AI/es/noticias/longcat-video/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "LongCat-Video crea vídeos de varios minutos y avatares parlantes con IA abierta | news.ARCKHÉ.pro",
+        "titulo": "LongCat-Video crea vídeos de varios minutos y avatares parlantes con IA abierta | news.ARCKHÉ AI",
         "descricao": "Proyecto de Meituan con IA abierta para crear vídeos de varios minutos y avatares parlantes, bajo licencia MIT.",
         "h1": [
           "LongCat-Video crea vídeos de varios minutos y avatares parlantes con IA abierta"
         ],
         "lang": "es",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/es/noticias/longcat-video/"
+          "https://news.ARCKHÉ AI/es/noticias/longcat-video/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/longcat-video/"
+            "https://news.ARCKHÉ AI/noticias/longcat-video/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/longcat-video/"
+            "https://news.ARCKHÉ AI/en/noticias/longcat-video/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/longcat-video/"
+            "https://news.ARCKHÉ AI/es/noticias/longcat-video/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/longcat-video/"
+            "https://news.ARCKHÉ AI/noticias/longcat-video/"
           ]
         ],
         "robots_meta": "",
@@ -1935,36 +1935,36 @@
         "palavras": 639,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/noticias/ftd/": {
+      "https://news.ARCKHÉ AI/noticias/ftd/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/noticias/ftd/",
+        "final": "https://news.ARCKHÉ AI/noticias/ftd/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "FTD — Formaçêo em Transformaçêo Digital: 3 níveis e 27 módulos | news.ARCKHÉ.pro",
+        "titulo": "FTD — Formaçêo em Transformaçêo Digital: 3 níveis e 27 módulos | news.ARCKHÉ AI",
         "descricao": "Curso reformulado em três níveis e 27 módulos, com exemplos para apoiar a Formaçêo em Transformaçêo Digital.",
         "h1": [
           "FTD — Formaçêo em Transformaçêo Digital: 3 níveis e 27 módulos"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/noticias/ftd/"
+          "https://news.ARCKHÉ AI/noticias/ftd/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/ftd/"
+            "https://news.ARCKHÉ AI/noticias/ftd/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/ftd/"
+            "https://news.ARCKHÉ AI/en/noticias/ftd/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/ftd/"
+            "https://news.ARCKHÉ AI/es/noticias/ftd/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/ftd/"
+            "https://news.ARCKHÉ AI/noticias/ftd/"
           ]
         ],
         "robots_meta": "",
@@ -1978,36 +1978,36 @@
         "palavras": 570,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/en/noticias/ftd/": {
+      "https://news.ARCKHÉ AI/en/noticias/ftd/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/en/noticias/ftd/",
+        "final": "https://news.ARCKHÉ AI/en/noticias/ftd/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "FTD — Formaçêo em Transformaçêo Digital: 3 levels and 27 modules | news.ARCKHÉ.pro",
+        "titulo": "FTD — Formaçêo em Transformaçêo Digital: 3 levels and 27 modules | news.ARCKHÉ AI",
         "descricao": "Redesigned course with three levels and 27 modules, with examples to support Formaçêo em Transformaçêo Digital.",
         "h1": [
           "FTD — Formaçêo em Transformaçêo Digital: 3 levels and 27 modules"
         ],
         "lang": "en",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/en/noticias/ftd/"
+          "https://news.ARCKHÉ AI/en/noticias/ftd/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/ftd/"
+            "https://news.ARCKHÉ AI/noticias/ftd/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/ftd/"
+            "https://news.ARCKHÉ AI/en/noticias/ftd/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/ftd/"
+            "https://news.ARCKHÉ AI/es/noticias/ftd/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/ftd/"
+            "https://news.ARCKHÉ AI/noticias/ftd/"
           ]
         ],
         "robots_meta": "",
@@ -2021,36 +2021,36 @@
         "palavras": 594,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/es/noticias/ftd/": {
+      "https://news.ARCKHÉ AI/es/noticias/ftd/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/es/noticias/ftd/",
+        "final": "https://news.ARCKHÉ AI/es/noticias/ftd/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "FTD — Formaçêo em Transformaçêo Digital: 3 niveles y 27 módulos | news.ARCKHÉ.pro",
+        "titulo": "FTD — Formaçêo em Transformaçêo Digital: 3 niveles y 27 módulos | news.ARCKHÉ AI",
         "descricao": "Curso renovado en tres niveles y 27 módulos, con ejemplos para apoyar la Formación em Transformaçêo Digital.",
         "h1": [
           "FTD — Formaçêo em Transformaçêo Digital: 3 niveles y 27 módulos"
         ],
         "lang": "es",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/es/noticias/ftd/"
+          "https://news.ARCKHÉ AI/es/noticias/ftd/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/ftd/"
+            "https://news.ARCKHÉ AI/noticias/ftd/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/ftd/"
+            "https://news.ARCKHÉ AI/en/noticias/ftd/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/ftd/"
+            "https://news.ARCKHÉ AI/es/noticias/ftd/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/ftd/"
+            "https://news.ARCKHÉ AI/noticias/ftd/"
           ]
         ],
         "robots_meta": "",
@@ -2064,36 +2064,36 @@
         "palavras": 591,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/noticias/voicestudio/": {
+      "https://news.ARCKHÉ AI/noticias/voicestudio/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/noticias/voicestudio/",
+        "final": "https://news.ARCKHÉ AI/noticias/voicestudio/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "VoiceStudio: clone de voz, dublagem e transcriçêo no próprio computador | news.ARCKHÉ.pro",
+        "titulo": "VoiceStudio: clone de voz, dublagem e transcriçêo no próprio computador | news.ARCKHÉ AI",
         "descricao": "O VoiceStudio oferece clonagem de voz, dublagem e transcriçêo local como alternativa ao ElevenLabs.",
         "h1": [
           "VoiceStudio: clone de voz, dublagem e transcriçêo no próprio computador"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/noticias/voicestudio/"
+          "https://news.ARCKHÉ AI/noticias/voicestudio/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/voicestudio/"
+            "https://news.ARCKHÉ AI/noticias/voicestudio/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/voicestudio/"
+            "https://news.ARCKHÉ AI/en/noticias/voicestudio/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/voicestudio/"
+            "https://news.ARCKHÉ AI/es/noticias/voicestudio/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/voicestudio/"
+            "https://news.ARCKHÉ AI/noticias/voicestudio/"
           ]
         ],
         "robots_meta": "",
@@ -2107,36 +2107,36 @@
         "palavras": 580,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/en/noticias/voicestudio/": {
+      "https://news.ARCKHÉ AI/en/noticias/voicestudio/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/en/noticias/voicestudio/",
+        "final": "https://news.ARCKHÉ AI/en/noticias/voicestudio/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "VoiceStudio: voice cloning, dubbing, and transcription on your own computer | news.ARCKHÉ.pro",
+        "titulo": "VoiceStudio: voice cloning, dubbing, and transcription on your own computer | news.ARCKHÉ AI",
         "descricao": "VoiceStudio provides local voice cloning, dubbing, and transcription as an alternative to ElevenLabs.",
         "h1": [
           "VoiceStudio: voice cloning, dubbing, and transcription on your own computer"
         ],
         "lang": "en",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/en/noticias/voicestudio/"
+          "https://news.ARCKHÉ AI/en/noticias/voicestudio/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/voicestudio/"
+            "https://news.ARCKHÉ AI/noticias/voicestudio/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/voicestudio/"
+            "https://news.ARCKHÉ AI/en/noticias/voicestudio/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/voicestudio/"
+            "https://news.ARCKHÉ AI/es/noticias/voicestudio/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/voicestudio/"
+            "https://news.ARCKHÉ AI/noticias/voicestudio/"
           ]
         ],
         "robots_meta": "",
@@ -2150,36 +2150,36 @@
         "palavras": 596,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/es/noticias/voicestudio/": {
+      "https://news.ARCKHÉ AI/es/noticias/voicestudio/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/es/noticias/voicestudio/",
+        "final": "https://news.ARCKHÉ AI/es/noticias/voicestudio/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "VoiceStudio: clonación de voz, doblaje y transcripción en tu propio equipo | news.ARCKHÉ.pro",
+        "titulo": "VoiceStudio: clonación de voz, doblaje y transcripción en tu propio equipo | news.ARCKHÉ AI",
         "descricao": "VoiceStudio ofrece clonación de voz, doblaje y transcripción local como alternativa a ElevenLabs.",
         "h1": [
           "VoiceStudio: clonación de voz, doblaje y transcripción en tu propio equipo"
         ],
         "lang": "es",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/es/noticias/voicestudio/"
+          "https://news.ARCKHÉ AI/es/noticias/voicestudio/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/voicestudio/"
+            "https://news.ARCKHÉ AI/noticias/voicestudio/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/voicestudio/"
+            "https://news.ARCKHÉ AI/en/noticias/voicestudio/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/voicestudio/"
+            "https://news.ARCKHÉ AI/es/noticias/voicestudio/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/voicestudio/"
+            "https://news.ARCKHÉ AI/noticias/voicestudio/"
           ]
         ],
         "robots_meta": "",
@@ -2193,36 +2193,36 @@
         "palavras": 593,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/noticias/sala-multiplayer/": {
+      "https://news.ARCKHÉ AI/noticias/sala-multiplayer/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/noticias/sala-multiplayer/",
+        "final": "https://news.ARCKHÉ AI/noticias/sala-multiplayer/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "sala-multiplayer: pessoas, Claude, Codex e Telegram na mesma conversa | news.ARCKHÉ.pro",
+        "titulo": "sala-multiplayer: pessoas, Claude, Codex e Telegram na mesma conversa | news.ARCKHÉ AI",
         "descricao": "Projeto reúne pessoas, Claude, Codex e Telegram em uma conversa com painel ao vivo.",
         "h1": [
           "sala-multiplayer: pessoas, Claude, Codex e Telegram na mesma conversa"
         ],
         "lang": "pt-BR",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/noticias/sala-multiplayer/"
+          "https://news.ARCKHÉ AI/noticias/sala-multiplayer/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/sala-multiplayer/"
+            "https://news.ARCKHÉ AI/noticias/sala-multiplayer/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/sala-multiplayer/"
+            "https://news.ARCKHÉ AI/en/noticias/sala-multiplayer/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/sala-multiplayer/"
+            "https://news.ARCKHÉ AI/es/noticias/sala-multiplayer/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/sala-multiplayer/"
+            "https://news.ARCKHÉ AI/noticias/sala-multiplayer/"
           ]
         ],
         "robots_meta": "",
@@ -2236,36 +2236,36 @@
         "palavras": 555,
         "links_internos": 8
       },
-      "https://news.ARCKHÉ.pro/en/noticias/sala-multiplayer/": {
+      "https://news.ARCKHÉ AI/en/noticias/sala-multiplayer/": {
         "status": 200,
-        "final": "https://news.ARCKHÉ.pro/en/noticias/sala-multiplayer/",
+        "final": "https://news.ARCKHÉ AI/en/noticias/sala-multiplayer/",
         "tipo": "text/html",
         "x_robots": "",
-        "titulo": "sala-multiplayer: people, Claude, Codex, and Telegram in one conversation | news.ARCKHÉ.pro",
+        "titulo": "sala-multiplayer: people, Claude, Codex, and Telegram in one conversation | news.ARCKHÉ AI",
         "descricao": "The project brings people, Claude, Codex, and Telegram together in a conversation with a live dashboard.",
         "h1": [
           "sala-multiplayer: people, Claude, Codex, and Telegram in one conversation"
         ],
         "lang": "en",
         "canonicos": [
-          "https://news.ARCKHÉ.pro/en/noticias/sala-multiplayer/"
+          "https://news.ARCKHÉ AI/en/noticias/sala-multiplayer/"
         ],
         "hreflang": [
           [
             "pt-br",
-            "https://news.ARCKHÉ.pro/noticias/sala-multiplayer/"
+            "https://news.ARCKHÉ AI/noticias/sala-multiplayer/"
           ],
           [
             "en",
-            "https://news.ARCKHÉ.pro/en/noticias/sala-multiplayer/"
+            "https://news.ARCKHÉ AI/en/noticias/sala-multiplayer/"
           ],
           [
             "es",
-            "https://news.ARCKHÉ.pro/es/noticias/sala-multiplayer/"
+            "https://news.ARCKHÉ AI/es/noticias/sala-multiplayer/"
           ],
           [
             "x-default",
-            "https://news.ARCKHÉ.pro/noticias/sala-multiplayer/"
+            "https://news.ARCKHÉ AI/noticias/sala-multiplayer/"
           ]
         ],
         "robots_meta": "",
@@ -2319,58 +2319,58 @@
       "titulo": "Título muito curto ou longo (fora de 15–65 caracteres)",
       "detalhe": "Faixa prática herdada do webmcp-readiness, nêo regra do Google (o Google corta pela largura). Fonte: https://developers.google.com/search/docs/appearance/title-link",
       "como_corrigir": "Deixe o assunto principal nas primeiras palavras.",
-      "url": "https://news.ARCKHÉ.pro/ (80); https://news.ARCKHÉ.pro/en/ (85); https://news.ARCKHÉ.pro/es/ (85); https://news.ARCKHÉ.pro/noticias/video-viral-9x16/ (99); https://news.ARCKHÉ.pro/en/noticias/video-viral-9x16/ (103) (+45)",
+      "url": "https://news.ARCKHÉ AI/ (80); https://news.ARCKHÉ AI/en/ (85); https://news.ARCKHÉ AI/es/ (85); https://news.ARCKHÉ AI/noticias/video-viral-9x16/ (99); https://news.ARCKHÉ AI/en/noticias/video-viral-9x16/ (103) (+45)",
       "urls": [
-        "https://news.ARCKHÉ.pro/ (80)",
-        "https://news.ARCKHÉ.pro/en/ (85)",
-        "https://news.ARCKHÉ.pro/es/ (85)",
-        "https://news.ARCKHÉ.pro/noticias/video-viral-9x16/ (99)",
-        "https://news.ARCKHÉ.pro/en/noticias/video-viral-9x16/ (103)",
-        "https://news.ARCKHÉ.pro/es/noticias/video-viral-9x16/ (104)",
-        "https://news.ARCKHÉ.pro/noticias/r7ex/ (73)",
-        "https://news.ARCKHÉ.pro/en/noticias/r7ex/ (69)",
-        "https://news.ARCKHÉ.pro/es/noticias/r7ex/ (74)",
-        "https://news.ARCKHÉ.pro/noticias/motor-videos-narrativos/ (83)",
-        "https://news.ARCKHÉ.pro/en/noticias/motor-videos-narrativos/ (85)",
-        "https://news.ARCKHÉ.pro/es/noticias/motor-videos-narrativos/ (91)",
-        "https://news.ARCKHÉ.pro/noticias/mostratec-2/ (75)",
-        "https://news.ARCKHÉ.pro/en/noticias/mostratec-2/ (70)",
-        "https://news.ARCKHÉ.pro/es/noticias/mostratec-2/ (76)",
-        "https://news.ARCKHÉ.pro/noticias/kit-15-comandos/ (79)",
-        "https://news.ARCKHÉ.pro/en/noticias/kit-15-comandos/ (89)",
-        "https://news.ARCKHÉ.pro/es/noticias/kit-15-comandos/ (88)",
-        "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-4/ (93)",
-        "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-4/ (106)",
-        "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-4/ (99)",
-        "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-3/ (95)",
-        "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-3/ (97)",
-        "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-3/ (97)",
-        "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-2/ (91)",
-        "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-2/ (93)",
-        "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-2/ (91)",
-        "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente-degrau-1/ (82)",
-        "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente-degrau-1/ (89)",
-        "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente-degrau-1/ (94)",
-        "https://news.ARCKHÉ.pro/noticias/do-chat-ao-agente/ (90)",
-        "https://news.ARCKHÉ.pro/en/noticias/do-chat-ao-agente/ (104)",
-        "https://news.ARCKHÉ.pro/es/noticias/do-chat-ao-agente/ (92)",
-        "https://news.ARCKHÉ.pro/noticias/robotica-do-zero-ao-expert/ (74)",
-        "https://news.ARCKHÉ.pro/en/noticias/robotica-do-zero-ao-expert/ (81)",
-        "https://news.ARCKHÉ.pro/es/noticias/robotica-do-zero-ao-expert/ (75)",
-        "https://news.ARCKHÉ.pro/noticias/git-jardineiro/ (70)",
-        "https://news.ARCKHÉ.pro/en/noticias/git-jardineiro/ (72)",
-        "https://news.ARCKHÉ.pro/es/noticias/git-jardineiro/ (71)",
-        "https://news.ARCKHÉ.pro/noticias/longcat-video/ (87)",
-        "https://news.ARCKHÉ.pro/en/noticias/longcat-video/ (91)",
-        "https://news.ARCKHÉ.pro/es/noticias/longcat-video/ (96)",
-        "https://news.ARCKHÉ.pro/noticias/ftd/ (79)",
-        "https://news.ARCKHÉ.pro/en/noticias/ftd/ (81)",
-        "https://news.ARCKHÉ.pro/es/noticias/ftd/ (80)",
-        "https://news.ARCKHÉ.pro/noticias/voicestudio/ (88)",
-        "https://news.ARCKHÉ.pro/en/noticias/voicestudio/ (92)",
-        "https://news.ARCKHÉ.pro/es/noticias/voicestudio/ (91)",
-        "https://news.ARCKHÉ.pro/noticias/sala-multiplayer/ (86)",
-        "https://news.ARCKHÉ.pro/en/noticias/sala-multiplayer/ (90)"
+        "https://news.ARCKHÉ AI/ (80)",
+        "https://news.ARCKHÉ AI/en/ (85)",
+        "https://news.ARCKHÉ AI/es/ (85)",
+        "https://news.ARCKHÉ AI/noticias/video-viral-9x16/ (99)",
+        "https://news.ARCKHÉ AI/en/noticias/video-viral-9x16/ (103)",
+        "https://news.ARCKHÉ AI/es/noticias/video-viral-9x16/ (104)",
+        "https://news.ARCKHÉ AI/noticias/r7ex/ (73)",
+        "https://news.ARCKHÉ AI/en/noticias/r7ex/ (69)",
+        "https://news.ARCKHÉ AI/es/noticias/r7ex/ (74)",
+        "https://news.ARCKHÉ AI/noticias/motor-videos-narrativos/ (83)",
+        "https://news.ARCKHÉ AI/en/noticias/motor-videos-narrativos/ (85)",
+        "https://news.ARCKHÉ AI/es/noticias/motor-videos-narrativos/ (91)",
+        "https://news.ARCKHÉ AI/noticias/mostratec-2/ (75)",
+        "https://news.ARCKHÉ AI/en/noticias/mostratec-2/ (70)",
+        "https://news.ARCKHÉ AI/es/noticias/mostratec-2/ (76)",
+        "https://news.ARCKHÉ AI/noticias/kit-15-comandos/ (79)",
+        "https://news.ARCKHÉ AI/en/noticias/kit-15-comandos/ (89)",
+        "https://news.ARCKHÉ AI/es/noticias/kit-15-comandos/ (88)",
+        "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-4/ (93)",
+        "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-4/ (106)",
+        "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-4/ (99)",
+        "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-3/ (95)",
+        "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-3/ (97)",
+        "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-3/ (97)",
+        "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-2/ (91)",
+        "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-2/ (93)",
+        "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-2/ (91)",
+        "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente-degrau-1/ (82)",
+        "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente-degrau-1/ (89)",
+        "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente-degrau-1/ (94)",
+        "https://news.ARCKHÉ AI/noticias/do-chat-ao-agente/ (90)",
+        "https://news.ARCKHÉ AI/en/noticias/do-chat-ao-agente/ (104)",
+        "https://news.ARCKHÉ AI/es/noticias/do-chat-ao-agente/ (92)",
+        "https://news.ARCKHÉ AI/noticias/robotica-do-zero-ao-expert/ (74)",
+        "https://news.ARCKHÉ AI/en/noticias/robotica-do-zero-ao-expert/ (81)",
+        "https://news.ARCKHÉ AI/es/noticias/robotica-do-zero-ao-expert/ (75)",
+        "https://news.ARCKHÉ AI/noticias/git-jardineiro/ (70)",
+        "https://news.ARCKHÉ AI/en/noticias/git-jardineiro/ (72)",
+        "https://news.ARCKHÉ AI/es/noticias/git-jardineiro/ (71)",
+        "https://news.ARCKHÉ AI/noticias/longcat-video/ (87)",
+        "https://news.ARCKHÉ AI/en/noticias/longcat-video/ (91)",
+        "https://news.ARCKHÉ AI/es/noticias/longcat-video/ (96)",
+        "https://news.ARCKHÉ AI/noticias/ftd/ (79)",
+        "https://news.ARCKHÉ AI/en/noticias/ftd/ (81)",
+        "https://news.ARCKHÉ AI/es/noticias/ftd/ (80)",
+        "https://news.ARCKHÉ AI/noticias/voicestudio/ (88)",
+        "https://news.ARCKHÉ AI/en/noticias/voicestudio/ (92)",
+        "https://news.ARCKHÉ AI/es/noticias/voicestudio/ (91)",
+        "https://news.ARCKHÉ AI/noticias/sala-multiplayer/ (86)",
+        "https://news.ARCKHÉ AI/en/noticias/sala-multiplayer/ (90)"
       ],
       "fonte": "https://developers.google.com/search/docs/appearance/title-link"
     },

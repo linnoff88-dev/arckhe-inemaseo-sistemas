@@ -16,7 +16,7 @@ Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arck
 
 The "open Semrush" for **your own site**: 5 command-line tools that run on your computer, with just Python 3.10+ (standard library), no paid API and no account on any service other than Search Console and Bing Webmaster, which are free. MIT license.
 
-Part of [ARCKHÉSEO](https://eventos.ARCKHÉ.pro/ARCKHÉseo/) and the basis of course 7 of the ARCKHÉSEO Training.
+Part of [ARCKHÉSEO](https://eventos.ARCKHÉ AI/ARCKHÉseo/) and the basis of course 7 of the ARCKHÉSEO Training.
 
 | tool | what it answers | where the data comes from |
 |---|---|---|

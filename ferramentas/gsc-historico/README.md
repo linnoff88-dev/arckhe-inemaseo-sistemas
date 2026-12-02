@@ -60,4 +60,4 @@ Toda semana, depois do `gsc_semanal.py`, rode o `importar` apontando para a past
 python3 -m unittest discover -s tests   # 10 testes, sem rede
 ```
 
-O exemplo em [`exemplos/gsc-historico/`](../../exemplos/gsc-historico/) usa os CSV reais de ARCKHÉ AI e ARCKHÉ.pro (16/09 a 11/10/2026), os mesmos números que já aparecem nos relatórios públicos do ARCKHÉSEO; uma consulta que parecia nome de pessoa foi retirada.
+O exemplo em [`exemplos/gsc-historico/`](../../exemplos/gsc-historico/) usa os CSV reais de ARCKHÉ AI e ARCKHÉ AI (16/09 a 11/10/2026), os mesmos números que já aparecem nos relatórios públicos do ARCKHÉSEO; uma consulta que parecia nome de pessoa foi retirada.

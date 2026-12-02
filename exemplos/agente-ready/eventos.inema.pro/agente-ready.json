@@ -8,8 +8,8 @@
     "webmcp": 29
   },
   "evidencias": {
-    "inicio": "https://eventos.ARCKHÉ.pro/",
-    "host": "eventos.ARCKHÉ.pro",
+    "inicio": "https://eventos.ARCKHÉ AI/",
+    "host": "eventos.ARCKHÉ AI",
     "robots_status": 200,
     "robots": {
       "Googlebot": true,
@@ -28,11 +28,11 @@
     "https": true,
     "sitemap_urls": 120,
     "paginas": [
-      "https://eventos.ARCKHÉ.pro/",
-      "https://eventos.ARCKHÉ.pro/agb2030/conversao/",
-      "https://eventos.ARCKHÉ.pro/es/arquitetura-de-intencao.html",
-      "https://eventos.ARCKHÉ.pro/es/",
-      "https://eventos.ARCKHÉ.pro/en/musicavideo.html"
+      "https://eventos.ARCKHÉ AI/",
+      "https://eventos.ARCKHÉ AI/agb2030/conversao/",
+      "https://eventos.ARCKHÉ AI/es/arquitetura-de-intencao.html",
+      "https://eventos.ARCKHÉ AI/es/",
+      "https://eventos.ARCKHÉ AI/en/musicavideo.html"
     ],
     "webmcp": {
       "document": false,

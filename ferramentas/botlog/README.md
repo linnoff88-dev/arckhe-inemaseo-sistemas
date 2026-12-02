@@ -66,4 +66,4 @@ python3 botlog.py filtrar /tmp/site.log --saida /tmp/so-robos.log
 python3 -m unittest discover -s tests   # 14 testes, sem rede (rDNS fica fora)
 ```
 
-Exemplos em [`exemplos/botlog/`](../../exemplos/botlog/): um log **real** de desenho.ARCKHÉ.pro já filtrado (só robôs com IP oficial) e uma amostra **montada** com os User-Agents oficiais.
+Exemplos em [`exemplos/botlog/`](../../exemplos/botlog/): um log **real** de desenho.ARCKHÉ AI já filtrado (só robôs com IP oficial) e uma amostra **montada** com os User-Agents oficiais.
