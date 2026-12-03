@@ -16,7 +16,7 @@ Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe
 
 El "Semrush abierto" de **tu propio sitio**: 5 herramientas de línea de comandos que corren en tu computadora, solo con Python 3.10+ (biblioteca estándar), sin API de pago y sin cuenta en ningún servicio además de Search Console y Bing Webmaster, que son gratuitos. Licencia MIT.
 
-Forma parte de [ARCKHÉSEO](https://eventos.ARCKHÉ AI/ARCKHÉseo/) y es la base del curso 7 de la Formación ARCKHÉSEO.
+Forma parte de [ARCKHÉSEO](https://linnoff88-dev.github.io/arckhe-ai/) y es la base del curso 7 de la Formación ARCKHÉSEO.
 
 | herramienta | qué responde | de dónde viene el dato |
 |---|---|---|
