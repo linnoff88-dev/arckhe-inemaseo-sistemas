@@ -1,7 +1,7 @@
 """relatorio.py — código comum de saída das ferramentas ARCKHÉseo-sistemas.
 
-Só biblioteca padrêo. Gera:
-- relatório HTML self-contained no padrêo ARCKHÉ dark (DESIGN.md: preto #0a0a14, amarelo #FACC15,
+Só biblioteca padrão. Gera:
+- relatório HTML self-contained no padrão ARCKHÉ dark (DESIGN.md: preto #0a0a14, amarelo #FACC15,
   títulos Sora, corpo Inter, 16px; prioridade sempre com rótulo, nunca só cor);
 - JSON e CSV para outra ferramenta ler.
 
@@ -12,7 +12,7 @@ Uso típico:
     html = R.pagina("Título", R.bloco("Resumo", "<p>…</p>") + R.tabela(["a","b"], [[1,2]]))
     R.salvar_texto("saida/relatorio.html", html)
 
-Funções aditivas: se outra ferramenta precisar de algo novo, acrescente, nêo altere assinatura.
+Funções aditivas: se outra ferramenta precisar de algo novo, acrescente, não altere assinatura.
 """
 from __future__ import annotations
 

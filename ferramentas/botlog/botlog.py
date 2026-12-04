@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""botlog — quem lê o seu site: robôs de IA e buscadores no log de acesso, por finalidade, com verificaçêo de IP.
+"""botlog — quem lê o seu site: robôs de IA e buscadores no log de acesso, por finalidade, com verificação de IP.
 
 Lê log nginx/Apache no formato "combined" (também .gz) ou JSON por linha do Cloudflare Logpush (HTTP requests).
 Classifica cada acesso pelo User-Agent oficial do robô e pela FINALIDADE:
@@ -65,14 +65,14 @@ ROBOS = [
          listas=['www.perplexity.com_perplexitybot.json'], fonte=F_PERPLEXITY),
     dict(nome='Googlebot', empresa='Google', finalidade='buscador', listas=['developers.google.com_googlebot.json'],
          rdns=['googlebot.com', 'google.com', 'googleusercontent.com'], fonte=F_GOOGLE),
-    # Sufixo search.msn.com: conhecido, mas a página do Bing só abre com JavaScript; nêo reconferido [a confirmar].
+    # Sufixo search.msn.com: conhecido, mas a página do Bing só abre com JavaScript; não reconferido [a confirmar].
     dict(nome='bingbot', empresa='Microsoft', finalidade='buscador', listas=['www.bing.com_bingbot.json'],
          rdns=['search.msn.com'], fonte=F_BING),
 ]
 for _r in ROBOS:
     _r['rx'] = re.compile(r'(?<![\w-])' + re.escape(_r['nome']) + r'(?![\w-])', re.I)
 GENERICO = re.compile(r'bot\b|crawler|spider|crawl', re.I)
-FINALIDADES = {'busca': 'Busca de IA (citaçêo)', 'usuario': 'Açêo do usuário na IA', 'treino': 'Treinamento',
+FINALIDADES = {'busca': 'Busca de IA (citação)', 'usuario': 'Ação do usuário na IA', 'treino': 'Treinamento',
                'buscador': 'Buscador clássico', 'outro': 'Outro (anúncios etc.)',
                'desconhecido': 'Robô fora do catálogo'}
 ASSET = re.compile(r'\.(css|js|mjs|map|png|jpe?g|gif|webp|avif|svg|ico|woff2?|ttf|eot|mp4|webm|mp3|pdf|zip|json|xml|txt)$',
@@ -117,7 +117,7 @@ def ler_linha(linha: str):
             'caminho': urllib.parse.urlsplit(alvo).path or '/', 'status': int(m['status']), 'ua': m['ua'] or ''}
 
 
-# ---------------------------------------------------------------- listas oficiais e verificaçêo
+# ---------------------------------------------------------------- listas oficiais e verificação
 @lru_cache(maxsize=None)
 def rede_da_lista(arquivo):
     d = json.loads((LISTAS / arquivo).read_text())
@@ -157,7 +157,7 @@ def identificar(ua: str):
 
 
 def verificar(robo, ip, usar_rdns=False) -> str:
-    """'autentico' (IP na lista oficial ou rDNS confirmado), 'falso' (há lista e o IP nêo está) ou 'sem_lista'."""
+    """'autentico' (IP na lista oficial ou rDNS confirmado), 'falso' (há lista e o IP não está) ou 'sem_lista'."""
     if not robo['listas'] and not robo.get('rdns'):
         return 'sem_lista'
     if robo['listas'] and ip_na_lista(ip, robo['listas']):
@@ -243,7 +243,7 @@ def analisar(arquivos, sitemap=None, usar_rdns=False) -> dict:
                                                           'caminhos': collections.Counter(), 'ua': c['ua']})
             f['acessos'] += 1
             f['caminhos'][c['caminho']] += 1
-    # "Leu" = robô do catálogo, nêo falso, e o servidor entregou (status < 400). 403 de CDN/WAF nêo conta.
+    # "Leu" = robô do catálogo, não falso, e o servidor entregou (status < 400). 403 de CDN/WAF não conta.
     visitadas = {c['caminho'] for c in regs
                  if c['verificacao'] != 'falso' and c['finalidade'] != 'desconhecido' and c['status'] < 400}
     if sitemap:
@@ -311,8 +311,8 @@ def html(res) -> str:
     barras = ''.join(f'<p style="margin:8px 0 2px">{R.esc(FINALIDADES[k])} — <b>{fin.get(k, 0)}</b></p>'
                      f'{R.barra(fin.get(k, 0), mx)}' for k in FINALIDADES if k in fin)
     corpo += R.bloco('Acessos por finalidade (sem os falsos)', barras or '<p class="mut">Nenhum robô no log.</p>')
-    corpo += ('<p class="mut">Bloquear robô de <b>treinamento</b> nêo tira você da <b>busca</b> da IA; bloquear '
-              'robô de busca ou de açêo do usuário tira. Google-Extended nêo aparece em log: é só um token de '
+    corpo += ('<p class="mut">Bloquear robô de <b>treinamento</b> não tira você da <b>busca</b> da IA; bloquear '
+              'robô de busca ou de ação do usuário tira. Google-Extended não aparece em log: é só um token de '
               'robots.txt e quem busca é o próprio Googlebot.</p>')
     linhas = [[r['robo'], r['empresa'], FINALIDADES[r['finalidade']], r['acessos'], r['autenticos'], r['falsos'],
                r['sem_lista'], r['paginas'], r['robots_txt'], r['erros_4xx_5xx'], r['ultimo']] for r in res['robos']]
@@ -323,12 +323,12 @@ def html(res) -> str:
     corpo += R.bloco('Quem leu o quê', R.tabela(['robô', 'caminho', 'acessos'],
                                                 [[q['robo'], q['caminho'], q['acessos']] for q in res['quem_leu_o_que']],
                                                 max_linhas=200))
-    corpo += R.bloco('Falsos robôs (diz ser, mas o IP nêo é da lista oficial)', R.tabela(
+    corpo += R.bloco('Falsos robôs (diz ser, mas o IP não é da lista oficial)', R.tabela(
         ['IP', 'diz ser', 'acessos', 'caminhos'],
         [[f['ip'], f['diz_ser'], f['acessos'], ', '.join(f['caminhos'])] for f in res['falsos']])
         if res['falsos'] else '<p class="mut">Nenhum.</p>')
     corpo += R.bloco('Páginas que nenhum robô conseguiu ler', f'<p class="mut">Universo: {R.esc(res["origem_paginas"])}. '
-                     'Conta como lida só a resposta abaixo de 400 para robô do catálogo com IP nêo falso.</p>' + (
+                     'Conta como lida só a resposta abaixo de 400 para robô do catálogo com IP não falso.</p>' + (
                          R.tabela(['caminho'], [[p] for p in res['nunca_visitadas']]) if res['nunca_visitadas']
                          else '<p class="mut">Todas foram visitadas.</p>'))
     corpo += R.bloco('Listas oficiais usadas', R.tabela(
@@ -356,7 +356,7 @@ def salvar(res, saida):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(prog='botlog.py', description='Classifica robôs de IA e buscadores no log de '
-                                 'acesso por finalidade (busca, açêo do usuário, treino, buscador) e confere o IP '
+                                 'acesso por finalidade (busca, ação do usuário, treino, buscador) e confere o IP '
                                  'nas listas oficiais.', formatter_class=argparse.RawDescriptionHelpFormatter,
                                  epilog='Exemplos:' + __doc__.split('Exemplos:')[1])
     sub = ap.add_subparsers(dest='cmd', required=True)

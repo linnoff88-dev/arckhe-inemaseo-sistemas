@@ -6,18 +6,18 @@ Mostra quem lê o seu site de verdade: robôs de IA e buscadores no log de acess
 
 | Finalidade | Robôs | Se você bloquear |
 |---|---|---|
-| Busca de IA (citaçêo) | OAI-SearchBot, Claude-SearchBot, PerplexityBot | some das respostas de busca da IA |
-| Açêo do usuário | ChatGPT-User, Claude-User, Perplexity-User | a IA nêo abre a página quando alguém pede |
+| Busca de IA (citação) | OAI-SearchBot, Claude-SearchBot, PerplexityBot | some das respostas de busca da IA |
+| Ação do usuário | ChatGPT-User, Claude-User, Perplexity-User | a IA não abre a página quando alguém pede |
 | Treinamento | GPTBot, ClaudeBot | sai do treino de modelos futuros, sem sumir da busca |
 | Buscador clássico | Googlebot, bingbot | some do Google / do Bing (e do Copilot) |
 
-Fontes: [OpenAI](https://platform.openai.com/docs/bots), [Anthropic](https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler), [Perplexity](https://docs.perplexity.ai/guides/bots), [Google](https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot). OAI-AdsBot (validaçêo de anúncios da OpenAI) também é reconhecido, como "outro". UA com `bot`, `crawler` ou `spider` fora do catálogo entra como "robô fora do catálogo", sem verificaçêo.
+Fontes: [OpenAI](https://platform.openai.com/docs/bots), [Anthropic](https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler), [Perplexity](https://docs.perplexity.ai/guides/bots), [Google](https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot). OAI-AdsBot (validação de anúncios da OpenAI) também é reconhecido, como "outro". UA com `bot`, `crawler` ou `spider` fora do catálogo entra como "robô fora do catálogo", sem verificação.
 
-**Google-Extended nêo aparece em log.** É só um token de robots.txt que controla o uso do conteúdo para treinar o Gemini; quem busca é o Googlebot ([Google](https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers)). O botlog nêo tenta achá-lo no User-Agent.
+**Google-Extended não aparece em log.** É só um token de robots.txt que controla o uso do conteúdo para treinar o Gemini; quem busca é o Googlebot ([Google](https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers)). O botlog não tenta achá-lo no User-Agent.
 
 ## Falso robô
 
-Qualquer um escreve "GPTBot" no User-Agent. O botlog confere o IP de cada acesso na lista oficial do robô (pasta [`listas/`](listas/FONTES.md), com URL e data). Robô com lista e IP fora dela = **falso**. Falsos nêo contam nas finalidades nem como página lida. Com `--rdns`, Googlebot e bingbot fora da lista ainda sêo conferidos por DNS reverso + DNS direto, como o Google manda (usa a rede; desligado por padrêo).
+Qualquer um escreve "GPTBot" no User-Agent. O botlog confere o IP de cada acesso na lista oficial do robô (pasta [`listas/`](listas/FONTES.md), com URL e data). Robô com lista e IP fora dela = **falso**. Falsos não contam nas finalidades nem como página lida. Com `--rdns`, Googlebot e bingbot fora da lista ainda são conferidos por DNS reverso + DNS direto, como o Google manda (usa a rede; desligado por padrão).
 
 ## O que o relatório mostra
 
@@ -25,16 +25,16 @@ Qualquer um escreve "GPTBot" no User-Agent. O botlog confere o IP de cada acesso
 - por robô: acessos, com IP oficial, falsos, sem lista, páginas distintas, leituras do robots.txt, respostas 4xx/5xx (403 para robô de IA costuma ser bloqueio de CDN/WAF) e último acesso;
 - quem leu o quê (robô × caminho);
 - falsos robôs (IP, quem diz ser, caminhos);
-- páginas que nenhum robô conseguiu ler: do `--sitemap` (arquivo ou URL) ou, sem ele, das páginas com resposta 200 no próprio log. "Ler" = robô do catálogo, nêo falso, resposta abaixo de 400;
+- páginas que nenhum robô conseguiu ler: do `--sitemap` (arquivo ou URL) ou, sem ele, das páginas com resposta 200 no próprio log. "Ler" = robô do catálogo, não falso, resposta abaixo de 400;
 - listas usadas com a data de cada uma.
 
-Saída em `--saida`: `relatorio.html` (padrêo ARCKHÉ dark), `relatorio.json`, `robos.csv`, `acessos.csv` (só acessos de robô; pessoa nêo entra).
+Saída em `--saida`: `relatorio.html` (padrão ARCKHÉ dark), `relatorio.json`, `robos.csv`, `acessos.csv` (só acessos de robô; pessoa não entra).
 
 ## Formatos de log
 
-- nginx/Apache **combined** (o padrêo do nginx), também `.gz` (`access.log.2.gz`);
+- nginx/Apache **combined** (o padrão do nginx), também `.gz` (`access.log.2.gz`);
 - **Cloudflare Logpush**, dataset HTTP requests, JSON por linha: `ClientIP`, `ClientRequestURI`, `ClientRequestUserAgent`, `EdgeResponseStatus`, `EdgeStartTimestamp` ([campos](https://developers.cloudflare.com/logs/logpush/logpush-job/datasets/zone/http_requests/));
-- Vercel (log drain): nêo implementado **[a confirmar]** os nomes dos campos.
+- Vercel (log drain): não implementado **[a confirmar]** os nomes dos campos.
 
 ## Uso
 
@@ -55,10 +55,10 @@ python3 botlog.py filtrar /tmp/site.log --saida /tmp/so-robos.log
 
 ## Limite honesto
 
-- Log mostra quem **pediu** a página, nêo se a IA usou o conteúdo numa resposta. Para citaçêo, veja o [bing-ia](../bing-ia/).
+- Log mostra quem **pediu** a página, não se a IA usou o conteúdo numa resposta. Para citação, veja o [bing-ia](../bing-ia/).
 - Site atrás de CDN: o log do servidor só vê o que passou pela CDN (e o IP pode ser o da CDN). Use o log da CDN.
 - Listas mudam. Uma lista velha (a do Bing é de jan/2024) gera falso "falso"; atualize a pasta `listas/`.
-- O IP de quem nêo é robô é dado pessoal (LGPD). O relatório o mostra só para falsos robôs; use `filtrar` antes de compartilhar.
+- O IP de quem não é robô é dado pessoal (LGPD). O relatório o mostra só para falsos robôs; use `filtrar` antes de compartilhar.
 
 ## Teste
 

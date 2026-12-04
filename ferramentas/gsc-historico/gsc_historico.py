@@ -4,12 +4,12 @@
 A interface e a API do Search Console só mostram ~16 meses. Esta ferramenta importa os CSV semanais do
 gsc_semanal.py (ARCKHÉseo-metodo) — `<fim>_<site>_sem-marca.csv` e `resumo.csv` — e guarda tudo num banco
 SQLite que nunca apaga nada. Depois gera o relatório: série semanal marca × sem marca × anônimas,
-consultas que subiram e caíram, consultas novas sem página dona (pauta) e páginas com impressêo e 0 clique.
+consultas que subiram e caíram, consultas novas sem página dona (pauta) e páginas com impressão e 0 clique.
 
 Comandos:
   importar  PASTA_OU_CSV...  [--db dados/gsc.sqlite]
   relatorio --site SITE [--db ...] [--saida saida/] [--atual AAAA-MM-DD] [--anterior AAAA-MM-DD]
-  puxar     (modo API, opcional: mesma autenticaçêo do gsc_semanal.py; NêO testado ao vivo)
+  puxar     (modo API, opcional: mesma autenticação do gsc_semanal.py; NêO testado ao vivo)
 
 Exemplos:
   python3 gsc_historico.py importar ../../exemplos/gsc-historico/entrada --db /tmp/gsc.sqlite
@@ -61,7 +61,7 @@ def _arquivos(entradas):
         elif p.exists():
             yield p
         else:
-            raise SystemExit(f'nêo achei: {e}')
+            raise SystemExit(f'não achei: {e}')
 
 
 def importar(con, entradas) -> dict:
@@ -104,7 +104,7 @@ def serie(con, site):
 
 
 def _por_consulta(con, site, fim):
-    """Soma por consulta (todas as páginas). Posiçêo = melhor posiçêo entre as páginas."""
+    """Soma por consulta (todas as páginas). Posição = melhor posição entre as páginas."""
     q = {}
     for query, clk, imp, pos in con.execute(
             'SELECT query, SUM(clicks), SUM(impressions), MIN(position) FROM linhas WHERE site=? AND fim=? '
@@ -138,10 +138,10 @@ def _palavras(texto):
 
 
 def pauta(con, site, atual, posicao_dona=10.0):
-    """Consultas NOVAS (nunca vistas antes de `atual`) com impressêo e 0 clique, separadas em duas listas.
+    """Consultas NOVAS (nunca vistas antes de `atual`) com impressão e 0 clique, separadas em duas listas.
 
-    Regra desta ferramenta (nêo é regra do Google). Uma consulta TEM página dona quando
-    (a) alguma página do site aparece na 1ª página (melhor posiçêo <= posicao_dona), ou
+    Regra desta ferramenta (não é regra do Google). Uma consulta TEM página dona quando
+    (a) alguma página do site aparece na 1ª página (melhor posição <= posicao_dona), ou
     (b) o endereço de alguma página que aparece tem palavra da consulta (4+ letras, sem acento).
     - sem dona → `pauta`: escreva uma página feita para ela;
     - com dona por (b) mas fora da 1ª página → `melhorar`: a página existe, falta força ou clareza.
@@ -204,9 +204,9 @@ def html(res) -> str:
         (ult.get('sem_marca_cliques', '-'), 'cliques sem marca'),
         (ult.get('marca_cliques', '-'), 'cliques de marca'),
         (len(res['pauta']), 'consultas novas sem página dona'),
-        (len(res['paginas_sem_clique']), 'páginas com impressêo e 0 clique'),
+        (len(res['paginas_sem_clique']), 'páginas com impressão e 0 clique'),
     ])
-    corpo += ('<p class="mut">Sem marca = gente que nêo te conhecia e te achou. É o número que mostra se o '
+    corpo += ('<p class="mut">Sem marca = gente que não te conhecia e te achou. É o número que mostra se o '
               'SEO está funcionando. "Anônimas" = o que o Google esconde quando a consulta é rara '
               '(total menos marca menos sem marca).</p>')
     # série
@@ -222,30 +222,30 @@ def html(res) -> str:
            f'<th>anônimas</th><th>consultas sem marca</th></tr></thead><tbody>{"".join(lin)}</tbody></table>')
     sob = _sobreposicao(s)
     if sob:
-        tab += (f'<p class="mut">Atençêo: {len(sob)} par(es) de semanas se sobrepõem ({"; ".join(sob)}). '
-                'O script semanal rodou em dias seguidos; nêo some as linhas.</p>')
+        tab += (f'<p class="mut">Atenção: {len(sob)} par(es) de semanas se sobrepõem ({"; ".join(sob)}). '
+                'O script semanal rodou em dias seguidos; não some as linhas.</p>')
     corpo += R.bloco('Série semanal: marca × sem marca × anônimas', tab)
     cmp_ = f"{res['anterior']} → {res['atual']}" if res['anterior'] else 'só existe uma semana'
-    cab = ['consulta', 'impr. antes', 'impr. agora', 'Δ impr.', 'cliques antes', 'cliques agora', 'posiçêo agora']
+    cab = ['consulta', 'impr. antes', 'impr. agora', 'Δ impr.', 'cliques antes', 'cliques agora', 'posição agora']
     fl = lambda ls: [[l['consulta'], l['impr_antes'], l['impr_agora'], f"{l['delta_impr']:+d}", l['cliques_antes'],
                       l['cliques_agora'], l['posicao_agora'] if l['posicao_agora'] is not None else '—'] for l in ls]
     corpo += R.bloco(f'Consultas que subiram ({cmp_})', R.tabela(cab, fl(res['subiram'])))
     corpo += R.bloco(f'Consultas que caíram ({cmp_})', R.tabela(cab, fl(res['cairam'])))
-    cab_p = ['consulta', 'impressões', 'melhor posiçêo', 'página que aparece hoje']
+    cab_p = ['consulta', 'impressões', 'melhor posição', 'página que aparece hoje']
     lin_p = lambda ls: [[p['consulta'], p['impressoes'], p['melhor_posicao'], p['paginas_hoje']] for p in ls]
     corpo += R.bloco('Pauta: consultas novas sem página dona', (
-        f'<p class="mut">Regra desta ferramenta (nêo do Google): consulta que apareceu pela 1ª vez em '
-        f'{R.esc(res["atual"])}, com impressêo, 0 clique, nenhuma página na 1ª página (melhor posiçêo &gt; '
+        f'<p class="mut">Regra desta ferramenta (não do Google): consulta que apareceu pela 1ª vez em '
+        f'{R.esc(res["atual"])}, com impressão, 0 clique, nenhuma página na 1ª página (melhor posição &gt; '
         f'{res["regras"]["posicao_dona"]:g}) e nenhuma página cujo endereço tenha palavra da consulta. '
         'Escreva uma página feita para ela.</p>') + R.tabela(cab_p, lin_p(res['pauta'])))
     corpo += R.bloco('Consultas novas que já têm página, mas fora da 1ª página', (
-        '<p class="mut">O endereço da página tem palavra da consulta, mas ela está depois da posiçêo '
-        f'{res["regras"]["posicao_dona"]:g}. Nêo precisa de página nova: reforce a que existe.</p>')
+        '<p class="mut">O endereço da página tem palavra da consulta, mas ela está depois da posição '
+        f'{res["regras"]["posicao_dona"]:g}. Não precisa de página nova: reforce a que existe.</p>')
         + R.tabela(cab_p, lin_p(res['melhorar'])))
-    corpo += R.bloco('Páginas com impressêo e 0 clique (reescrever título e descriçêo)', (
+    corpo += R.bloco('Páginas com impressão e 0 clique (reescrever título e descrição)', (
         f'<p class="mut">Só consultas sem marca; mínimo de {res["regras"]["min_impr"]} impressões na semana. '
-        'Se a posiçêo média é boa e ninguém clica, o título nêo convence.</p>') + R.tabela(
-        ['página', 'impressões', 'posiçêo média', 'consultas'],
+        'Se a posição média é boa e ninguém clica, o título não convence.</p>') + R.tabela(
+        ['página', 'impressões', 'posição média', 'consultas'],
         [[p['pagina'], p['impressoes'], p['posicao_media'], p['consultas']] for p in res['paginas_sem_clique']]))
     return R.pagina(f'Histórico do Search Console — <span>{R.esc(res["site"])}</span>', corpo,
                     subtitulo=f'Semana atual {R.esc(res["atual"])} · {len(res["semanas_disponiveis"])} semana(s) '
@@ -268,17 +268,17 @@ def salvar(res, saida):
     return saida
 
 
-# ---------------------------------------------------------------- modo API (opcional, nêo testado ao vivo)
+# ---------------------------------------------------------------- modo API (opcional, não testado ao vivo)
 def puxar(args):  # pragma: no cover - depende de credencial do Google
     """Roda o mesmo fluxo do gsc_semanal.py e importa a pasta gerada. Exige o script e o gcloud configurados.
 
-    Mantido como chamada ao script original para nêo duplicar a autenticaçêo (Application Default
+    Mantido como chamada ao script original para não duplicar a autenticação (Application Default
     Credentials do gcloud, variáveis GSC_SITES, GSC_MARCA, GSC_QUOTA_PROJ — ver o cabeçalho de lá).
     """
     import subprocess
     script = Path(args.script).expanduser()
     if not script.exists():
-        raise SystemExit(f'nêo achei {script}; passe --script caminho/gsc_semanal.py')
+        raise SystemExit(f'não achei {script}; passe --script caminho/gsc_semanal.py')
     for v in ('GSC_SITES', 'GSC_MARCA', 'GSC_QUOTA_PROJ'):
         if not os.environ.get(v):
             raise SystemExit(f'defina {v} (ver o cabeçalho do gsc_semanal.py)')
@@ -296,17 +296,17 @@ def main(argv=None):
     sub = ap.add_subparsers(dest='cmd', required=True)
     a = sub.add_parser('importar', help='importa resumo.csv e <fim>_<site>_sem-marca.csv (pasta ou arquivos)')
     a.add_argument('entradas', nargs='+', help='pasta(s) ou CSV')
-    a.add_argument('--db', default='dados/gsc.sqlite', help='banco SQLite (padrêo: dados/gsc.sqlite)')
+    a.add_argument('--db', default='dados/gsc.sqlite', help='banco SQLite (padrão: dados/gsc.sqlite)')
     r = sub.add_parser('relatorio', help='gera relatorio.html, relatorio.json e CSVs')
     r.add_argument('--site', required=True, help='nome do site como no CSV (ex.: ARCKHÉ AI)')
     r.add_argument('--db', default='dados/gsc.sqlite')
     r.add_argument('--saida', default='saida/gsc-historico', help='pasta de saída')
-    r.add_argument('--atual', help='semana (data de fim) analisada; padrêo: a mais recente')
-    r.add_argument('--anterior', help='semana de comparaçêo; padrêo: a anterior à atual')
+    r.add_argument('--atual', help='semana (data de fim) analisada; padrão: a mais recente')
+    r.add_argument('--anterior', help='semana de comparação; padrão: a anterior à atual')
     r.add_argument('--posicao-dona', type=float, default=10.0,
-                   help='melhor posiçêo a partir da qual a consulta "nêo tem página dona" (padrêo 10)')
+                   help='melhor posição a partir da qual a consulta "não tem página dona" (padrão 10)')
     r.add_argument('--min-impr', type=int, default=5, help='impressões mínimas para listar página sem clique')
-    p = sub.add_parser('puxar', help='(opcional) roda o gsc_semanal.py pela API do Google e importa; nêo testado')
+    p = sub.add_parser('puxar', help='(opcional) roda o gsc_semanal.py pela API do Google e importa; não testado')
     p.add_argument('--script', default='~/projetos/ARCKHÉseo-metodo/tools/gsc_semanal.py')
     p.add_argument('--pasta', default='dados/gsc-csv')
     p.add_argument('--dias', type=int, default=7)

@@ -66,14 +66,14 @@ class TestAvaliar(unittest.TestCase):
         ev, res = AR.avaliar("https://ex.test/", sitefalso.coletor(), paginas=4)
         self.assertEqual(res["robots_busca"][0], "ok")
         self.assertIn("GPTBot", res["robots_treino"][1])
-        self.assertEqual(res["cdn_robos"][0], "parcial")  # OAI-SearchBot barrado, Perplexity nêo
+        self.assertEqual(res["cdn_robos"][0], "parcial")  # OAI-SearchBot barrado, Perplexity não
         self.assertEqual(res["entidade_id"][0], "ok")
         self.assertEqual(res["sameas"][0], "ok")
         self.assertEqual(res["webmcp_api"][0], "falha")
         self.assertEqual(res["webmcp_politica"][0], "na")
         self.assertEqual(res["llms_txt"][0], "falha")
         self.assertIn(res["form_label"][0], ("parcial", "falha"))
-        self.assertEqual(res["form_autocomplete"][0], "parcial")  # email sim, nome nêo
+        self.assertEqual(res["form_autocomplete"][0], "parcial")  # email sim, nome não
         nota, _, _ = AR.pontuar(res, AR.carregar_pesos())
         self.assertTrue(0 < nota < 100)
 

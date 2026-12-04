@@ -1,8 +1,8 @@
 # agente-ready
 
-Nota de **prontidêo do site para IA e agentes** (0 a 100) com **pesos públicos** em [`pesos.json`](pesos.json). Evoluçêo do `webmcp-readiness` (as regras de `lib/audit-rules.mjs` foram a base; aquele repo nêo foi alterado). Lê a home e algumas páginas do sitemap como um robô que nêo roda JavaScript. Só Python padrêo, só leitura, nenhuma API.
+Nota de **prontidão do site para IA e agentes** (0 a 100) com **pesos públicos** em [`pesos.json`](pesos.json). Evolução do `webmcp-readiness` (as regras de `lib/audit-rules.mjs` foram a base; aquele repo não foi alterado). Lê a home e algumas páginas do sitemap como um robô que não roda JavaScript. Só Python padrão, só leitura, nenhuma API.
 
-O Cloudflare tem um scanner parecido (isitagentready), mas nêo publica os pesos. Aqui cada ponto da nota tem peso, motivo e fonte num arquivo versionado: dá para discordar, mudar e comparar.
+O Cloudflare tem um scanner parecido (isitagentready), mas não publica os pesos. Aqui cada ponto da nota tem peso, motivo e fonte num arquivo versionado: dá para discordar, mudar e comparar.
 
 ## Critérios e pesos (v1.0.0, 19/10/2026)
 
@@ -10,7 +10,7 @@ O Cloudflare tem um scanner parecido (isitagentready), mas nêo publica os pesos
 |---|---|---|
 | Acesso dos robôs (30) | robots.txt libera robôs de busca (Googlebot, Bingbot, OAI-SearchBot, Claude-SearchBot, PerplexityBot) | 12 |
 | | robots.txt libera agentes a pedido do usuário (ChatGPT-User, Claude-User, Perplexity-User) | 6 |
-| | CDN/WAF nêo barra o User-Agent publicado de OAI-SearchBot, PerplexityBot e Perplexity-User | 12 |
+| | CDN/WAF não barra o User-Agent publicado de OAI-SearchBot, PerplexityBot e Perplexity-User | 12 |
 | Entidade (14) | Organization/Person com `@id` no JSON-LD da home | 8 |
 | | `sameAs` ligando aos perfis oficiais | 4 |
 | | link para Sobre/Contato na home | 2 |
@@ -24,28 +24,28 @@ O Cloudflare tem um scanner parecido (isitagentready), mas nêo publica os pesos
 | | hreflang com autorreferência (só se o site tem idiomas) | 3 |
 | | **llms.txt — opcional, peso baixo** | 2 |
 | WebMCP (8) | ferramenta registrada com `document.modelContext.registerTool()` | 5 |
-| | `Permissions-Policy` nêo desliga (`tools=()`) as ferramentas que o site registra | 1 |
+| | `Permissions-Policy` não desliga (`tools=()`) as ferramentas que o site registra | 1 |
 | | HTTPS (a API só existe em contexto seguro) | 2 |
 | Formulários (4) | campos com rótulo | 2 |
 | | `autocomplete` em e-mail, nome e telefone | 2 |
 | Informativo (0) | robôs de treino bloqueados; `Content-Signal` no robots; resposta a `Accept: text/markdown` | 0 |
 
-Fator: ok = 1, parcial = 0,5, falha = 0. Critério que **nêo se aplica** (site sem formulário, site sem idiomas, WebMCP ausente para a checagem de política) **sai do denominador** — nêo vira falha. Nota = pontos ganhos ÷ pesos aplicáveis × 100.
+Fator: ok = 1, parcial = 0,5, falha = 0. Critério que **não se aplica** (site sem formulário, site sem idiomas, WebMCP ausente para a checagem de política) **sai do denominador** — não vira falha. Nota = pontos ganhos ÷ pesos aplicáveis × 100.
 
 ### Por que llms.txt pesa só 2
 
-O maior estudo público (Ahrefs, 15/06/2026, 137 mil domínios, tráfego de maio/2026) viu que cerca de 28% dos domínios publicam llms.txt e que **97% dos arquivos válidos nêo receberam nenhuma requisiçêo**; robôs de recuperaçêo de IA somam 1,1% das requisições ao arquivo. O guia de otimizaçêo para IA do Google diz que pode ignorar llms.txt. É barato e útil como índice para agentes de código, mas nêo é alavanca de citaçêo. Fontes: https://ahrefs.com/blog/llmstxt-study/ e https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+O maior estudo público (Ahrefs, 15/06/2026, 137 mil domínios, tráfego de maio/2026) viu que cerca de 28% dos domínios publicam llms.txt e que **97% dos arquivos válidos não receberam nenhuma requisição**; robôs de recuperação de IA somam 1,1% das requisições ao arquivo. O guia de otimização para IA do Google diz que pode ignorar llms.txt. É barato e útil como índice para agentes de código, mas não é alavanca de citação. Fontes: https://ahrefs.com/blog/llmstxt-study/ e https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
 
 ### WebMCP: o que é checado
 
-Pela especificaçêo do W3C Web Machine Learning Community Group, **Draft Community Group Report de 16/10/2026** (https://webmachinelearning.github.io/webmcp/), lida em 19/10/2026:
+Pela especificação do W3C Web Machine Learning Community Group, **Draft Community Group Report de 16/10/2026** (https://webmachinelearning.github.io/webmcp/), lida em 19/10/2026:
 
 - A API fica em **`document.modelContext`** (`partial interface Document`, `[SecureContext]`), com `registerTool(tool, options)`, `getTools()` e `executeTool()`.
-- A ferramenta é um dicionário `{name, title?, description, inputSchema?, execute, annotations?}`; o registro sai com o `AbortSignal` passado em `options.signal` (nêo há `unregisterTool`).
-- O acesso passa pela política `tools` (padrêo `'self'`); `Permissions-Policy: tools=()` desliga a API.
-- O documento diz que **nêo é padrêo W3C nem está na trilha de padrões**. Vale como preparaçêo, nêo como fator de ranking.
+- A ferramenta é um dicionário `{name, title?, description, inputSchema?, execute, annotations?}`; o registro sai com o `AbortSignal` passado em `options.signal` (não há `unregisterTool`).
+- O acesso passa pela política `tools` (padrão `'self'`); `Permissions-Policy: tools=()` desliga a API.
+- O documento diz que **não é padrão W3C nem está na trilha de padrões**. Vale como preparação, não como fator de ranking.
 
-O detector lê os scripts inline e até `--max-scripts` (padrêo 8) arquivos JS de mesma origem e procura `document.modelContext` + chamadas `.registerTool(` — inclusive por alias minificado (`let e=document.modelContext; e.registerTool({...})`, que é como o ARCKHÉ AI faz). `navigator.modelContext` (nome dos guias antigos e do origin trial) vale **parcial**, com aviso. Formulário com atributo `toolname` (forma declarativa do `webmcp-readiness`) é só citado: ele **nêo aparece no texto da especificaçêo de 16/10/2026** — **[a confirmar]** se continua no explainer.
+O detector lê os scripts inline e até `--max-scripts` (padrão 8) arquivos JS de mesma origem e procura `document.modelContext` + chamadas `.registerTool(` — inclusive por alias minificado (`let e=document.modelContext; e.registerTool({...})`, que é como o ARCKHÉ AI faz). `navigator.modelContext` (nome dos guias antigos e do origin trial) vale **parcial**, com aviso. Formulário com atributo `toolname` (forma declarativa do `webmcp-readiness`) é só citado: ele **não aparece no texto da especificação de 16/10/2026** — **[a confirmar]** se continua no explainer.
 
 ## Uso
 
@@ -62,11 +62,11 @@ Requisições por site: ~10 a 25 (robots, sitemap, home + `--paginas` páginas e
 
 ## Limites honestos
 
-- Amostra pequena (padrêo: home + 4 páginas). É um termômetro, nêo um crawl: para o site inteiro use o `auditor`.
-- "Sem depender de JS" mede palavras no HTML entregue. O Google renderiza JavaScript; se cada robô de IA renderiza ou nêo, **[a confirmar por robô]** (nêo há documentaçêo oficial de todos).
-- Teste de CDN só vê regra por User-Agent, nêo bloqueio por IP verificado (ver README do `auditor`).
-- Detecçêo de WebMCP é estática: ferramenta registrada por script de outra origem, carregado depois ou dentro de iframe nêo aparece.
-- Os pesos sêo uma decisêo editorial do ARCKHÉ, com fonte para o **porquê** de cada critério — nêo para o número. Mude `pesos.json` e rode de novo.
+- Amostra pequena (padrão: home + 4 páginas). É um termômetro, não um crawl: para o site inteiro use o `auditor`.
+- "Sem depender de JS" mede palavras no HTML entregue. O Google renderiza JavaScript; se cada robô de IA renderiza ou não, **[a confirmar por robô]** (não há documentação oficial de todos).
+- Teste de CDN só vê regra por User-Agent, não bloqueio por IP verificado (ver README do `auditor`).
+- Detecção de WebMCP é estática: ferramenta registrada por script de outra origem, carregado depois ou dentro de iframe não aparece.
+- Os pesos são uma decisão editorial do ARCKHÉ, com fonte para o **porquê** de cada critério — não para o número. Mude `pesos.json` e rode de novo.
 
 ## Código e testes
 

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""agente-ready — nota de prontidêo do site para IA e agentes, com pesos públicos (pesos.json).
+"""agente-ready — nota de prontidão do site para IA e agentes, com pesos públicos (pesos.json).
 
-Evoluçêo do webmcp-readiness (sem alterar aquele repo). Lê a home e algumas páginas do sitemap,
-como um robô que nêo roda JavaScript. Só GET em páginas públicas; respeita robots.txt; nenhuma API.
+Evolução do webmcp-readiness (sem alterar aquele repo). Lê a home e algumas páginas do sitemap,
+como um robô que não roda JavaScript. Só GET em páginas públicas; respeita robots.txt; nenhuma API.
 Reaproveita o núcleo de coleta do auditor (ferramentas/auditor/ARCKHÉweb.py).
 """
 from __future__ import annotations
@@ -23,7 +23,7 @@ from _comum import relatorio as R  # noqa: E402
 PESOS = AQUI / "pesos.json"
 UA = W.UA_PROPRIO.replace("ARCKHÉseo-auditor", "ARCKHÉseo-agente-ready")
 
-# WebMCP — especificaçêo do W3C WebML CG, Draft Community Group Report de 16/10/2026:
+# WebMCP — especificação do W3C WebML CG, Draft Community Group Report de 16/10/2026:
 # document.modelContext.registerTool({name, description, inputSchema, execute, annotations}, {signal, exposedTo})
 RX_DOC = re.compile(r"document\s*\.\s*modelContext\b")
 RX_NAV = re.compile(r"navigator\s*\.\s*modelContext\b")
@@ -86,7 +86,7 @@ def avaliar(inicio: str, coletor: W.Coletor, paginas: int = 4, max_scripts: int 
     res["robots_usuario"] = ("falha" if len(usu_bloq) == len(por_fim("usuario")) else "parcial" if usu_bloq else "ok",
                              f"bloqueados: {', '.join(usu_bloq)}" if usu_bloq else "todos liberados na home")
     res["robots_treino"] = ("info", f"bloqueados: {', '.join(trein_bloq)}" if trein_bloq else "nenhum bloqueado")
-    res["content_signal"] = ("info", "; ".join(robots.sinais) or "nêo declarado")
+    res["content_signal"] = ("info", "; ".join(robots.sinais) or "não declarado")
 
     # Home + páginas do sitemap.
     home = coletor.get(base)
@@ -129,7 +129,7 @@ def avaliar(inicio: str, coletor: W.Coletor, paginas: int = 4, max_scripts: int 
         res["cdn_robos"] = ("na" if not testados else "falha" if len(bloq) == testados else "parcial" if bloq else "ok",
                             f"barrados: {'; '.join(bloq)}" if bloq else f"{testados} UA(s) de robô testados, nenhum barrado")
     else:
-        res["cdn_robos"] = ("na", "nêo testado")
+        res["cdn_robos"] = ("na", "não testado")
 
     # Entidade (home).
     hp = pags[0][1] if pags else W.Pagina(base, "")
@@ -172,7 +172,7 @@ def avaliar(inicio: str, coletor: W.Coletor, paginas: int = 4, max_scripts: int 
         res["hreflang"] = ("na", "site sem hreflang nas páginas lidas")
     rl = coletor.get(urllib.parse.urljoin(base, "llms.txt"))
     tem_llms = rl.status == 200 and not rl.html and len(rl.texto.strip()) > 20
-    res["llms_txt"] = ("ok" if tem_llms else "falha", f"HTTP {rl.status or rl.erro}" + (" (é HTML, nêo conta)" if rl.html else ""))
+    res["llms_txt"] = ("ok" if tem_llms else "falha", f"HTTP {rl.status or rl.erro}" + (" (é HTML, não conta)" if rl.html else ""))
 
     # WebMCP: varredura estática dos scripts inline e de mesma origem (teto de arquivos e bytes).
     fontes = [s for _, p, _ in pags for s in p.scripts_inline]
@@ -189,7 +189,7 @@ def avaliar(inicio: str, coletor: W.Coletor, paginas: int = 4, max_scripts: int 
     if wm["document"] and wm["registros"]:
         res["webmcp_api"] = ("ok", f"{wm['registros']} registerTool(); nomes: {', '.join(wm['nomes']) or '?'}")
     elif wm["navigator"]:
-        res["webmcp_api"] = ("parcial", "só navigator.modelContext (nome antigo; a especificaçêo de 16/10/2026 usa document.modelContext)")
+        res["webmcp_api"] = ("parcial", "só navigator.modelContext (nome antigo; a especificação de 16/10/2026 usa document.modelContext)")
     else:
         res["webmcp_api"] = ("falha", f"nenhum registerTool() em {len(srcs)} script(s) de mesma origem + inline")
     pp = home.headers.get("permissions-policy", "")
@@ -230,7 +230,7 @@ def pontuar(res: dict, pesos: dict):
     linhas, ganho, total = [], 0.0, 0.0
     cats = {}
     for c in pesos["criterios"]:
-        st, det = res.get(c["id"], ("na", "nêo avaliado"))
+        st, det = res.get(c["id"], ("na", "não avaliado"))
         pts = None
         if c["peso"] and st in fator:
             pts = c["peso"] * fator[st]
@@ -251,7 +251,7 @@ ROTULO = {"ok": ("OK", "ok"), "parcial": ("PARCIAL", "importante"), "falha": ("F
 
 def relatorio_html(ev, nota, por_cat, linhas, pesos):
     cat = pesos["categorias"]
-    corpo = R.numeros([(f"{nota}/100", "nota de prontidêo"), (len(ev["paginas"]), "páginas lidas"),
+    corpo = R.numeros([(f"{nota}/100", "nota de prontidão"), (len(ev["paginas"]), "páginas lidas"),
                        (ev["sitemap_urls"], "URLs no sitemap"), (ev["requisicoes"], "requisições")])
     corpo += R.bloco("Nota por categoria", "".join(
         f'<p><b>{R.esc(cat.get(k, k))}</b> — {v}/100</p>{R.barra(v)}' for k, v in por_cat.items()))
@@ -266,24 +266,24 @@ def relatorio_html(ev, nota, por_cat, linhas, pesos):
         [(cat.get(l["categoria"], l["categoria"]), l["titulo"], l["peso"], ROTULO.get(l["status"], (l["status"],))[0],
           "-" if l["pontos"] is None else round(l["pontos"], 1), l["detalhe"], " ".join(l["fonte"])) for l in linhas]))
     sub = (f"{R.esc(ev['inicio'])} · pesos v{R.esc(pesos['versao'])} ({R.esc(pesos['data'])}) · lido como robô que "
-           "nêo roda JavaScript · WebMCP pela especificaçêo do W3C WebML CG de 16/10/2026 (rascunho, nêo é padrêo)")
-    return R.pagina(f"Prontidêo para agentes — <span>{R.esc(ev['host'])}</span>", corpo, sub)
+           "não roda JavaScript · WebMCP pela especificação do W3C WebML CG de 16/10/2026 (rascunho, não é padrão)")
+    return R.pagina(f"Prontidão para agentes — <span>{R.esc(ev['host'])}</span>", corpo, sub)
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser(
         prog="agente-ready.py",
-        description="Nota de prontidêo do site para IA e agentes (0–100) com pesos públicos em pesos.json: acesso "
+        description="Nota de prontidão do site para IA e agentes (0–100) com pesos públicos em pesos.json: acesso "
                     "dos robôs (robots por finalidade, CDN), entidade, conteúdo extraível, descoberta, WebMCP "
                     "(document.modelContext) e formulários. Só leitura, sem API.",
         epilog="Exemplo: python3 agente-ready.py https://ARCKHÉ AI --saida ../../exemplos/agente-ready/ARCKHÉ AI")
     ap.add_argument("url", help="URL inicial (home ou pasta de um guia no github.io)")
-    ap.add_argument("--paginas", type=int, default=4, help="páginas do sitemap além da home (padrêo 4, teto 50)")
-    ap.add_argument("--max-scripts", type=int, default=8, help="scripts de mesma origem lidos na busca por WebMCP (padrêo 8)")
-    ap.add_argument("--pausa", type=float, default=1.0, help="segundos entre requisições (padrêo 1.0; mínimo 0.5)")
-    ap.add_argument("--timeout", type=int, default=15, help="timeout por requisiçêo (padrêo 15 s)")
-    ap.add_argument("--pesos", default=str(PESOS), help="arquivo de pesos (padrêo: pesos.json ao lado)")
-    ap.add_argument("--sem-cdn", action="store_true", help="nêo testa a home com User-Agent de robô de IA")
+    ap.add_argument("--paginas", type=int, default=4, help="páginas do sitemap além da home (padrão 4, teto 50)")
+    ap.add_argument("--max-scripts", type=int, default=8, help="scripts de mesma origem lidos na busca por WebMCP (padrão 8)")
+    ap.add_argument("--pausa", type=float, default=1.0, help="segundos entre requisições (padrão 1.0; mínimo 0.5)")
+    ap.add_argument("--timeout", type=int, default=15, help="timeout por requisição (padrão 15 s)")
+    ap.add_argument("--pesos", default=str(PESOS), help="arquivo de pesos (padrão: pesos.json ao lado)")
+    ap.add_argument("--sem-cdn", action="store_true", help="não testa a home com User-Agent de robô de IA")
     ap.add_argument("--saida", default="saida-agente-ready", help="pasta do relatório (HTML, JSON e CSV)")
     a = ap.parse_args(argv)
     pesos = carregar_pesos(a.pesos)

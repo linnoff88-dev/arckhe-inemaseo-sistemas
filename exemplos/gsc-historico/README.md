@@ -10,4 +10,4 @@ python3 gsc_historico.py relatorio --db /tmp/gsc.sqlite --site ARCKHÉ AI --said
 python3 gsc_historico.py relatorio --db /tmp/gsc.sqlite --site ARCKHÉ AI  --saida ../../exemplos/gsc-historico/saida-ARCKHÉ AI
 ```
 
-O banco SQLite nêo vai para o repositório (`.gitignore`); o comando acima recria.
+O banco SQLite não vai para o repositório (`.gitignore`); o comando acima recria.

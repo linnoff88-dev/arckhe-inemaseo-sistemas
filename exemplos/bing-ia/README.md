@@ -1,6 +1,6 @@
 # Exemplo — bing-ia
 
-- `entrada/FICTICIO_*.csv`: **dados fictícios**. Os números de citaçêo e as grounding queries foram inventados para mostrar a ferramenta; as URLs sêo páginas reais do ARCKHÉ AI. O nome das colunas (`Date`, `Page`, `Citations`, `Grounding Query`) é palpite: a Microsoft nêo documenta o export [a confirmar com um CSV real].
+- `entrada/FICTICIO_*.csv`: **dados fictícios**. Os números de citação e as grounding queries foram inventados para mostrar a ferramenta; as URLs são páginas reais do ARCKHÉ AI. O nome das colunas (`Date`, `Page`, `Citations`, `Grounding Query`) é palpite: a Microsoft não documenta o export [a confirmar com um CSV real].
 - `saida/`: relatório gerado de verdade, cruzando esses CSV com o banco **real** do gsc-historico (exemplo `exemplos/gsc-historico/entrada`).
 
 ```bash

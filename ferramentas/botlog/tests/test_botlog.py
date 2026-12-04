@@ -86,7 +86,7 @@ class TestLeitura(unittest.TestCase):
         self.assertEqual((r['ip'], r['caminho'], r['status']), ('1.2.3.4', '/b', 200))
 
     def test_lixo(self):
-        self.assertIsNone(B.ler_linha('isto nêo é log'))
+        self.assertIsNone(B.ler_linha('isto não é log'))
         self.assertIsNone(B.ler_linha('{"x": 1}'))
 
 
@@ -98,7 +98,7 @@ class TestAnalise(unittest.TestCase):
             linha('74.7.227.62', '/', UA_GPT),
             linha('74.7.227.62', '/robots.txt', UA_GPT),
             linha('192.0.2.10', '/wp-login.php', UA_GPT, 404),       # falso GPTBot
-            linha('74.7.228.62', '/so-403/', UA_OAI, 403),           # bloqueado: nêo conta como lida
+            linha('74.7.228.62', '/so-403/', UA_OAI, 403),           # bloqueado: não conta como lida
             linha('198.51.100.7', '/pessoa/', 'Mozilla/5.0 Chrome/141'),
             linha('198.51.100.8', '/x', 'AlgumCrawler/1.0 (+https://x)'),
         ]
@@ -127,7 +127,7 @@ class TestAnalise(unittest.TestCase):
         h = (out / 'relatorio.html').read_text()
         self.assertIn('#0a0a14', h)
         self.assertIn('192.0.2.10', h)
-        self.assertNotIn('198.51.100.7', (out / 'acessos.csv').read_text())  # pessoa nêo entra no CSV
+        self.assertNotIn('198.51.100.7', (out / 'acessos.csv').read_text())  # pessoa não entra no CSV
 
     def test_filtrar_lgpd(self):
         dest = self.d / 'robos.log'

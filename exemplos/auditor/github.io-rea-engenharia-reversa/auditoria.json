@@ -123,7 +123,7 @@
         "tipo": "text/html",
         "x_robots": "",
         "titulo": "REA em português — engenharia reversa com IA",
-        "descricao": "Guia em português do REA (Reverse Engineer Anything): o agente de IA fazendo engenharia reversa com Ghidra. Links, casos reais, avaliaçêo e cuidados.",
+        "descricao": "Guia em português do REA (Reverse Engineer Anything): o agente de IA fazendo engenharia reversa com Ghidra. Links, casos reais, avaliação e cuidados.",
         "h1": [
           "Seu agente abre qualquer programa e explica como funciona"
         ],
@@ -259,7 +259,7 @@
     {
       "id": "sitemap-ausente",
       "prioridade": "importante",
-      "titulo": "Sitemap nêo encontrado ou vazio",
+      "titulo": "Sitemap não encontrado ou vazio",
       "detalhe": "Tentado: https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-arckheseo-sistemas/arckhe-/guia/sitemap.xml. Fonte: https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
       "como_corrigir": "Publique sitemap.xml com as URLs canônicas e declare em robots.txt.",
       "url": "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-arckheseo-sistemas/arckhe-/guia/sitemap.xml",
@@ -285,8 +285,8 @@
     {
       "id": "robots-ausente",
       "prioridade": "melhoria",
-      "titulo": "robots.txt nêo existe",
-      "detalhe": "Sem robots.txt tudo fica liberado, mas também nêo há onde declarar o sitemap. Fonte: https://developers.google.com/search/docs/crawling-indexing/robots/robots_txt",
+      "titulo": "robots.txt não existe",
+      "detalhe": "Sem robots.txt tudo fica liberado, mas também não há onde declarar o sitemap. Fonte: https://developers.google.com/search/docs/crawling-indexing/robots/robots_txt",
       "como_corrigir": "Publique /robots.txt com as regras por robô e a linha Sitemap:.",
       "url": "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-arckheseo-sistemas/arckhe-robots.txt",
       "urls": [
@@ -298,7 +298,7 @@
       "id": "jsonld-ausente",
       "prioridade": "melhoria",
       "titulo": "Página sem dados estruturados (JSON-LD)",
-      "detalhe": "Nêo existe schema especial para IA; mas Organization/Person/Article/Course ajudam a entender a entidade. Fonte: https://developers.google.com/search/docs/appearance/ai-features",
+      "detalhe": "Não existe schema especial para IA; mas Organization/Person/Article/Course ajudam a entender a entidade. Fonte: https://developers.google.com/search/docs/appearance/ai-features",
       "como_corrigir": "Acrescente JSON-LD que bata com o texto visível.",
       "url": "https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-arckheseo-sistemas/arckhe-/guia/; https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-arckheseo-sistemas/arckhe-/guia/en/; https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckhe-arckheseo-sistemas/arckhe-/guia/es/",
       "urls": [
@@ -312,8 +312,8 @@
       "id": "llms",
       "prioridade": "info",
       "titulo": "llms.txt: HTTP 404",
-      "detalhe": "Opcional. Estudo do Ahrefs (jun/2026, 137 mil domínios): 97% dos arquivos nêo receberam nenhuma requisiçêo; o guia de IA do Google diz que pode ignorar. Fonte: https://ahrefs.com/blog/llmstxt-study/",
-      "como_corrigir": "Nêo é prioridade; nêo venda como alavanca.",
+      "detalhe": "Opcional. Estudo do Ahrefs (jun/2026, 137 mil domínios): 97% dos arquivos não receberam nenhuma requisição; o guia de IA do Google diz que pode ignorar. Fonte: https://ahrefs.com/blog/llmstxt-study/",
+      "como_corrigir": "Não é prioridade; não venda como alavanca.",
       "url": "",
       "urls": [],
       "fonte": "https://ahrefs.com/blog/llmstxt-study/"

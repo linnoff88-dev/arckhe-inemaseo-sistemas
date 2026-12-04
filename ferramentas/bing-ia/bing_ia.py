@@ -3,10 +3,10 @@
 
 O Bing Webmaster Tools tem o relatório AI Performance (prévia pública desde fev/2026): quantas vezes
 páginas do seu site aparecem como fonte em respostas de IA do Copilot, dos resumos de IA do Bing e de
-parceiros, e as "grounding queries" (frases que a IA usou para buscar). Nêo há API: só exportaçêo CSV.
+parceiros, e as "grounding queries" (frases que a IA usou para buscar). Não há API: só exportação CSV.
 Esta ferramenta importa esses CSV num SQLite e cruza com o banco do gsc-historico:
   - páginas citadas pela IA × páginas com clique no Google;
-  - grounding queries que o Google ainda nêo te mostra → ideias de conteúdo.
+  - grounding queries que o Google ainda não te mostra → ideias de conteúdo.
 
 Comandos:
   importar CSV... [--tipo auto|paginas|consultas] [--colunas url=Page,citacoes=Citations,...] [--db ...]
@@ -33,7 +33,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from _comum import relatorio as R  # noqa: E402
 
 # Nomes de coluna aceitos sem --colunas. A Microsoft NêO documenta as colunas do export (busca em 19/10/2026
-# no anúncio oficial do AI Performance); estes apelidos sêo palpite [a confirmar] com um export real.
+# no anúncio oficial do AI Performance); estes apelidos são palpite [a confirmar] com um export real.
 APELIDOS = {
     'url': ['url', 'page', 'pages', 'page url', 'cited page', 'cited url', 'pagina', 'página', 'endereço'],
     'citacoes': ['citations', 'citation', 'total citations', 'citation count', 'citations count', 'citacoes',
@@ -79,7 +79,7 @@ def _chave(c):
 
 
 def mapear_colunas(cabecalho, colunas_arg=None) -> dict:
-    """Devolve {campo: nome real da coluna}. --colunas tem prioridade; senêo, tenta os apelidos."""
+    """Devolve {campo: nome real da coluna}. --colunas tem prioridade; senão, tenta os apelidos."""
     reais = {_chave(c): c for c in cabecalho}
     out = {}
     if colunas_arg:
@@ -89,7 +89,7 @@ def mapear_colunas(cabecalho, colunas_arg=None) -> dict:
             if k not in APELIDOS:
                 raise SystemExit(f'--colunas: campo desconhecido {k!r} (use {", ".join(APELIDOS)})')
             if _chave(v) not in reais:
-                raise SystemExit(f'--colunas: coluna {v!r} nêo está no CSV ({", ".join(cabecalho)})')
+                raise SystemExit(f'--colunas: coluna {v!r} não está no CSV ({", ".join(cabecalho)})')
             out[k] = reais[_chave(v)]
     for campo, nomes in APELIDOS.items():
         if campo in out:
@@ -141,7 +141,7 @@ def importar(con, arquivos, tipo='auto', colunas=None) -> list[dict]:
             t = 'paginas' if 'url' in m else 'consultas' if 'consulta' in m else None
         if t is None or 'citacoes' not in m or (t == 'paginas' and 'url' not in m) or (
                 t == 'consultas' and 'consulta' not in m):
-            raise SystemExit(f'{arq}: nêo reconheci as colunas {cab}. Diga quais sêo com '
+            raise SystemExit(f'{arq}: não reconheci as colunas {cab}. Diga quais são com '
                              '--colunas url=<coluna>,citacoes=<coluna> (ou consulta=<coluna>), e --tipo.')
         nome = Path(arq).name
         tabela = 'paginas' if t == 'paginas' else 'consultas'
@@ -247,14 +247,14 @@ def analisar(con, gsc_db=None, site=None) -> dict:
 
 # ---------------------------------------------------------------- saída
 def html(res) -> str:
-    per = f"{res['periodo'][0]} a {res['periodo'][1]}" if res['periodo'] else 'período nêo informado no CSV'
+    per = f"{res['periodo'][0]} a {res['periodo'][1]}" if res['periodo'] else 'período não informado no CSV'
     corpo = R.numeros([(res['total_citacoes'], 'citações em respostas de IA'),
                        (res['paginas_citadas'], 'páginas citadas'),
                        (res['consultas_grounding'], 'grounding queries'),
                        (len(res['ideias']), 'ideias de conteúdo')])
     corpo += ('<p class="mut">Fonte: Bing Webmaster Tools → AI Performance (Copilot, resumos de IA do Bing e '
-              'parceiros). O próprio Bing avisa que as grounding queries sêo amostra e que nêo há clique. '
-              'Citaçêo nêo é ranking nem autoridade.</p>')
+              'parceiros). O próprio Bing avisa que as grounding queries são amostra e que não há clique. '
+              'Citação não é ranking nem autoridade.</p>')
     if not res['tem_gsc']:
         corpo += ('<div class="card achado warn"><span class="tag warn">SEM GOOGLE</span><p>Sem banco do '
                   'gsc-historico (--gsc-db): o cruzamento com cliques do Google ficou de fora.</p></div>')
@@ -273,19 +273,19 @@ def html(res) -> str:
         corpo += R.bloco('Citadas pela IA e com clique no Google', '<p class="mut">Funcionam nos dois. Mantenha '
                          'atualizadas.</p>' + R.tabela(cab, lin(res['citadas_com_clique'])))
         corpo += R.bloco('Citadas pela IA, sem clique no Google', '<p class="mut">A IA confia nelas, o Google '
-                         'nêo manda gente. Olhe título, descriçêo e consulta-alvo no gsc-historico.</p>'
+                         'não manda gente. Olhe título, descrição e consulta-alvo no gsc-historico.</p>'
                          + R.tabela(cab, lin(res['citadas_sem_clique'])))
         corpo += R.bloco('Com clique no Google, nunca citadas pela IA', '<p class="mut">Candidatas a GEO: '
                          'resposta direta no topo, autoria, data, dados estruturados coerentes com o texto.</p>'
                          + R.tabela(['página', 'cliques Google', 'impressões Google'],
                                     [[p['url'], p['cliques_google'], p['impressoes_google']]
                                      for p in res['clique_sem_citacao']]))
-        corpo += R.bloco('Ideias de conteúdo: a IA busca, o Google ainda nêo te mostra', (
-            '<p class="mut">Grounding queries que nêo aparecem (texto igual, sem acento e sem pontuaçêo) em '
+        corpo += R.bloco('Ideias de conteúdo: a IA busca, o Google ainda não te mostra', (
+            '<p class="mut">Grounding queries que não aparecem (texto igual, sem acento e sem pontuação) em '
             'nenhuma semana do gsc-historico.</p>') + R.tabela(['grounding query', 'citações'],
                                                              [[c['consulta'], c['citacoes']] for c in res['ideias']]))
         corpo += R.bloco('Grounding queries que já aparecem no Google', R.tabela(
-            ['consulta', 'citações IA', 'impressões Google', 'cliques Google', 'melhor posiçêo'],
+            ['consulta', 'citações IA', 'impressões Google', 'cliques Google', 'melhor posição'],
             [[c['consulta'], c['citacoes'], c['impressoes_google'], c['cliques_google'], c['melhor_posicao']]
              for c in res['ja_no_google']]))
     alvo = R.esc(res['site'] or 'todos os sites')
@@ -320,7 +320,7 @@ def main(argv=None):
     a.add_argument('--db', default='dados/bing.sqlite')
     r = sub.add_parser('relatorio', help='gera relatorio.html, relatorio.json, ideias.csv, paginas.csv')
     r.add_argument('--db', default='dados/bing.sqlite')
-    r.add_argument('--gsc-db', default='dados/gsc.sqlite', help='banco do gsc-historico (se nêo existir, pula o cruzamento)')
+    r.add_argument('--gsc-db', default='dados/gsc.sqlite', help='banco do gsc-historico (se não existir, pula o cruzamento)')
     r.add_argument('--site', help='filtra por site (ex.: ARCKHÉ AI; aceita subdomínios)')
     r.add_argument('--saida', default='saida/bing-ia')
     args = ap.parse_args(argv)
@@ -331,7 +331,7 @@ def main(argv=None):
     else:
         res = analisar(con, args.gsc_db, args.site)
         out = salvar(res, args.saida)
-        extra = (f", citadas sem clique no Google {len(res['citadas_sem_clique'])}, clique sem citaçêo "
+        extra = (f", citadas sem clique no Google {len(res['citadas_sem_clique'])}, clique sem citação "
                  f"{len(res['clique_sem_citacao'])}" if res['tem_gsc'] else ' (sem banco do Google)')
         print(f"{res['total_citacoes']} citações em {res['paginas_citadas']} página(s), "
               f"{res['consultas_grounding']} grounding queries, {len(res['ideias'])} ideia(s){extra} "

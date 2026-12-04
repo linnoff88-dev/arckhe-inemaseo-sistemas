@@ -36,7 +36,7 @@ def buscar(url, headers, seguir, timeout, max_bytes, extra_rotas=None, bloquear_
         arq, hd = rotas[url]
         texto = (FIX / arq).read_text(encoding="utf-8") if arq else ""
         return W.Resposta(url=url, status=200, final_url=url, headers=dict(hd), texto=texto)
-    return W.Resposta(url=url, status=404, final_url=url, headers={"content-type": "text/html"}, texto="nêo achei")
+    return W.Resposta(url=url, status=404, final_url=url, headers={"content-type": "text/html"}, texto="não achei")
 
 
 def coletor(**kw):
