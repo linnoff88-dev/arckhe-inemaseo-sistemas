@@ -1,6 +1,6 @@
 # arckheseo-sistemas
 
-[![arckheseo-sistemas](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckheseo-sistemas/guia/)
+[![arckheseo-sistemas](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-seo-sistemas/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,13 +10,13 @@ O arckheseo-sistemas é um conjunto de cinco programas gratuitos para cuidar do 
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckheseo-sistemas/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-seo-sistemas/guia/**
 
 🎬 Vídeo: https://www.youtube.com/watch?v=R5jHoJJzi4I
 
 O "Semrush aberto" do **seu próprio site**: 5 ferramentas de linha de comando que rodam no seu computador, só com Python 3.10+ (biblioteca padrão), sem API paga e sem conta em serviço nenhum além do Search Console e do Bing Webmaster, que são grátis. Licença MIT.
 
-Faz parte do [arckheSEO](https://linnoff88-dev.github.io/arckhe-inemaseo-sistemas/arckheseo/) e é a base do curso 7 da Formação arckheSEO.
+Faz parte do [arckheSEO](https://linnoff88-dev.github.io/arckhe-seo-sistemas/) e é a base do curso 7 da Formação arckheSEO.
 
 | ferramenta | o que responde | de onde vem o dado |
 |---|---|---|
@@ -43,5 +43,5 @@ for t in ferramentas/*/; do [ -d $t/tests ] && python3 -m unittest discover -s $
 ```
 
 ---
-**English:** [README.en.md](README.en.md) · guide: https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckheseo-sistemas/guia/en/
-**Español:** [README.es.md](README.es.md) · guía: https://linnoff88-dev.github.io/arckhe-arckheseo-sistemas/arckheseo-sistemas/guia/es/
+**English:** [README.en.md](README.en.md) · guide: https://linnoff88-dev.github.io/arckhe-seo-sistemas/guia/en/
+**Español:** [README.es.md](README.es.md) · guía: https://linnoff88-dev.github.io/arckhe-seo-sistemas/guia/es/
